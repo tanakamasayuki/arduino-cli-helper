@@ -26344,8 +26344,8 @@
     },
     {
         "name": "TeensyStep",
-        "version": "3.0.0-beta.1",
-        "versions": "3.0.0-beta.1, 2.3.4, 2.3.2, 2.3.1, 2.1.0, 2.0.0, 1.0.0, 0.98.1, 0.98.0, 0.95.0",
+        "version": "3.0.0",
+        "versions": "3.0.0, 3.0.0-beta.1, 2.3.4, 2.3.2, 2.3.1, 2.1.0, 2.0.0, 1.0.0, 0.98.1, 0.98.0, 0.95.0",
         "author": "luni64",
         "maintainer": "luni64",
         "website": "https://luni64.github.io/TeensyStep/",
@@ -52975,8 +52975,8 @@
     },
     {
         "name": "GFX Library for Arduino",
-        "version": "1.6.9",
-        "versions": "1.6.9, 1.6.8, 1.6.7, 1.6.6, 1.6.5, 1.6.4, 1.6.3, 1.6.2, 1.6.1, 1.6.0, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.9, 1.4.8, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.9, 1.3.8, 1.3.7, 1.3.6, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.5, 1.0.4, 1.0.3, 1.0.1",
+        "version": "1.7.0",
+        "versions": "1.7.0, 1.6.9, 1.6.8, 1.6.7, 1.6.6, 1.6.5, 1.6.4, 1.6.3, 1.6.2, 1.6.1, 1.6.0, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.9, 1.4.8, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.9, 1.3.8, 1.3.7, 1.3.6, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.5, 1.0.4, 1.0.3, 1.0.1",
         "author": "Moon On Our Nation <moononournation@gmail.com>",
         "maintainer": "Moon On Our Nation <moononournation@gmail.com>",
         "website": "https://github.com/moononournation/Arduino_GFX",
@@ -98642,8 +98642,8 @@
     },
     {
         "name": "IOSignal",
-        "version": "10.0.1",
-        "versions": "10.0.1, 10.0.0, 9.23.1, 9.23.0, 9.21.0, 9.14.2, 9.14.1, 9.14.0, 9.13.0, 9.12.0, 9.6.0, 9.0.0, 7.0.0, 6.0.1, 6.0.0, 5.1.0, 5.0.0, 4.0.0, 3.4.0, 3.3.0, 3.2.3, 3.2.2, 3.2.1, 3.2.0, 3.1.0, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.0.0, 1.0.0",
+        "version": "10.0.2",
+        "versions": "10.0.2, 10.0.1, 10.0.0, 9.23.1, 9.23.0, 9.21.0, 9.14.2, 9.14.1, 9.14.0, 9.13.0, 9.12.0, 9.6.0, 9.0.0, 7.0.0, 6.0.1, 6.0.0, 5.1.0, 5.0.0, 4.0.0, 3.4.0, 3.3.0, 3.2.3, 3.2.2, 3.2.1, 3.2.0, 3.1.0, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.0.0, 1.0.0",
         "author": "Taeo Lee <sixgen@gmail.com>",
         "maintainer": "Taeo Lee <sixgen@gmail.com>",
         "website": "https://github.com/remocons/iosignal-arduino",
@@ -105548,8 +105548,8 @@
     },
     {
         "name": "EthernetESP32",
-        "version": "1.0.2",
-        "versions": "1.0.2, 1.0.1, 1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "Juraj Andrassy",
         "maintainer": "Juraj Andrassy <juraj.andrassy@gmail.com>",
         "website": "https://github.com/Networking-for-Arduino/EthernetESP32",
@@ -150630,8 +150630,8 @@
     },
     {
         "name": "CS123x",
-        "version": "2.0.4",
-        "versions": "2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.1.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "2.0.5",
+        "versions": "2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.1.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "FMazz97",
         "maintainer": "FMazz97",
         "website": "https://github.com/FMazz97/CS123x",
@@ -158925,8 +158925,8 @@
     },
     {
         "name": "ESPLiveScript2",
-        "version": "2.0.0",
-        "versions": "2.0.0",
+        "version": "2.1.1",
+        "versions": "2.1.1, 2.1.0, 2.0.0",
         "author": "Yves BAZIN",
         "maintainer": "Yves BAZIN",
         "website": "https://github.com/hpwit/new-parser",
@@ -160275,8 +160275,8 @@
     },
     {
         "name": "Connectivitizer",
-        "version": "1.0.59",
-        "versions": "1.0.59, 1.0.50, 1.0.33",
+        "version": "1.1.5",
+        "versions": "1.1.5, 1.0.59, 1.0.50, 1.0.33",
         "author": "Huelake",
         "maintainer": "Huelake",
         "website": "https://connectivitizer.com",
@@ -160718,8 +160718,8 @@
     },
     {
         "name": "STeaMi",
-        "version": "0.46.0",
-        "versions": "0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
+        "version": "0.46.7",
+        "versions": "0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
         "author": "STeaMi contributors",
         "maintainer": "STeaMi contributors",
         "website": "https://github.com/steamicc/arduino-steami-lib",
@@ -161085,6 +161085,51 @@
         "repository": "https://github.com/HomeSpan/SpanCast.git",
         "dependencies": [
             ""
+        ]
+    },
+    {
+        "name": "QDollarRecognizer",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Elias Vieider",
+        "maintainer": "Elias Vieider <evieider20@gmail.com>",
+        "website": "https://gitlab.com/vieiderelias-unibz/qdollarrecognizer",
+        "category": "Data Processing",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://gitlab.com/vieiderelias-unibz/qdollarrecognizer.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "TimedBounce2",
+        "version": "1.1.0",
+        "versions": "1.1.0",
+        "author": "Gejakem",
+        "maintainer": "Gejakem",
+        "website": "https://github.com/Gejakem/TimedBounce2",
+        "category": "Signal Input/Output",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/Gejakem/TimedBounce2.git",
+        "dependencies": [
+            "Bounce2"
+        ]
+    },
+    {
+        "name": "ESP32-Mqtt",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0, 0.1.0",
+        "author": "12ib21",
+        "maintainer": "12ib21",
+        "website": "https://github.com/12ib21/ESP32-Mqtt",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/12ib21/ESP32-Mqtt.git",
+        "dependencies": [
+            "PubSubClient"
         ]
     }
 ]
