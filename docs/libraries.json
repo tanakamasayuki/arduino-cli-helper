@@ -42713,8 +42713,8 @@
     },
     {
         "name": "FastLED NeoMatrix",
-        "version": "1.1.0",
-        "versions": "1.1.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.0",
         "author": "Marc Merlin",
         "maintainer": "Marc MERLIN <marc_soft@merlins.org>",
         "website": "https://github.com/marcmerlin/FastLED_NeoMatrix",
@@ -98351,8 +98351,8 @@
     },
     {
         "name": "GPIOViewer",
-        "version": "1.7.1",
-        "versions": "1.7.1, 1.7.0, 1.6.3, 1.6.2, 1.6.1, 1.6.0, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.0.7, 1.0.6, 1.0.4, 1.0.3, 1.0.0",
+        "version": "1.8.0",
+        "versions": "1.8.0, 1.7.1, 1.7.0, 1.6.3, 1.6.2, 1.6.1, 1.6.0, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.0.7, 1.0.6, 1.0.4, 1.0.3, 1.0.0",
         "author": "The Last Outpost Workshop",
         "maintainer": "The Last Outpost Workshop <thelastoutpostworkshop@gmail.com>",
         "website": "https://github.com/thelastoutpostworkshop/gpio_viewer",
@@ -98642,8 +98642,8 @@
     },
     {
         "name": "IOSignal",
-        "version": "10.0.2",
-        "versions": "10.0.2, 10.0.1, 10.0.0, 9.23.1, 9.23.0, 9.21.0, 9.14.2, 9.14.1, 9.14.0, 9.13.0, 9.12.0, 9.6.0, 9.0.0, 7.0.0, 6.0.1, 6.0.0, 5.1.0, 5.0.0, 4.0.0, 3.4.0, 3.3.0, 3.2.3, 3.2.2, 3.2.1, 3.2.0, 3.1.0, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.0.0, 1.0.0",
+        "version": "10.4.0",
+        "versions": "10.4.0, 10.0.2, 10.0.1, 10.0.0, 9.23.1, 9.23.0, 9.21.0, 9.14.2, 9.14.1, 9.14.0, 9.13.0, 9.12.0, 9.6.0, 9.0.0, 7.0.0, 6.0.1, 6.0.0, 5.1.0, 5.0.0, 4.0.0, 3.4.0, 3.3.0, 3.2.3, 3.2.2, 3.2.1, 3.2.0, 3.1.0, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.0.0, 1.0.0",
         "author": "Taeo Lee <sixgen@gmail.com>",
         "maintainer": "Taeo Lee <sixgen@gmail.com>",
         "website": "https://github.com/remocons/iosignal-arduino",
@@ -102060,8 +102060,8 @@
     },
     {
         "name": "SpotifyEsp32",
-        "version": "5.0.1",
-        "versions": "5.0.1, 5.0.0, 4.0.1, 4.0.0, 3.0.0, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.1.2, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1",
+        "version": "5.0.2",
+        "versions": "5.0.2, 5.0.1, 5.0.0, 4.0.1, 4.0.0, 3.0.0, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.1.2, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1",
         "author": "Finian Landes, T-vK",
         "maintainer": "Finian Landes <landesfinian@gmail.com>",
         "website": "https://github.com/FinianLandes/SpotifyEsp32",
@@ -108016,8 +108016,8 @@
     },
     {
         "name": "OSP 2wireSPI aospi",
-        "version": "2.0.0",
-        "versions": "2.0.0, 1.0.1, 1.0.0, 0.5.9, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.2, 0.5.1, 0.5.0, 0.4.2, 0.4.1, 0.4.0",
+        "version": "2.1.0",
+        "versions": "2.1.0, 2.0.0, 1.0.1, 1.0.0, 0.5.9, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.2, 0.5.1, 0.5.0, 0.4.2, 0.4.1, 0.4.0",
         "author": "ams-OSRAM",
         "maintainer": "ams-OSRAM",
         "website": "https://github.com/ams-OSRAM/OSP_aospi",
@@ -108274,8 +108274,8 @@
     },
     {
         "name": "OSP Telegrams aoosp",
-        "version": "0.10.0",
-        "versions": "0.10.0, 0.9.0, 0.8.0, 0.7.0, 0.6.0, 0.5.0, 0.4.5, 0.4.4, 0.4.3, 0.4.2, 0.4.1, 0.4.0, 0.3.1, 0.3.0",
+        "version": "0.11.0",
+        "versions": "0.11.0, 0.10.0, 0.9.0, 0.8.0, 0.7.0, 0.6.0, 0.5.0, 0.4.5, 0.4.4, 0.4.3, 0.4.2, 0.4.1, 0.4.0, 0.3.1, 0.3.0",
         "author": "ams-OSRAM",
         "maintainer": "ams-OSRAM",
         "website": "https://github.com/ams-OSRAM/OSP_aoosp",
@@ -108574,8 +108574,8 @@
     },
     {
         "name": "OSP CommandInterpreter aocmd",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1, 0.6.0, 0.5.9, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.3, 0.5.2, 0.5.1, 0.5.0",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1, 0.6.0, 0.5.9, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.3, 0.5.2, 0.5.1, 0.5.0",
         "author": "ams-OSRAM",
         "maintainer": "ams-OSRAM",
         "website": "https://github.com/ams-OSRAM/OSP_aocmd",
@@ -109441,8 +109441,8 @@
     },
     {
         "name": "OSP UIDriversOSP32 aoui32",
-        "version": "0.5.0",
-        "versions": "0.5.0, 0.4.0, 0.3.10, 0.3.9, 0.3.8, 0.3.7, 0.3.6",
+        "version": "0.5.1",
+        "versions": "0.5.1, 0.5.0, 0.4.0, 0.3.10, 0.3.9, 0.3.8, 0.3.7, 0.3.6",
         "author": "ams-OSRAM",
         "maintainer": "ams-OSRAM",
         "website": "https://github.com/ams-OSRAM/OSP_aoui32",
@@ -110949,8 +110949,8 @@
     },
     {
         "name": "OSP ReusableApps aoapps",
-        "version": "0.4.1",
-        "versions": "0.4.1, 0.4.0, 0.3.0, 0.2.10, 0.2.9",
+        "version": "0.5.0",
+        "versions": "0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.10, 0.2.9",
         "author": "ams-OSRAM",
         "maintainer": "ams-OSRAM",
         "website": "https://github.com/ams-OSRAM/OSP_aoapps",
@@ -120413,8 +120413,8 @@
     },
     {
         "name": "ieee-802_15_4",
-        "version": "1.0.7",
-        "versions": "1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.3, 0.5.2",
+        "version": "1.0.8",
+        "versions": "1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.3, 0.5.2",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4",
@@ -134277,8 +134277,8 @@
     },
     {
         "name": "TX07K-TXC",
-        "version": "1.0.5",
-        "versions": "1.0.5, 1.0.4, 1.0.3",
+        "version": "1.0.6",
+        "versions": "1.0.6, 1.0.5, 1.0.4, 1.0.3",
         "author": "Petr B.",
         "maintainer": "Petr B.",
         "website": "https://github.com/Zefek/TX07K-TXC",
@@ -141640,8 +141640,8 @@
     },
     {
         "name": "FR_Math",
-        "version": "2.0.12",
-        "versions": "2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.2",
+        "version": "2.0.13",
+        "versions": "2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.2",
         "author": "M. A. Chatterjee <deftio@deftio.com>",
         "maintainer": "M. A. Chatterjee <deftio@deftio.com>",
         "website": "https://github.com/deftio/fr_math",
@@ -155317,8 +155317,8 @@
     },
     {
         "name": "IOTFIY",
-        "version": "1.0.3",
-        "versions": "1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.0.4",
+        "versions": "1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Iotfiy Solutions",
         "maintainer": "iotfiy.solution@gmail.com",
         "website": "https://github.com/iotfiy-solutions/Gateway_Library.git",
@@ -160245,8 +160245,8 @@
     },
     {
         "name": "nulllab_rfx1",
-        "version": "1.0.1",
-        "versions": "1.0.1, 1.0.0",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.1, 1.0.0",
         "author": "anka",
         "maintainer": "anka",
         "website": "https://github.com/nulllab-arduino/rfx1_arduino_lib",
@@ -160350,8 +160350,8 @@
     },
     {
         "name": "ESP32StorageLibrary",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "OpenAI",
         "maintainer": "OpenAI",
         "website": "https://github.com/SnowyRuby/ESP32StorageLibrary",
@@ -160365,8 +160365,8 @@
     },
     {
         "name": "ESP32PcSession",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "OpenAI",
         "maintainer": "SnowyRuby",
         "website": "https://github.com/SnowyRuby/ESP32PcSession",
@@ -160533,8 +160533,8 @@
     },
     {
         "name": "WUD_Tournaments",
-        "version": "0.3.0",
-        "versions": "0.3.0, 0.2.0, 0.1.1, 0.1.0",
+        "version": "0.7.0",
+        "versions": "0.7.0, 0.3.0, 0.2.0, 0.1.1, 0.1.0",
         "author": "Qhuy",
         "maintainer": "Qhuy",
         "website": "https://github.com/quanhuy38/WUD_Tournaments",
@@ -160718,8 +160718,8 @@
     },
     {
         "name": "STeaMi",
-        "version": "0.50.0",
-        "versions": "0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
+        "version": "0.50.2",
+        "versions": "0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
         "author": "STeaMi contributors",
         "maintainer": "STeaMi contributors",
         "website": "https://github.com/steamicc/arduino-steami-lib",
@@ -161207,6 +161207,52 @@
             "esp_new_jpeg",
             "Adafruit GFX Library",
             "Adafruit ST7735 and ST7789 Library"
+        ]
+    },
+    {
+        "name": "BleKbdHost",
+        "version": "0.1.1",
+        "versions": "0.1.1",
+        "author": "lwgena",
+        "maintainer": "lwgena",
+        "website": "https://github.com/tinyalg/BleKbdHost",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/tinyalg/BleKbdHost-Arduino.git",
+        "dependencies": [
+            "NimBLE-Arduino"
+        ]
+    },
+    {
+        "name": "nulllab_aq01",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.0",
+        "author": "anka",
+        "maintainer": "anka",
+        "website": "https://github.com/nulllab-arduino/aq01_arduino_lib",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/nulllab-arduino/aq01_arduino_lib.git",
+        "dependencies": [
+            "cyfney-cpp"
+        ]
+    },
+    {
+        "name": "HIRO Real Time",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Joseph Casebeer, Takamori Robot",
+        "maintainer": "Takamori Robot <outreach@takamorirobot.com>",
+        "website": "https://www.takamorirobot.com",
+        "category": "Other",
+        "architectures": "rp2040, rp2350",
+        "types": "Contributed",
+        "repository": "https://github.com/TakamoriRobot/HIRO_RealTime.git",
+        "dependencies": [
+            "HIRO",
+            "Servo"
         ]
     }
 ]
