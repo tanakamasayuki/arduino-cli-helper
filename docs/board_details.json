@@ -16478,7 +16478,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H415": {
     "name": "Generic CH32H415",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -16634,7 +16634,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -16669,7 +16669,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -16688,7 +16688,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -16723,7 +16723,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -16754,7 +16754,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -16773,7 +16773,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -16828,7 +16828,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -16851,7 +16851,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -17256,6 +17256,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -17314,7 +17345,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H416": {
     "name": "Generic CH32H416",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -17470,7 +17501,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -17489,7 +17520,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -17508,7 +17539,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -17535,7 +17566,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -17554,7 +17585,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -17609,7 +17640,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -17632,7 +17663,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -17933,6 +17964,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -17991,7 +18053,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H417": {
     "name": "Generic CH32H417",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -18155,7 +18217,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -18194,7 +18256,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -18225,7 +18287,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -18280,7 +18342,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -18311,7 +18373,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -18334,7 +18396,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -18417,7 +18479,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -18452,7 +18514,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -18957,6 +19019,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -19015,7 +19108,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32L103": {
     "name": "Generic CH32L103",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -19203,7 +19296,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -19242,7 +19335,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -19269,7 +19362,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -19288,7 +19381,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -19468,6 +19561,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -19510,7 +19634,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M007": {
     "name": "Generic CH32M007",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -19671,7 +19795,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -19706,7 +19830,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -19859,6 +19983,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -19897,7 +20052,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M030": {
     "name": "Generic CH32M030",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -20066,7 +20221,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -20224,6 +20379,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -20262,7 +20448,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M103": {
     "name": "Generic CH32M103",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -20430,7 +20616,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -20457,7 +20643,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -20484,7 +20670,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -20503,7 +20689,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -20652,6 +20838,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -20694,7 +20911,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V002": {
     "name": "Generic CH32V002",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -20859,7 +21076,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -21020,6 +21237,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -21054,7 +21302,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V003": {
     "name": "Generic CH32V003",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -21215,7 +21463,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -21368,6 +21616,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -21398,7 +21677,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V004": {
     "name": "Generic CH32V004",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -21551,7 +21830,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -21712,6 +21991,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -21746,7 +22056,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V005": {
     "name": "Generic CH32V005",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -21907,7 +22217,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -21958,7 +22268,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -22131,6 +22441,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -22165,7 +22506,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V006": {
     "name": "Generic CH32V006",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -22342,7 +22683,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -22397,7 +22738,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -22590,6 +22931,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -22624,7 +22996,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V007": {
     "name": "Generic CH32V007",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -22785,7 +23157,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -22840,7 +23212,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -23033,6 +23405,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -23071,7 +23474,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V103": {
     "name": "Generic CH32V103",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -23247,7 +23650,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -23270,7 +23673,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -23289,7 +23692,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -23442,6 +23845,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -23480,7 +23914,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V203": {
     "name": "Generic CH32V203",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -23704,7 +24138,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -23727,7 +24161,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -23746,7 +24180,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -23769,7 +24203,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -23941,6 +24375,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -23979,7 +24444,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V205": {
     "name": "Generic CH32V205",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -24163,7 +24628,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -24230,7 +24695,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -24261,7 +24726,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -24324,7 +24789,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -24363,7 +24828,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -24410,7 +24875,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -24461,7 +24926,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -24500,7 +24965,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -24752,6 +25217,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -24798,7 +25294,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V208": {
     "name": "Generic CH32V208",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -24990,7 +25486,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -25013,7 +25509,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -25032,7 +25528,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -25055,7 +25551,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -25227,6 +25723,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -25277,7 +25804,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V303": {
     "name": "Generic CH32V303",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -25465,7 +25992,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -25496,7 +26023,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -25519,7 +26046,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -25550,7 +26077,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -25577,7 +26104,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -25604,7 +26131,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -25631,7 +26158,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -25658,7 +26185,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -25817,7 +26344,7 @@
             "values": [
                 {
                     "value": "256k_64k",
-                    "value_label": "256 KB flash + 64 KB RAM (factory setting)",
+                    "value_label": "256 KB flash + 64 KB RAM (factory)",
                     "selected": true
                 },
                 {
@@ -25888,6 +26415,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -25934,7 +26492,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V305": {
     "name": "Generic CH32V305",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -26118,7 +26676,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -26149,7 +26707,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -26168,7 +26726,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -26195,7 +26753,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -26218,7 +26776,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -26241,7 +26799,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -26264,7 +26822,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -26287,7 +26845,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -26486,6 +27044,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -26532,7 +27121,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V307": {
     "name": "Generic CH32V307",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -26712,7 +27301,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -26743,7 +27332,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -26766,7 +27355,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -26797,7 +27386,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -26824,7 +27413,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -26851,7 +27440,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -26878,7 +27467,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -26905,7 +27494,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -27064,7 +27653,7 @@
             "values": [
                 {
                     "value": "256k_64k",
-                    "value_label": "256 KB flash + 64 KB RAM (factory setting)",
+                    "value_label": "256 KB flash + 64 KB RAM (factory)",
                     "selected": true
                 },
                 {
@@ -27135,6 +27724,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -27185,7 +27805,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V317": {
     "name": "Generic CH32V317",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -27361,7 +27981,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -27392,7 +28012,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -27415,7 +28035,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -27442,7 +28062,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -27469,7 +28089,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -27492,7 +28112,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -27515,7 +28135,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -27538,7 +28158,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -27693,7 +28313,7 @@
             "values": [
                 {
                     "value": "256k_64k",
-                    "value_label": "256 KB flash + 64 KB RAM (factory setting)",
+                    "value_label": "256 KB flash + 64 KB RAM (factory)",
                     "selected": true
                 },
                 {
@@ -27764,6 +28384,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -27814,7 +28465,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V407": {
     "name": "Generic CH32V407",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -27994,7 +28645,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -28025,7 +28676,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -28048,7 +28699,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -28079,7 +28730,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -28106,7 +28757,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -28133,7 +28784,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -28160,7 +28811,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -28187,7 +28838,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -28214,7 +28865,7 @@
             ]
         },
         {
-            "option": "pin_usart09",
+            "option": "pin_usart9",
             "option_label": "USART9",
             "values": [
                 {
@@ -28377,7 +29028,7 @@
             "values": [
                 {
                     "value": "512k_200k",
-                    "value_label": "512 KB flash + 200 KB RAM (factory setting)",
+                    "value_label": "512 KB flash + 200 KB RAM (factory)",
                     "selected": true
                 },
                 {
@@ -28436,6 +29087,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -28490,7 +29172,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V467": {
     "name": "Generic CH32V467",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -28666,7 +29348,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -28697,7 +29379,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -28720,7 +29402,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -28751,7 +29433,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -28778,7 +29460,7 @@
             ]
         },
         {
-            "option": "pin_usart05",
+            "option": "pin_usart5",
             "option_label": "USART5",
             "values": [
                 {
@@ -28805,7 +29487,7 @@
             ]
         },
         {
-            "option": "pin_usart06",
+            "option": "pin_usart6",
             "option_label": "USART6",
             "values": [
                 {
@@ -28832,7 +29514,7 @@
             ]
         },
         {
-            "option": "pin_usart07",
+            "option": "pin_usart7",
             "option_label": "USART7",
             "values": [
                 {
@@ -28859,7 +29541,7 @@
             ]
         },
         {
-            "option": "pin_usart08",
+            "option": "pin_usart8",
             "option_label": "USART8",
             "values": [
                 {
@@ -28886,7 +29568,7 @@
             ]
         },
         {
-            "option": "pin_usart09",
+            "option": "pin_usart9",
             "option_label": "USART9",
             "values": [
                 {
@@ -29049,7 +29731,7 @@
             "values": [
                 {
                     "value": "512k_200k",
-                    "value_label": "512 KB flash + 200 KB RAM (factory setting)",
+                    "value_label": "512 KB flash + 200 KB RAM (factory)",
                     "selected": true
                 },
                 {
@@ -29108,6 +29790,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -29162,7 +29875,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X033": {
     "name": "Generic CH32X033",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -29300,7 +30013,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -29319,7 +30032,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -29338,7 +30051,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -29357,7 +30070,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -29522,6 +30235,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -29564,7 +30308,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X035": {
     "name": "Generic CH32X035",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -29726,7 +30470,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -29753,7 +30497,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -29784,7 +30528,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -29815,7 +30559,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -30000,6 +30744,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -30042,7 +30817,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X305": {
     "name": "Generic CH32X305",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -30187,7 +30962,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -30250,7 +31025,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -30305,7 +31080,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -30336,7 +31111,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -30906,6 +31681,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -30956,7 +31762,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X315": {
     "name": "Generic CH32X315",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -31109,7 +31915,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -31204,7 +32010,7 @@
             ]
         },
         {
-            "option": "pin_usart02",
+            "option": "pin_usart2",
             "option_label": "USART2",
             "values": [
                 {
@@ -31259,7 +32065,7 @@
             ]
         },
         {
-            "option": "pin_usart03",
+            "option": "pin_usart3",
             "option_label": "USART3",
             "values": [
                 {
@@ -31290,7 +32096,7 @@
             ]
         },
         {
-            "option": "pin_usart04",
+            "option": "pin_usart4",
             "option_label": "USART4",
             "values": [
                 {
@@ -32072,6 +32878,37 @@
             ]
         },
         {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
             "option": "stack",
             "option_label": "Stack Size",
             "values": [
@@ -32122,7 +32959,7 @@
 },
   "ch32-riscv-ug:ch32rv:UIAPDUINO_V003_V14": {
     "name": "UIAPduino Pro Micro CH32V003 V1.4",
-    "version": "0.27.0",
+    "version": "0.28.0",
     "config_options": [
         {
             "option": "part",
@@ -32202,7 +33039,7 @@
             ]
         },
         {
-            "option": "pin_usart01",
+            "option": "pin_usart1",
             "option_label": "USART1",
             "values": [
                 {
@@ -32283,6 +33120,37 @@
                 {
                     "value": "software",
                     "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
                 }
             ]
         }
