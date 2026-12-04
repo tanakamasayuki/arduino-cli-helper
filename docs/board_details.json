@@ -16478,7 +16478,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H415": {
     "name": "Generic CH32H415",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -17345,7 +17345,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H416": {
     "name": "Generic CH32H416",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -18053,7 +18053,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H417": {
     "name": "Generic CH32H417",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -19108,7 +19108,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32L103": {
     "name": "Generic CH32L103",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -19634,7 +19634,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M007": {
     "name": "Generic CH32M007",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -20052,7 +20052,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M030": {
     "name": "Generic CH32M030",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -20448,7 +20448,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M103": {
     "name": "Generic CH32M103",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -20911,7 +20911,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V002": {
     "name": "Generic CH32V002",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -21310,7 +21310,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V003": {
     "name": "Generic CH32V003",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -21693,7 +21693,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V004": {
     "name": "Generic CH32V004",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -22072,7 +22072,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V005": {
     "name": "Generic CH32V005",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -22522,7 +22522,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V006": {
     "name": "Generic CH32V006",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -23020,7 +23020,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V007": {
     "name": "Generic CH32V007",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -23498,7 +23498,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V103": {
     "name": "Generic CH32V103",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -23938,7 +23938,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V203": {
     "name": "Generic CH32V203",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -24468,7 +24468,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V205": {
     "name": "Generic CH32V205",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -25318,7 +25318,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V208": {
     "name": "Generic CH32V208",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -25828,7 +25828,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V303": {
     "name": "Generic CH32V303",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -26516,7 +26516,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V305": {
     "name": "Generic CH32V305",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -27145,7 +27145,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V307": {
     "name": "Generic CH32V307",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -27829,7 +27829,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V317": {
     "name": "Generic CH32V317",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -28489,7 +28489,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V407": {
     "name": "Generic CH32V407",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -29196,7 +29196,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V467": {
     "name": "Generic CH32V467",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -29899,7 +29899,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X033": {
     "name": "Generic CH32X033",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -30332,7 +30332,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X035": {
     "name": "Generic CH32X035",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -30841,7 +30841,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X305": {
     "name": "Generic CH32X305",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -31786,7 +31786,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X315": {
     "name": "Generic CH32X315",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
@@ -32983,7 +32983,7 @@
 },
   "ch32-riscv-ug:ch32rv:UIAPDUINO_V003_V14": {
     "name": "UIAPduino Pro Micro CH32V003 V1.4",
-    "version": "0.31.0",
+    "version": "0.32.0",
     "config_options": [
         {
             "option": "part",
