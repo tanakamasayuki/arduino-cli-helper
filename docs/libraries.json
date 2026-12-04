@@ -32136,8 +32136,8 @@
     },
     {
         "name": "OneWireNg",
-        "version": "0.14.1",
-        "versions": "0.14.1, 0.14.0, 0.13.3, 0.13.2, 0.13.1, 0.13.0, 0.12.2, 0.12.1, 0.12.0, 0.11.2, 0.11.1, 0.10.3, 0.10.2, 0.10.1, 0.10.0, 0.9.0, 0.8.3, 0.8.2, 0.8.1, 0.8.0, 0.7.2, 0.7.1, 0.7.0, 0.6.0, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.0",
+        "version": "0.14.2",
+        "versions": "0.14.2, 0.14.1, 0.14.0, 0.13.3, 0.13.2, 0.13.1, 0.13.0, 0.12.2, 0.12.1, 0.12.0, 0.11.2, 0.11.1, 0.10.3, 0.10.2, 0.10.1, 0.10.0, 0.9.0, 0.8.3, 0.8.2, 0.8.1, 0.8.0, 0.7.2, 0.7.1, 0.7.0, 0.6.0, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.0",
         "author": "Piotr Stolarz",
         "maintainer": "Piotr Stolarz <pstolarz@o2.pl>",
         "website": "https://github.com/pstolarz/OneWireNg",
@@ -32914,8 +32914,8 @@
     },
     {
         "name": "t6iot",
-        "version": "2.0.20",
-        "versions": "2.0.20, 2.0.19, 2.0.17, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.6, 2.0.4, 2.0.3, 1.4.4, 1.4.3, 1.2.0, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "2.0.26",
+        "versions": "2.0.26, 2.0.20, 2.0.19, 2.0.17, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.6, 2.0.4, 2.0.3, 1.4.4, 1.4.3, 1.2.0, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Mathieu Lory <mathieu@internetcollaboratif.info>",
         "maintainer": "Mathieu Lory <mathieu@internetcollaboratif.info>",
         "website": "https://github.com/mathcoll/t6iot",
@@ -149915,22 +149915,55 @@
     },
     {
         "name": "GroeiAcademie FrameWork",
-        "version": "1.1.2",
-        "versions": "1.1.2, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1",
+        "version": "2.0.0-beta.1",
+        "versions": "2.0.0-beta.1, 1.1.2, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1",
         "author": "Alex Peeters, GROEI ACADEMIE BV",
         "maintainer": "Alex Peeters <info@groeiacademie.be>",
         "website": "https://groeiacademie.be/",
         "category": "Other",
-        "architectures": "avr, renesas_uno, esp32, rp2040, stm32",
+        "architectures": "renesas_uno, zephyr, esp32, rp2040, stm32",
         "types": "Contributed",
         "repository": "https://github.com/GroeiAcademie/GroeiAcademie.git",
         "dependencies": [
             "LiquidCrystal I2C",
+            "Adafruit NeoPixel",
             "Adafruit GFX Library",
             "Adafruit ST7735 and ST7789 Library",
-            "Adafruit ADS1X15",
+            "ADS1X15",
             "PCF8574",
-            "IRremote"
+            "PCF8575",
+            "MCP23017_RT",
+            "TCA9548",
+            "Adafruit DS248x",
+            "IRremote",
+            "PCA9685_RT",
+            "MCP23S17",
+            "I2C_EEPROM",
+            "FRAM_I2C",
+            "I2C_SCANNER",
+            "Adafruit SPIFlash",
+            "SdFat - Adafruit Fork",
+            "Appnostic SC16IS7XX Arduino Library",
+            "LM75A Arduino library",
+            "MPU9250_WE",
+            "Sensirion I2C SDP",
+            "RTClib",
+            "RF24",
+            "DHT sensor library",
+            "Adafruit Unified Sensor",
+            "Adafruit ADXL345",
+            "Adafruit AHTX0",
+            "Adafruit BME680 Library",
+            "Adafruit BMP280 Library",
+            "Adafruit MPU6050",
+            "Adafruit_VL53L0X",
+            "Adafruit_VL6180X",
+            "DallasTemperature",
+            "OneWire",
+            "HX711 Arduino Library",
+            "SparkFun MAX3010x Pulse and Proximity Sensor Library",
+            "Sensirion I2C SCD4x",
+            "MD_MAX72XX"
         ]
     },
     {
@@ -161737,6 +161770,81 @@
         "repository": "https://github.com/lsdlsd88/I2SRMTSerial.git",
         "dependencies": [
             ""
+        ]
+    },
+    {
+        "name": "Vira_LLP",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Mostafa MirMousavi",
+        "maintainer": "Mostafa MirMousavi <aloneroot@gmail.com>",
+        "website": "https://github.com/admin3314/Vira_LLP",
+        "category": "Communication",
+        "architectures": "avr, esp8266, esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/admin3314/Vira_LLP.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "Vira WiFi Manager",
+        "version": "2.0.1",
+        "versions": "2.0.1, 2.0.0",
+        "author": "Mostafa MirMousavi",
+        "maintainer": "Mostafa MirMousavi <aloneroot@gmail.com>",
+        "website": "https://github.com/admin3314/Vira_WiFi_Manager",
+        "category": "Communication",
+        "architectures": "esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/admin3314/Vira_WiFi_Manager.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MakersLlnMrw",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "MakersLLN",
+        "maintainer": "MakersLLN <contact@makerslln.be>",
+        "website": "https://github.com/licheez/makers-lln-mrw",
+        "category": "Other",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/licheez/makers-lln-mrw.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MicroWAP Browser",
+        "version": "0.9.5",
+        "versions": "0.9.5",
+        "author": "Jabez Winston",
+        "maintainer": "Jabez Winston",
+        "website": "https://github.com/jabezwinston/MicroWAP-Browser",
+        "category": "Communication",
+        "architectures": "esp32, esp8266, stm32, rp2040, sam",
+        "types": "Contributed",
+        "repository": "https://github.com/jabezwinston/MicroWAP-Browser.git",
+        "dependencies": [
+            "Adafruit GFX Library"
+        ]
+    },
+    {
+        "name": "SDArray",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0",
+        "author": "FoxyTech",
+        "maintainer": "FoxyTech",
+        "website": "https://github.com/FoxyTech-Git/SDArray",
+        "category": "Data Storage",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/FoxyTech-Git/SDArray.git",
+        "dependencies": [
+            "SD"
         ]
     }
 ]
