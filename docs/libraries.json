@@ -74385,8 +74385,8 @@
     },
     {
         "name": "Deneyap Sicaklik Nem Olcer",
-        "version": "1.0.3",
-        "versions": "1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "2.0.1",
+        "versions": "2.0.1, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Turkish Technnology Team Foundation (T3) <destek@deneyapkart.org>",
         "maintainer": "Turkish Technnology Team Foundation (T3) <destek@deneyapkart.org>",
         "website": "https://github.com/deneyapkart/deneyap-sicaklik-nem-olcer-arduino-library",
@@ -80202,8 +80202,8 @@
     },
     {
         "name": "ATC_MiThermometer",
-        "version": "0.5.2",
-        "versions": "0.5.2, 0.5.1, 0.5.0, 0.4.2, 0.4.1, 0.3.1, 0.2.1, 0.1.0, 0.0.2, 0.0.1",
+        "version": "0.5.3",
+        "versions": "0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.2, 0.4.1, 0.3.1, 0.2.1, 0.1.0, 0.0.2, 0.0.1",
         "author": "Matthias Prinke <matthias-bs@web.de>",
         "maintainer": "Matthias Prinke <matthias-bs@web.de>",
         "website": "https://github.com/matthias-bs/ATC_MiThermometer",
@@ -158864,13 +158864,13 @@
     },
     {
         "name": "BlueGraysIoT",
-        "version": "0.1.1",
-        "versions": "0.1.1, 0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.1, 0.1.0",
         "author": "Yunus Emre Eke <info@bluegrays.com>",
         "maintainer": "BlueGrays <info@bluegrays.com>",
         "website": "https://bluegrays.com",
         "category": "Communication",
-        "architectures": "esp32, rp2040",
+        "architectures": "esp32, esp8266, rp2040",
         "types": "Contributed",
         "repository": "https://github.com/yemreeke/BlueGraysIoT.git",
         "dependencies": [
@@ -161244,8 +161244,8 @@
     },
     {
         "name": "BleKbdHost",
-        "version": "0.3.0",
-        "versions": "0.3.0, 0.2.0, 0.1.1",
+        "version": "0.4.0",
+        "versions": "0.4.0, 0.3.0, 0.2.0, 0.1.1",
         "author": "lwgena",
         "maintainer": "lwgena",
         "website": "https://github.com/tinyalg/BleKbdHost",
@@ -161860,6 +161860,21 @@
         "repository": "https://github.com/edt993/LoRaSecure.git",
         "dependencies": [
             "RadioLib"
+        ]
+    },
+    {
+        "name": "XDB401",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Don Gibson, Greybeard Precision Studio",
+        "maintainer": "Don Gibson <greybeardprecision@gmail.com>",
+        "website": "https://github.com/RigelSixSix/XDB401-I2C",
+        "category": "Sensors",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/RigelSixSix/XDB401-I2C.git",
+        "dependencies": [
+            ""
         ]
     }
 ]
