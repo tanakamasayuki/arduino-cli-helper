@@ -5577,8 +5577,8 @@
     },
     {
         "name": "RF24Mesh",
-        "version": "2.1.1",
-        "versions": "2.1.1, 2.1.0, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.1.13, 1.1.12, 1.1.11, 1.1.10, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.51, 1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "2.1.2",
+        "versions": "2.1.2, 2.1.1, 2.1.0, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.1.13, 1.1.12, 1.1.11, 1.1.10, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.51, 1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "TMRh20",
         "maintainer": "TMRh20,Avamander",
         "website": "https://nRF24.github.io/RF24Mesh/",
@@ -45929,8 +45929,8 @@
     },
     {
         "name": "HX711",
-        "version": "0.6.6",
-        "versions": "0.6.6, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.9, 0.3.8, 0.3.7, 0.3.6, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.3, 0.2.2, 0.2.1, 0.2.0",
+        "version": "0.7.0",
+        "versions": "0.7.0, 0.6.6, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.9, 0.3.8, 0.3.7, 0.3.6, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.3, 0.2.2, 0.2.1, 0.2.0",
         "author": "Rob Tillaart <rob.tillaart@gmail.com>",
         "maintainer": "Rob Tillaart <rob.tillaart@gmail.com>",
         "website": "https://github.com/RobTillaart/HX711",
@@ -46139,8 +46139,8 @@
     },
     {
         "name": "DABShield",
-        "version": "2.1.4",
-        "versions": "2.1.4, 2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.4.0, 1.3.0, 1.2.0, 1.1.3, 1.1.2",
+        "version": "2.1.5",
+        "versions": "2.1.5, 2.1.4, 2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.4.0, 1.3.0, 1.2.0, 1.1.3, 1.1.2",
         "author": "Adrian Verity <adrian@dabshield.com>",
         "maintainer": "Adrian Verity <adrian@dabshield.com>",
         "website": "http://dabshield.com/",
@@ -56067,8 +56067,8 @@
     },
     {
         "name": "SuplaDevice",
-        "version": "26.9.2",
-        "versions": "26.9.2, 26.8.0, 26.4.0, 25.11.0, 25.8.1, 25.6.0, 25.2.0, 25.1.3, 24.11.4, 24.11.3, 24.10.4, 24.9.0, 24.8.0, 24.6.0, 24.5.2, 24.3.0, 24.2.0, 23.12.0, 23.11.0, 23.10.1, 23.10.0, 23.8.1, 23.7.1, 23.7.0, 23.5.0, 23.4.0, 23.2.1, 23.2.0, 22.12.1, 22.12.0, 22.11.3, 22.10.3, 22.10.1, 2.4.2, 2.4.1, 2.4.0, 2.3.5, 2.3.4",
+        "version": "26.12.0",
+        "versions": "26.12.0, 26.9.2, 26.8.0, 26.4.0, 25.11.0, 25.8.1, 25.6.0, 25.2.0, 25.1.3, 24.11.4, 24.11.3, 24.10.4, 24.9.0, 24.8.0, 24.6.0, 24.5.2, 24.3.0, 24.2.0, 23.12.0, 23.11.0, 23.10.1, 23.10.0, 23.8.1, 23.7.1, 23.7.0, 23.5.0, 23.4.0, 23.2.1, 23.2.0, 22.12.1, 22.12.0, 22.11.3, 22.10.3, 22.10.1, 2.4.2, 2.4.1, 2.4.0, 2.3.5, 2.3.4",
         "author": "AC SOFTWARE SP. Z O.O.",
         "maintainer": "AC SOFTWARE SP. Z O.O. <krzysiek@supla.org>",
         "website": "https://github.com/SUPLA/supla-device",
@@ -58580,8 +58580,8 @@
     },
     {
         "name": "SRF05",
-        "version": "0.4.0",
-        "versions": "0.4.0, 0.3.2, 0.3.1, 0.3.0, 0.2.0, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
+        "version": "0.5.0",
+        "versions": "0.5.0, 0.4.0, 0.3.2, 0.3.1, 0.3.0, 0.2.0, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
         "author": "Rob Tillaart <rob.tillaart@gmail.com>",
         "maintainer": "Rob Tillaart <rob.tillaart@gmail.com>",
         "website": "https://github.com/RobTillaart/SRF05",
@@ -85041,8 +85041,8 @@
     },
     {
         "name": "HX711_MP",
-        "version": "0.3.6",
-        "versions": "0.3.6, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.0, 0.1.1, 0.1.0",
+        "version": "0.4.0",
+        "versions": "0.4.0, 0.3.6, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.0, 0.1.1, 0.1.0",
         "author": "Rob Tillaart <rob.tillaart@gmail.com>",
         "maintainer": "Rob Tillaart <rob.tillaart@gmail.com>",
         "website": "https://github.com/RobTillaart/HX711_MP",
@@ -129119,8 +129119,8 @@
     },
     {
         "name": "ESP32CertBundle",
-        "version": "20261105.0.0",
-        "versions": "20261105.0.0, 20261020.0.0, 20260925.0.0, 20260813.0.0, 20260716.0.0, 20260514.0.0, 20260211.0.1, 20260211.0.0, 20251202.0.0, 1.0.2, 1.0.1, 1.0.0, 0.1.4, 0.1.3",
+        "version": "20261203.0.0",
+        "versions": "20261203.0.0, 20261105.0.0, 20261020.0.0, 20260925.0.0, 20260813.0.0, 20260716.0.0, 20260514.0.0, 20260211.0.1, 20260211.0.0, 20251202.0.0, 1.0.2, 1.0.1, 1.0.0, 0.1.4, 0.1.3",
         "author": "TANAKA Masayuki",
         "maintainer": "TANAKA Masayuki",
         "website": "https://github.com/tanakamasayuki/ESP32CertBundle",
@@ -135998,13 +135998,13 @@
     },
     {
         "name": "IskakINO_LiquidCrystal_I2C",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.3, 1.0.1, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.0, 1.0.3, 1.0.1, 1.0.0",
         "author": "Iskak Fatoni",
         "maintainer": "Iskak Fatoni",
         "website": "https://github.com/iskakfatoni/IskakINO_LiquidCrystal_I2C",
         "category": "Display",
-        "architectures": "*",
+        "architectures": "avr, esp8266, esp32",
         "types": "Contributed",
         "repository": "https://github.com/iskakfatoni/IskakINO_LiquidCrystal_I2C.git",
         "dependencies": [
@@ -139553,8 +139553,8 @@
     },
     {
         "name": "HX712",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
         "author": "Rob Tillaart <rob.tillaart@gmail.com>",
         "maintainer": "Rob Tillaart <rob.tillaart@gmail.com>",
         "website": "https://github.com/RobTillaart/HX712",
@@ -146247,8 +146247,8 @@
     },
     {
         "name": "BusproCore",
-        "version": "2.2.3",
-        "versions": "2.2.3, 0.1.7, 0.1.6, 0.1.5",
+        "version": "2.2.4",
+        "versions": "2.2.4, 2.2.3, 0.1.7, 0.1.6, 0.1.5",
         "author": "Pooria",
         "maintainer": "Pooria pooria.nekuie@gmail.com",
         "website": "https://github.com/Pooria-nek/BusproCore",
@@ -148044,8 +148044,8 @@
     },
     {
         "name": "NetworkManager",
-        "version": "0.6.0",
-        "versions": "0.6.0, 0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.8, 0.1.7, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
+        "version": "0.6.1",
+        "versions": "0.6.1, 0.6.0, 0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.8, 0.1.7, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
         "author": "Péter Soós <https://github.com/soosp>",
         "maintainer": "Péter Soós <https://github.com/soosp>",
         "website": "https://github.com/soosp/NetworkManager",
@@ -150693,8 +150693,8 @@
     },
     {
         "name": "IskakINO",
-        "version": "1.1.6",
-        "versions": "1.1.6, 1.1.5, 1.1.0, 1.0.0",
+        "version": "1.1.7",
+        "versions": "1.1.7, 1.1.6, 1.1.5, 1.1.0, 1.0.0",
         "author": "Iskak Fatoni",
         "maintainer": "Iskak Fatoni",
         "website": "https://github.com/iskakfatoni/IskakINO",
@@ -151831,8 +151831,8 @@
     },
     {
         "name": "Pulsync",
-        "version": "0.3.5",
-        "versions": "0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.8, 0.2.7, 0.2.6, 0.2.4, 0.2.3, 0.2.2, 0.2.1, 0.2.0",
+        "version": "0.3.6",
+        "versions": "0.3.6, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.8, 0.2.7, 0.2.6, 0.2.4, 0.2.3, 0.2.2, 0.2.1, 0.2.0",
         "author": "Vineeth Rai K <vineethraik@gmail.com>",
         "maintainer": "Vineeth Rai K <vineethraik@gmail.com>",
         "website": "https://github.com/pulsync/pulsync-arduino",
@@ -153554,8 +153554,8 @@
     },
     {
         "name": "OpenEmbeddedProbe",
-        "version": "0.0.68",
-        "versions": "0.0.68, 0.0.67, 0.0.66, 0.0.65, 0.0.64, 0.0.63, 0.0.62, 0.0.61, 0.0.60, 0.0.59, 0.0.58, 0.0.57, 0.0.56, 0.0.55, 0.0.54, 0.0.53, 0.0.52, 0.0.51, 0.0.50, 0.0.49, 0.0.48, 0.0.47, 0.0.46, 0.0.45, 0.0.44, 0.0.43, 0.0.42, 0.0.41, 0.0.40, 0.0.39, 0.0.38, 0.0.37, 0.0.36, 0.0.35, 0.0.34, 0.0.33, 0.0.32, 0.0.31, 0.0.30, 0.0.29, 0.0.28, 0.0.27, 0.0.26, 0.0.25, 0.0.24, 0.0.23, 0.0.22, 0.0.21, 0.0.20, 0.0.19, 0.0.18, 0.0.17, 0.0.16, 0.0.15, 0.0.14, 0.0.13, 0.0.12, 0.0.11, 0.0.10, 0.0.9, 0.0.8, 0.0.7, 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2, 0.0.1",
+        "version": "0.0.69",
+        "versions": "0.0.69, 0.0.68, 0.0.67, 0.0.66, 0.0.65, 0.0.64, 0.0.63, 0.0.62, 0.0.61, 0.0.60, 0.0.59, 0.0.58, 0.0.57, 0.0.56, 0.0.55, 0.0.54, 0.0.53, 0.0.52, 0.0.51, 0.0.50, 0.0.49, 0.0.48, 0.0.47, 0.0.46, 0.0.45, 0.0.44, 0.0.43, 0.0.42, 0.0.41, 0.0.40, 0.0.39, 0.0.38, 0.0.37, 0.0.36, 0.0.35, 0.0.34, 0.0.33, 0.0.32, 0.0.31, 0.0.30, 0.0.29, 0.0.28, 0.0.27, 0.0.26, 0.0.25, 0.0.24, 0.0.23, 0.0.22, 0.0.21, 0.0.20, 0.0.19, 0.0.18, 0.0.17, 0.0.16, 0.0.15, 0.0.14, 0.0.13, 0.0.12, 0.0.11, 0.0.10, 0.0.9, 0.0.8, 0.0.7, 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2, 0.0.1",
         "author": "Open Embedded Probe contributors",
         "maintainer": "Open Embedded Probe contributors",
         "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
@@ -153860,8 +153860,8 @@
     },
     {
         "name": "EM4095Reader",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.1.1",
+        "versions": "0.1.1, 0.1.0",
         "author": "Matthieu Matsima <matthieu.matsima@gmail.com>",
         "maintainer": "Matthieu Matsima <matthieu.matsima@gmail.com>",
         "website": "https://github.com/Matth-M/EM4095-Arduino",
@@ -160459,8 +160459,8 @@
     },
     {
         "name": "Wavelit",
-        "version": "1.0.1",
-        "versions": "1.0.1, 1.0.0",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.1, 1.0.0",
         "author": "Microbots <info@microbots.io>",
         "maintainer": "Microbots <info@microbots.io>",
         "website": "https://microbots.io/Wavelit",
@@ -161244,8 +161244,8 @@
     },
     {
         "name": "BleKbdHost",
-        "version": "0.5.0",
-        "versions": "0.5.0, 0.4.0, 0.3.0, 0.2.0, 0.1.1",
+        "version": "0.5.1",
+        "versions": "0.5.1, 0.5.0, 0.4.0, 0.3.0, 0.2.0, 0.1.1",
         "author": "TinyAlg",
         "maintainer": "TinyAlg",
         "website": "https://blekbdhost.tinyalg.com",
@@ -162016,8 +162016,8 @@
     },
     {
         "name": "NextreeIoT",
-        "version": "0.3.0",
-        "versions": "0.3.0, 0.2.1",
+        "version": "0.5.0",
+        "versions": "0.5.0, 0.4.0, 0.3.0, 0.2.1",
         "author": "Nextree",
         "maintainer": "Nextree <support@nextree.id>",
         "website": "https://github.com/nextreeid/nextree-iot-firmware",
@@ -162061,6 +162061,157 @@
             "ESPAsyncWebServer",
             "AsyncTCP",
             "Adafruit GFX Library"
+        ]
+    },
+    {
+        "name": "MochaWaffles_MCP9808",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "MochaWaffles",
+        "maintainer": "MochaWaffles <mochawaffles.mw@gmail.com>",
+        "website": "https://github.com/mochawaffles/MochaWaffles_MCP9808",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/mochawaffles/MochaWaffles_MCP9808.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "RIOT ESP32 Client",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "LI Blocks",
+        "maintainer": "LI Blocks <liblocksint09@gmail.com>",
+        "website": "https://github.com/koustubh-007/RIOT-ESP32-Arduino",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/koustubh-007/RIOT-ESP32-Arduino.git",
+        "dependencies": [
+            "PubSubClient",
+            "ArduinoJson"
+        ]
+    },
+    {
+        "name": "MochaWaffles_LTR329",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "MochaWaffles",
+        "maintainer": "MochaWaffles <mochawaffles.mw@gmail.com>",
+        "website": "https://github.com/mochawaffles/MochaWaffles_LTR329",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/mochawaffles/MochaWaffles_LTR329.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MochaWaffles_VEML7700",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "MochaWaffles",
+        "maintainer": "MochaWaffles <mochawaffles.mw@gmail.com>",
+        "website": "https://github.com/mochawaffles/MochaWaffles_VEML7700",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/mochawaffles/MochaWaffles_VEML7700.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "GeorgianLCD",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
+        "author": "nickfmbg",
+        "maintainer": "nickfmbg",
+        "website": "https://github.com/nickfmbg/GeorgianLCD",
+        "category": "Display",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/nickfmbg/GeorgianLCD.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "nulllab_motor_driver",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "sweet",
+        "maintainer": "sweet",
+        "website": "https://github.com/nulllab-arduino/motor_driver_arduino_lib",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/nulllab-arduino/motor_driver_arduino_lib.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "Ecoround",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "robiduck",
+        "maintainer": "robiduck",
+        "website": "https://github.com/robiduck/Ecoround",
+        "category": "Device Control",
+        "architectures": "avr",
+        "types": "Contributed",
+        "repository": "https://github.com/robiduck/Ecoround.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "SparkFun Septentrio GNSS",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "SparkFun Electronics <techsupport@sparkfun.com>",
+        "maintainer": "SparkFun Electronics <sparkfun.com>",
+        "website": "https://github.com/sparkfun/SparkFun_Septentrio_GNSS",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/sparkfun/SparkFun_Septentrio_GNSS.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "Bonezegei_MPU6050",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Bonezegei",
+        "maintainer": "Bonezegei",
+        "website": "https://github.com/bonezegei/Bonezegei_MPU6050",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/bonezegei/Bonezegei_MPU6050.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "RD-03E Radar Sensor",
+        "version": "1.2.0",
+        "versions": "1.2.0",
+        "author": "Madhukar Temba",
+        "maintainer": "Madhukar Temba",
+        "website": "https://github.com/madhukartemba/RD-03E",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/madhukartemba/RD-03E.git",
+        "dependencies": [
+            ""
         ]
     }
 ]
