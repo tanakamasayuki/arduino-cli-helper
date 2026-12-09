@@ -75355,8 +75355,8 @@
     },
     {
         "name": "pfodParser",
-        "version": "5.1.14",
-        "versions": "5.1.14, 5.1.13, 5.1.12, 5.1.11, 5.1.10, 5.1.9, 5.1.8, 5.1.7, 5.1.5, 5.1.4, 5.1.3, 5.1.2, 5.1.1, 5.1.0, 5.0.4, 5.0.3, 4.1.2, 4.1.1, 4.1.0, 3.66.6, 3.66.5, 3.66.4, 3.66.3, 3.66.2, 3.66.1, 3.64.1, 3.63.10, 3.63.9, 3.63.8, 3.63.7, 3.63.6, 3.63.5, 3.63.4, 3.63.3, 3.63.1, 3.63.0, 3.62.0, 3.61.0, 3.58.0, 3.57.0, 3.56.1, 3.56.0, 3.55.6, 3.55.5, 3.55.0",
+        "version": "5.1.15",
+        "versions": "5.1.15, 5.1.14, 5.1.13, 5.1.12, 5.1.11, 5.1.10, 5.1.9, 5.1.8, 5.1.7, 5.1.5, 5.1.4, 5.1.3, 5.1.2, 5.1.1, 5.1.0, 5.0.4, 5.0.3, 4.1.2, 4.1.1, 4.1.0, 3.66.6, 3.66.5, 3.66.4, 3.66.3, 3.66.2, 3.66.1, 3.64.1, 3.63.10, 3.63.9, 3.63.8, 3.63.7, 3.63.6, 3.63.5, 3.63.4, 3.63.3, 3.63.1, 3.63.0, 3.62.0, 3.61.0, 3.58.0, 3.57.0, 3.56.1, 3.56.0, 3.55.6, 3.55.5, 3.55.0",
         "author": "Matthew Ford",
         "maintainer": "Matthew Ford",
         "website": "https://github.com/drmpf/pfodParser",
@@ -95452,17 +95452,17 @@
     },
     {
         "name": "FiniteStateMachine",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "1.0.0",
+        "versions": "1.0.0, 0.1.0",
         "author": "Jayden Lefebvre <jayden.lefebvre@peapodtech.com>",
         "maintainer": "Jayden Lefebvre <jayden.lefebvre@peapodtech.com>",
         "website": "https://github.com/PeaPodTechnologies/FiniteStateMachine/",
         "category": "Device Control",
-        "architectures": "avr",
+        "architectures": "avr, esp32",
         "types": "Contributed",
         "repository": "https://github.com/PeaPodTechnologies/FiniteStateMachine.git",
         "dependencies": [
-            ""
+            "DebugJson"
         ]
     },
     {
@@ -140442,8 +140442,8 @@
     },
     {
         "name": "RapidBootWiFi",
-        "version": "1.3.1",
-        "versions": "1.3.1, 1.3.0, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.1, 1.0.0",
+        "version": "2.0.0",
+        "versions": "2.0.0, 1.3.1, 1.3.0, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.1, 1.0.0",
         "author": "Idlan Zafran Mohd Zaidie",
         "maintainer": "Idlan Zafran Mohd Zaidie <lanzaidie@gmail.com>",
         "website": "https://github.com/IdlanZafran/RapidBootWiFi",
@@ -140452,7 +140452,7 @@
         "types": "Contributed",
         "repository": "https://github.com/IdlanZafran/RapidBootWiFi.git",
         "dependencies": [
-            "WiFiManager"
+            ""
         ]
     },
     {
@@ -143369,17 +143369,18 @@
     },
     {
         "name": "DashlyClient",
-        "version": "2.4.0",
-        "versions": "2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
-        "author": "Arsen Vardanyan",
-        "maintainer": "Smart Stack Solutions <support@dashlyiot.com>",
-        "website": "https://dashlyiot.com",
+        "version": "2.4.1",
+        "versions": "2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
+        "author": "Arsen Vardanyan (DashlyIoT)",
+        "maintainer": "DashlyIoT <info@dashlyiot.com>",
+        "website": "https://github.com/Unical-A/DashlyClient",
         "category": "Communication",
         "architectures": "esp32, esp8266",
         "types": "Contributed",
         "repository": "https://github.com/Unical-A/DashlyClient.git",
         "dependencies": [
-            ""
+            "ArduinoJson",
+            "WebSockets"
         ]
     },
     {
@@ -160751,8 +160752,8 @@
     },
     {
         "name": "STeaMi",
-        "version": "0.68.5",
-        "versions": "0.68.5, 0.68.4, 0.68.3, 0.68.2, 0.68.1, 0.68.0, 0.67.5, 0.67.4, 0.67.3, 0.67.2, 0.67.1, 0.67.0, 0.66.0, 0.65.1, 0.65.0, 0.64.0, 0.63.0, 0.62.0, 0.61.1, 0.61.0, 0.60.0, 0.59.6, 0.59.5, 0.59.4, 0.59.3, 0.59.2, 0.59.1, 0.59.0, 0.58.0, 0.57.0, 0.56.0, 0.55.0, 0.54.0, 0.53.0, 0.52.0, 0.51.0, 0.50.4, 0.50.3, 0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
+        "version": "0.69.1",
+        "versions": "0.69.1, 0.69.0, 0.68.5, 0.68.4, 0.68.3, 0.68.2, 0.68.1, 0.68.0, 0.67.5, 0.67.4, 0.67.3, 0.67.2, 0.67.1, 0.67.0, 0.66.0, 0.65.1, 0.65.0, 0.64.0, 0.63.0, 0.62.0, 0.61.1, 0.61.0, 0.60.0, 0.59.6, 0.59.5, 0.59.4, 0.59.3, 0.59.2, 0.59.1, 0.59.0, 0.58.0, 0.57.0, 0.56.0, 0.55.0, 0.54.0, 0.53.0, 0.52.0, 0.51.0, 0.50.4, 0.50.3, 0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
         "author": "STeaMi contributors",
         "maintainer": "STeaMi contributors",
         "website": "https://github.com/steamicc/arduino-steami-lib",
@@ -162016,8 +162017,8 @@
     },
     {
         "name": "NextreeIoT",
-        "version": "0.5.0",
-        "versions": "0.5.0, 0.4.0, 0.3.0, 0.2.1",
+        "version": "0.5.2",
+        "versions": "0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.0, 0.2.1",
         "author": "Nextree",
         "maintainer": "Nextree <support@nextree.id>",
         "website": "https://github.com/nextreeid/nextree-iot-firmware",
@@ -162080,8 +162081,8 @@
     },
     {
         "name": "RIOT ESP32 Client",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.4.0",
+        "versions": "0.4.0, 0.1.0",
         "author": "LI Blocks",
         "maintainer": "LI Blocks <liblocksint09@gmail.com>",
         "website": "https://github.com/koustubh-007/RIOT-ESP32-Arduino",
@@ -162141,8 +162142,8 @@
     },
     {
         "name": "nulllab_motor_driver",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0",
         "author": "sweet",
         "maintainer": "sweet",
         "website": "https://github.com/nulllab-arduino/motor_driver_arduino_lib",
@@ -162317,6 +162318,162 @@
         "repository": "https://github.com/nextlabs-iot/nextiot-arduino-setup.git",
         "dependencies": [
             "NextIoTCore"
+        ]
+    },
+    {
+        "name": "oled-virtual-keyboard",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
+        "author": "G4BY0",
+        "maintainer": "G4BY0 <g4by.embedded@gmail.com>",
+        "website": "https://github.com/G4BY0/oled-virtual-keyboard",
+        "category": "Display",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/G4BY0/oled-virtual-keyboard.git",
+        "dependencies": [
+            "Adafruit GFX Library",
+            "Adafruit SSD1306",
+            "Adafruit SH110X"
+        ]
+    },
+    {
+        "name": "DebugJSON",
+        "version": "1.0.1",
+        "versions": "1.0.1",
+        "author": "Jayden Lefebvre <jayden.lefebvre@peapodtech.com>",
+        "maintainer": "Jayden Lefebvre <jayden.lefebvre@peapodtech.com>",
+        "website": "https://github.com/PeaPodTechnologies/DebugJSON/",
+        "category": "Communication",
+        "architectures": "avr, esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/PeaPodTechnologies/DebugJSON.git",
+        "dependencies": [
+            "ArduinoJson"
+        ]
+    },
+    {
+        "name": "Sipeed SPI2HDMI",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Sipeed",
+        "maintainer": "Sipeed <support@sipeed.com>",
+        "website": "https://wiki.sipeed.com/spi2hdmi",
+        "category": "Display",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/sipeed/SPI2HDMI_Arduino.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "Ziegler",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "rmingon",
+        "maintainer": "rmingon",
+        "website": "https://github.com/rmingon/Ziegler",
+        "category": "Signal Input/Output",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/rmingon/Ziegler.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "M5UNIT_8Angle",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "M5Stack",
+        "maintainer": "M5Stack",
+        "website": "https://github.com/m5stack/M5Unit-8Angle",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/m5stack/M5Unit-8Angle.git",
+        "dependencies": [
+            "M5Unified"
+        ]
+    },
+    {
+        "name": "WiFiManagerLite",
+        "version": "2.0.2",
+        "versions": "2.0.2, 2.0.1, 2.0.0",
+        "author": "tomorrow56",
+        "maintainer": "tomorrow56 <tomorrow56@gmail.com>",
+        "website": "https://github.com/tomorrow56/WiFiManagerLite/",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/tomorrow56/WiFiManagerLite.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "LipoGauge",
+        "version": "0.4.0",
+        "versions": "0.4.0",
+        "author": "Alex Maza",
+        "maintainer": "Alex Maza",
+        "website": "https://github.com/freeleex/LipoGauge",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/freeleex/LipoGauge.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "BespLib",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.1, 1.0.0",
+        "author": "Beszuuu",
+        "maintainer": "Beszuuu <jakub.besz@gmail.com>",
+        "website": "https://github.com/Beszuuu/BespLib",
+        "category": "Other",
+        "architectures": "esp8266, esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/Beszuuu/BespLib.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MakeYourSchool",
+        "version": "1.1.1",
+        "versions": "1.1.1, 1.1.0",
+        "author": "Stefan Krüger (s-light) <git@s-light.eu>",
+        "maintainer": "Stefan Krüger (s-light) <git@s-light.eu>",
+        "website": "https://github.com/Make-Your-School/mks-library",
+        "category": "Other",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/Make-Your-School/mks-library.git",
+        "dependencies": [
+            "Adafruit NeoPixel",
+            "Adafruit TCS34725",
+            "Arduino_CapacitiveTouch",
+            "ArduinoGraphics",
+            "DFR0534",
+            "Digital Infrared Temperature Sensor MLX90615",
+            "Gesture PAJ7620",
+            "Grove - Air quality sensor",
+            "Grove - Barometer Sensor BMP280",
+            "Grove - LCD RGB Backlight",
+            "Grove I2C Motor Driver v1.3",
+            "Grove Temperature And Humidity Sensor",
+            "Grove Ultrasonic Ranger",
+            "IRremote",
+            "Keypad",
+            "NTPClient",
+            "Servo",
+            "Stepper",
+            "TinyGPSPlus",
+            "U8g2"
         ]
     }
 ]
