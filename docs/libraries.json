@@ -110365,8 +110365,8 @@
     },
     {
         "name": "Dashio",
-        "version": "1.2.5",
-        "versions": "1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.1.0",
+        "version": "1.2.6",
+        "versions": "1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.1.0",
         "author": "DashIO Connect <info@dashio.io>",
         "maintainer": "DashIO Connect <info@dashio.io>",
         "website": "https://dashio.io",
@@ -110397,8 +110397,8 @@
     },
     {
         "name": "DashioESP",
-        "version": "1.4.0",
-        "versions": "1.4.0, 1.3.2, 1.3.1, 1.3.0, 1.2.18, 1.2.17, 1.2.15, 1.2.14, 1.2.13, 1.2.12, 1.2.11, 1.2.10, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.1.0",
+        "version": "1.4.1",
+        "versions": "1.4.1, 1.4.0, 1.3.2, 1.3.1, 1.3.0, 1.2.18, 1.2.17, 1.2.15, 1.2.14, 1.2.13, 1.2.12, 1.2.11, 1.2.10, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.1.0",
         "author": "DashIO Connect <info@dashio.io>",
         "maintainer": "DashIO Connect <info@dashio.io>",
         "website": "https://dashio.io",
@@ -128398,8 +128398,8 @@
     },
     {
         "name": "Frugal-IoT",
-        "version": "2.0.20",
-        "versions": "2.0.20, 2.0.19, 2.0.18, 2.0.17, 2.0.16, 2.0.15, 2.0.14, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 0.1.7, 0.1.5, 0.1.3, 0.1.2, 0.1.1, 0.1.0, 0.0.22, 0.0.21, 0.0.20, 0.0.19, 0.0.17, 0.0.16, 0.0.15, 0.0.14, 0.0.13, 0.0.12, 0.0.11, 0.0.10, 0.0.8, 0.0.5, 0.0.4, 0.0.3, 0.0.2",
+        "version": "2.1.1",
+        "versions": "2.1.1, 2.1.0, 2.0.20, 2.0.19, 2.0.18, 2.0.17, 2.0.16, 2.0.15, 2.0.14, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 0.1.7, 0.1.5, 0.1.3, 0.1.2, 0.1.1, 0.1.0, 0.0.22, 0.0.21, 0.0.20, 0.0.19, 0.0.17, 0.0.16, 0.0.15, 0.0.14, 0.0.13, 0.0.12, 0.0.11, 0.0.10, 0.0.8, 0.0.5, 0.0.4, 0.0.3, 0.0.2",
         "author": "Mitra Ardron",
         "maintainer": "Mitra Ardron <mitra@mitra.biz>",
         "website": "https://github.com/mitra42/frugal-iot",
@@ -128422,7 +128422,9 @@
             "ESP Async TCP",
             "Adafruit GFX Library",
             "Adafruit SSD1306",
-            "Adafruit SSD1327"
+            "Adafruit SSD1327",
+            "LoRaMesher",
+            "RadioLib"
         ]
     },
     {
@@ -137868,13 +137870,13 @@
     },
     {
         "name": "SL_PumpDriver",
-        "version": "1.0.1",
-        "versions": "1.0.1, 1.0.0",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.1, 1.0.0",
         "author": "yosob, Songlinstudio",
         "maintainer": "yosob <borryyan1@gmail.com>",
         "website": "https://github.com/yosob/SL_PumpDriver",
         "category": "Device Control",
-        "architectures": "uno",
+        "architectures": "*",
         "types": "Contributed",
         "repository": "https://github.com/yosob/SL_PumpDriver.git",
         "dependencies": [
@@ -141474,8 +141476,8 @@
     },
     {
         "name": "at_client",
-        "version": "1.0.2",
-        "versions": "1.0.2, 1.0.1, 1.0.0, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.0",
+        "version": "1.0.3",
+        "versions": "1.0.3, 1.0.2, 1.0.1, 1.0.0, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.0",
         "author": "Atsign Foundation",
         "maintainer": "Atsign Foundation <info@atsign.com>",
         "website": "https://github.com/atsign-foundation/at_client_arduino",
@@ -141820,8 +141822,8 @@
     },
     {
         "name": "GPStar Audio Serial",
-        "version": "1.0.5",
-        "versions": "1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.0.6",
+        "versions": "1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "GPStar Technologies",
         "maintainer": "GPStar Technologies <contact@gpstartechnologies.com>",
         "website": "https://github.com/GPStarTechnologies/GPStarAudio-Serial",
@@ -143369,8 +143371,8 @@
     },
     {
         "name": "DashlyClient",
-        "version": "2.4.4",
-        "versions": "2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
+        "version": "2.5.0",
+        "versions": "2.5.0, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
         "author": "Arsen Vardanyan (DashlyIoT)",
         "maintainer": "DashlyIoT <info@dashlyiot.com>",
         "website": "https://github.com/Unical-A/DashlyClient",
@@ -160752,8 +160754,8 @@
     },
     {
         "name": "STeaMi",
-        "version": "0.73.0",
-        "versions": "0.73.0, 0.72.0, 0.71.0, 0.70.0, 0.69.1, 0.69.0, 0.68.5, 0.68.4, 0.68.3, 0.68.2, 0.68.1, 0.68.0, 0.67.5, 0.67.4, 0.67.3, 0.67.2, 0.67.1, 0.67.0, 0.66.0, 0.65.1, 0.65.0, 0.64.0, 0.63.0, 0.62.0, 0.61.1, 0.61.0, 0.60.0, 0.59.6, 0.59.5, 0.59.4, 0.59.3, 0.59.2, 0.59.1, 0.59.0, 0.58.0, 0.57.0, 0.56.0, 0.55.0, 0.54.0, 0.53.0, 0.52.0, 0.51.0, 0.50.4, 0.50.3, 0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
+        "version": "0.75.0",
+        "versions": "0.75.0, 0.74.0, 0.73.1, 0.73.0, 0.72.0, 0.71.0, 0.70.0, 0.69.1, 0.69.0, 0.68.5, 0.68.4, 0.68.3, 0.68.2, 0.68.1, 0.68.0, 0.67.5, 0.67.4, 0.67.3, 0.67.2, 0.67.1, 0.67.0, 0.66.0, 0.65.1, 0.65.0, 0.64.0, 0.63.0, 0.62.0, 0.61.1, 0.61.0, 0.60.0, 0.59.6, 0.59.5, 0.59.4, 0.59.3, 0.59.2, 0.59.1, 0.59.0, 0.58.0, 0.57.0, 0.56.0, 0.55.0, 0.54.0, 0.53.0, 0.52.0, 0.51.0, 0.50.4, 0.50.3, 0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
         "author": "STeaMi contributors",
         "maintainer": "STeaMi contributors",
         "website": "https://github.com/steamicc/arduino-steami-lib",
@@ -161153,8 +161155,8 @@
     },
     {
         "name": "ESP32-Mqtt",
-        "version": "1.5.0",
-        "versions": "1.5.0, 1.4.0, 1.3.0, 1.0.1, 1.0.0, 0.1.0",
+        "version": "1.5.1",
+        "versions": "1.5.1, 1.5.0, 1.4.0, 1.3.0, 1.0.1, 1.0.0, 0.1.0",
         "author": "12ib21",
         "maintainer": "12ib21",
         "website": "https://github.com/12ib21/ESP32-Mqtt",
@@ -162002,11 +162004,11 @@
     },
     {
         "name": "nulllab_ab_encoder",
-        "version": "1.0.1",
-        "versions": "1.0.1, 1.0.0",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.1, 1.0.0",
         "author": "anka",
         "maintainer": "anka",
-        "website": "https://github.com/nulllab-arduino/nulllab_ab_encoder_arduino_lib",
+        "website": "https://github.com/nulllab-arduino/ab_encoder_arduino_lib",
         "category": "Sensors",
         "architectures": "esp32",
         "types": "Contributed",
@@ -162081,8 +162083,8 @@
     },
     {
         "name": "RIOT ESP32 Client",
-        "version": "0.4.0",
-        "versions": "0.4.0, 0.1.0",
+        "version": "0.5.0",
+        "versions": "0.5.0, 0.4.0, 0.1.0",
         "author": "LI Blocks",
         "maintainer": "LI Blocks <liblocksint09@gmail.com>",
         "website": "https://github.com/koustubh-007/RIOT-ESP32-Arduino",
@@ -162414,8 +162416,8 @@
     },
     {
         "name": "LipoGauge",
-        "version": "0.5.0",
-        "versions": "0.5.0, 0.4.0",
+        "version": "0.5.1",
+        "versions": "0.5.1, 0.5.0, 0.4.0",
         "author": "Alex Maza",
         "maintainer": "Alex Maza",
         "website": "https://github.com/freeleex/LipoGauge",
@@ -162523,8 +162525,8 @@
     },
     {
         "name": "DFRobot_PeristalticPump_V2",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0",
         "author": "DFRobot",
         "maintainer": "JiaLi <zhixin.liu@dfrobot.com>",
         "website": "https://github.com/DFRobot/DFRobot_PeristalticPump_V2",
@@ -162534,8 +162536,7 @@
         "repository": "https://github.com/DFRobot/DFRobot_PeristalticPump_V2.git",
         "dependencies": [
             "ESP32Servo",
-            "Servo",
-            "EEPROM"
+            "Servo"
         ]
     },
     {
@@ -162613,6 +162614,84 @@
         "repository": "https://github.com/LoRaMesher/LoRaMesher.git",
         "dependencies": [
             "RadioLib"
+        ]
+    },
+    {
+        "name": "ConsoleCore",
+        "version": "2.0.2",
+        "versions": "2.0.2, 2.0.1, 2.0.0",
+        "author": "Stefanos Anastasiou <stef.anastasiou@protonmail.ch>",
+        "maintainer": "Stefanos Anastasiou <stef.anastasiou@protonmail.ch>",
+        "website": "https://github.com/sanastasiou/ConsoleCore",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/sanastasiou/ConsoleCore.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "SimpIoT",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "Jadir Junior",
+        "maintainer": "Jadir Junior",
+        "website": "https://simpiot.com.br",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/JadirJunior/simpiot-sdk.git",
+        "dependencies": [
+            "PubSubClient",
+            "ArduinoJson"
+        ]
+    },
+    {
+        "name": "AutoConnectIoT",
+        "version": "0.4.1",
+        "versions": "0.4.1, 0.4.0",
+        "author": "Topiyara Bhavana <thopiayarabhavana@gmail.com>, sunilkumarm048 <sunilkumarm048@gmail.com>",
+        "maintainer": "Topiyara Bhavana <thopiayarabhavana@gmail.com>",
+        "website": "https://github.com/bhanu-dev-bhanu/AutoConnectIoT",
+        "category": "Communication",
+        "architectures": "esp32, esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/bhanu-dev-bhanu/AutoConnectIoT.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "nulllab_encoder_motor",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "sweet",
+        "maintainer": "sweet",
+        "website": "https://github.com/nulllab-arduino/encoder_motor_arduino_lib",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/nulllab-arduino/encoder_motor_arduino_lib.git",
+        "dependencies": [
+            "nulllab_ab_encoder",
+            "nulllab_motor_driver"
+        ]
+    },
+    {
+        "name": "AgentRuntimeEdge",
+        "version": "0.1.1",
+        "versions": "0.1.1, 0.1.0",
+        "author": "AgentRuntime Labs",
+        "maintainer": "AgentRuntime Labs",
+        "website": "https://github.com/agentruntime-io/edge-arduino",
+        "category": "Communication",
+        "architectures": "esp32, rp2040",
+        "types": "Contributed",
+        "repository": "https://github.com/agentruntime-io/edge-arduino.git",
+        "dependencies": [
+            "ArduinoJson",
+            "WebSockets"
         ]
     }
 ]
