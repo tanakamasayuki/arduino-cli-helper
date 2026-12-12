@@ -88088,8 +88088,8 @@
     },
     {
         "name": "nrf_to_nrf",
-        "version": "1.7.4",
-        "versions": "1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.0, 1.5.1, 1.5.0, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.18, 1.2.17, 1.2.16, 1.2.15, 1.2.14, 1.2.13, 1.2.12, 1.2.11, 1.2.10, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.2, 1.1.1, 1.1.0, 1.0.0",
+        "version": "1.7.5",
+        "versions": "1.7.5, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.0, 1.5.1, 1.5.0, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.18, 1.2.17, 1.2.16, 1.2.15, 1.2.14, 1.2.13, 1.2.12, 1.2.11, 1.2.10, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.2, 1.1.1, 1.1.0, 1.0.0",
         "author": "TMRh20",
         "maintainer": "TMRh20",
         "website": "https://github.com/TMRh20/nrf_to_nrf",
@@ -108636,8 +108636,8 @@
     },
     {
         "name": "Table",
-        "version": "1.3.6",
-        "versions": "1.3.6, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.1, 1.1.0, 1.0.0",
+        "version": "1.3.7",
+        "versions": "1.3.7, 1.3.6, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.1, 1.1.0, 1.0.0",
         "author": "AlexGyver <alex@alexgyver.ru>",
         "maintainer": "AlexGyver <alex@alexgyver.ru>",
         "website": "https://github.com/GyverLibs/Table",
@@ -115687,8 +115687,8 @@
     },
     {
         "name": "htcw_data",
-        "version": "1.4.7",
-        "versions": "1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3",
+        "version": "1.4.8",
+        "versions": "1.4.8, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3",
         "author": "honey the codewitch",
         "maintainer": "honey the codewitch",
         "website": "https://github.com/codewitch-honey-crisis/htcw_data",
@@ -115733,8 +115733,8 @@
     },
     {
         "name": "htcw_gfx",
-        "version": "2.11.3",
-        "versions": "2.11.3, 2.11.2, 2.11.1, 2.11.0, 2.10.2, 2.10.1, 2.10.0, 2.9.4, 2.9.3, 2.9.2, 2.9.1, 2.9.0, 2.8.2, 2.8.1, 2.8.0, 2.7.0, 2.6.4, 2.6.3, 2.6.2, 2.6.1, 2.6.0, 2.5.1, 2.5.0, 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.17, 2.2.16, 2.2.14, 2.2.13, 2.2.12, 2.2.11, 2.2.10, 2.2.9, 2.2.8, 2.2.7, 2.2.6, 2.2.5, 2.2.4, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.2, 2.1.1, 2.1.0, 2.0.10, 2.0.9, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3",
+        "version": "2.11.4",
+        "versions": "2.11.4, 2.11.3, 2.11.2, 2.11.1, 2.11.0, 2.10.2, 2.10.1, 2.10.0, 2.9.4, 2.9.3, 2.9.2, 2.9.1, 2.9.0, 2.8.2, 2.8.1, 2.8.0, 2.7.0, 2.6.4, 2.6.3, 2.6.2, 2.6.1, 2.6.0, 2.5.1, 2.5.0, 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.17, 2.2.16, 2.2.14, 2.2.13, 2.2.12, 2.2.11, 2.2.10, 2.2.9, 2.2.8, 2.2.7, 2.2.6, 2.2.5, 2.2.4, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.2, 2.1.1, 2.1.0, 2.0.10, 2.0.9, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3",
         "author": "honey the codewitch",
         "maintainer": "honey the codewitch",
         "website": "https://github.com/codewitch-honey-crisis/gfx",
@@ -122019,8 +122019,8 @@
     },
     {
         "name": "pdi-framework",
-        "version": "1.4.0",
-        "versions": "1.4.0, 1.3.15, 1.3.14, 1.3.13, 1.3.12, 1.3.11, 1.3.10, 1.3.9, 1.3.8, 1.3.7, 1.3.6, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.13, 1.1.12, 1.1.11, 1.1.10, 1.1.9, 1.1.8, 1.1.7, 1.1.6",
+        "version": "1.4.1",
+        "versions": "1.4.1, 1.4.0, 1.3.15, 1.3.14, 1.3.13, 1.3.12, 1.3.11, 1.3.10, 1.3.9, 1.3.8, 1.3.7, 1.3.6, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.13, 1.1.12, 1.1.11, 1.1.10, 1.1.9, 1.1.8, 1.1.7, 1.1.6",
         "author": "Suraj I.",
         "maintainer": "Suraj I. <surajinamdar151@gmail.com>",
         "website": "https://github.com/Suraj151/pdi-framework",
@@ -123912,8 +123912,8 @@
     },
     {
         "name": "Tempo",
-        "version": "1.7.0",
-        "versions": "1.7.0, 1.6.1, 1.6.0, 1.5.4, 1.5.3",
+        "version": "1.8.0",
+        "versions": "1.8.0, 1.7.0, 1.6.1, 1.6.0, 1.5.4, 1.5.3",
         "author": "Nicolas Fourgheon",
         "maintainer": "Nicolas Fourgheon <boby15000@hotmail.com>",
         "website": "https://github.com/boby15000/Tempo",
@@ -128398,8 +128398,8 @@
     },
     {
         "name": "Frugal-IoT",
-        "version": "2.1.1",
-        "versions": "2.1.1, 2.1.0, 2.0.20, 2.0.19, 2.0.18, 2.0.17, 2.0.16, 2.0.15, 2.0.14, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 0.1.7, 0.1.5, 0.1.3, 0.1.2, 0.1.1, 0.1.0, 0.0.22, 0.0.21, 0.0.20, 0.0.19, 0.0.17, 0.0.16, 0.0.15, 0.0.14, 0.0.13, 0.0.12, 0.0.11, 0.0.10, 0.0.8, 0.0.5, 0.0.4, 0.0.3, 0.0.2",
+        "version": "2.1.2",
+        "versions": "2.1.2, 2.1.1, 2.1.0, 2.0.20, 2.0.19, 2.0.18, 2.0.17, 2.0.16, 2.0.15, 2.0.14, 2.0.13, 2.0.12, 2.0.11, 2.0.10, 2.0.9, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 0.1.7, 0.1.5, 0.1.3, 0.1.2, 0.1.1, 0.1.0, 0.0.22, 0.0.21, 0.0.20, 0.0.19, 0.0.17, 0.0.16, 0.0.15, 0.0.14, 0.0.13, 0.0.12, 0.0.11, 0.0.10, 0.0.8, 0.0.5, 0.0.4, 0.0.3, 0.0.2",
         "author": "Mitra Ardron",
         "maintainer": "Mitra Ardron <mitra@mitra.biz>",
         "website": "https://github.com/mitra42/frugal-iot",
@@ -141191,8 +141191,8 @@
     },
     {
         "name": "ES32D26PLC",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.3.0",
+        "versions": "1.3.0, 1.2.0, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "JDavid",
         "maintainer": "JDavid",
         "website": "https://github.com/blackhack/ES32D26PLC",
@@ -141266,8 +141266,8 @@
     },
     {
         "name": "DS2482",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.1, 1.0.0",
         "author": "APADevices <kecup@vazac.eu>",
         "maintainer": "APADevices <kecup@vazac.eu>",
         "website": "https://github.com/apadevices/DS2482",
@@ -141506,8 +141506,8 @@
     },
     {
         "name": "xelp",
-        "version": "0.4.3",
-        "versions": "0.4.3, 0.4.2, 0.4.1, 0.4.0, 0.3.0, 0.2.6, 0.2.5",
+        "version": "0.4.4",
+        "versions": "0.4.4, 0.4.3, 0.4.2, 0.4.1, 0.4.0, 0.3.0, 0.2.6, 0.2.5",
         "author": "M. A. Chatterjee <deftio@deftio.com>",
         "maintainer": "M. A. Chatterjee <deftio@deftio.com>",
         "website": "https://github.com/deftio/xelp",
@@ -143371,8 +143371,8 @@
     },
     {
         "name": "DashlyClient",
-        "version": "2.5.3",
-        "versions": "2.5.3, 2.5.2, 2.5.1, 2.5.0, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
+        "version": "2.5.6",
+        "versions": "2.5.6, 2.5.5, 2.5.4, 2.5.3, 2.5.2, 2.5.1, 2.5.0, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
         "author": "Arsen Vardanyan (DashlyIoT)",
         "maintainer": "DashlyIoT <info@dashlyiot.com>",
         "website": "https://github.com/Unical-A/DashlyClient",
@@ -152450,8 +152450,8 @@
     },
     {
         "name": "Standard_PLC",
-        "version": "1.0.2",
-        "versions": "1.0.2",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.2",
         "author": "Raul Braghin <raulbraghin@hotmail.com>",
         "maintainer": "Raul Braghin <raulbraghin@hotmail.com>",
         "website": "https://github.com/raulbraghin/Standard_PLC",
@@ -153300,8 +153300,8 @@
     },
     {
         "name": "Periph",
-        "version": "1.6.2",
-        "versions": "1.6.2, 1.6.1, 1.6.0, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.0, 1.3.3, 1.3.2, 1.3.0, 1.2.1",
+        "version": "1.7.0",
+        "versions": "1.7.0, 1.6.2, 1.6.1, 1.6.0, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.0, 1.3.3, 1.3.2, 1.3.0, 1.2.1",
         "author": "Till Uhde",
         "maintainer": "Till Uhde <till@uhde.com>",
         "website": "https://github.com/tuhde/Periph",
@@ -158961,8 +158961,8 @@
     },
     {
         "name": "ESPLiveScript2",
-        "version": "2.4.0",
-        "versions": "2.4.0, 2.3.0, 2.2.2, 2.2.1, 2.2.0, 2.1.1, 2.1.0, 2.0.0",
+        "version": "2.5.0",
+        "versions": "2.5.0, 2.4.0, 2.3.0, 2.2.2, 2.2.1, 2.2.0, 2.1.1, 2.1.0, 2.0.0",
         "author": "Yves BAZIN",
         "maintainer": "Yves BAZIN",
         "website": "https://github.com/hpwit/new-parser",
@@ -159066,8 +159066,8 @@
     },
     {
         "name": "Braille",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
         "author": "Shlok Bundele <official@nirvanatechnologies.in>",
         "maintainer": "Shlok Bundele <official@nirvanatechnologies.in>",
         "website": "https://github.com/shlokbundele8/Braille",
@@ -159172,8 +159172,8 @@
     },
     {
         "name": "TCAN4x5x",
-        "version": "1.2.1",
-        "versions": "1.2.1, 1.2.0, 1.0.0",
+        "version": "1.2.2",
+        "versions": "1.2.2, 1.2.1, 1.2.0, 1.0.0",
         "author": "George Papamichail",
         "maintainer": "George Papamichail <georgepapamichail11@gmail.com>",
         "website": "https://github.com/Hyperion-Robotics/TCAN4x5x",
@@ -160738,8 +160738,8 @@
     },
     {
         "name": "STeaMi",
-        "version": "0.75.0",
-        "versions": "0.75.0, 0.74.0, 0.73.1, 0.73.0, 0.72.0, 0.71.0, 0.70.0, 0.69.1, 0.69.0, 0.68.5, 0.68.4, 0.68.3, 0.68.2, 0.68.1, 0.68.0, 0.67.5, 0.67.4, 0.67.3, 0.67.2, 0.67.1, 0.67.0, 0.66.0, 0.65.1, 0.65.0, 0.64.0, 0.63.0, 0.62.0, 0.61.1, 0.61.0, 0.60.0, 0.59.6, 0.59.5, 0.59.4, 0.59.3, 0.59.2, 0.59.1, 0.59.0, 0.58.0, 0.57.0, 0.56.0, 0.55.0, 0.54.0, 0.53.0, 0.52.0, 0.51.0, 0.50.4, 0.50.3, 0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
+        "version": "0.77.1",
+        "versions": "0.77.1, 0.77.0, 0.76.0, 0.75.0, 0.74.0, 0.73.1, 0.73.0, 0.72.0, 0.71.0, 0.70.0, 0.69.1, 0.69.0, 0.68.5, 0.68.4, 0.68.3, 0.68.2, 0.68.1, 0.68.0, 0.67.5, 0.67.4, 0.67.3, 0.67.2, 0.67.1, 0.67.0, 0.66.0, 0.65.1, 0.65.0, 0.64.0, 0.63.0, 0.62.0, 0.61.1, 0.61.0, 0.60.0, 0.59.6, 0.59.5, 0.59.4, 0.59.3, 0.59.2, 0.59.1, 0.59.0, 0.58.0, 0.57.0, 0.56.0, 0.55.0, 0.54.0, 0.53.0, 0.52.0, 0.51.0, 0.50.4, 0.50.3, 0.50.2, 0.50.1, 0.50.0, 0.49.2, 0.49.1, 0.49.0, 0.48.2, 0.48.1, 0.48.0, 0.47.1, 0.47.0, 0.46.8, 0.46.7, 0.46.6, 0.46.5, 0.46.4, 0.46.3, 0.46.2, 0.46.1, 0.46.0, 0.45.0, 0.44.0, 0.42.0, 0.41.0, 0.40.0, 0.39.1, 0.39.0, 0.38.0, 0.37.0, 0.36.3, 0.36.2, 0.36.1, 0.36.0, 0.35.0, 0.34.0, 0.33.0, 0.32.0, 0.31.1, 0.31.0, 0.30.0, 0.29.0, 0.28.0, 0.27.0, 0.26.3, 0.26.1, 0.26.0, 0.25.1, 0.25.0",
         "author": "STeaMi contributors",
         "maintainer": "STeaMi contributors",
         "website": "https://github.com/steamicc/arduino-steami-lib",
@@ -161715,8 +161715,8 @@
     },
     {
         "name": "SMRT_Acceleration_Expt",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
         "author": "Connor P <25779697+cjproc@users.noreply.github.com>",
         "maintainer": "Connor P <25779697+cjproc@users.noreply.github.com>>",
         "website": "https://github.com/cjproc/SMRT_Acceleration_Expt",
@@ -162720,6 +162720,68 @@
         "architectures": "esp32",
         "types": "Contributed",
         "repository": "https://github.com/Precise-IoT-Labs/SenseCAPPHECLib.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "RPINOW",
+        "version": "1.0.0",
+        "versions": "1.0.0, 0.0.2",
+        "author": "chrmlinux",
+        "maintainer": "chrmlinux",
+        "website": "https://github.com/chrmlinux",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/chrmlinux/RPINOW.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "mlkem",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
+        "author": "Asimov <code@neurai.org>",
+        "maintainer": "Asimov <code@neurai.org>",
+        "website": "https://github.com/NeuraiProject/mlkem-esp32",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/NeuraiProject/mlkem-esp32.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "Adafruit Jaywalk",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Adafruit",
+        "maintainer": "Adafruit <info@adafruit.com>",
+        "website": "https://github.com/adafruit/Adafruit_Jaywalk",
+        "category": "Communication",
+        "architectures": "ch32v",
+        "types": "Recommended",
+        "repository": "https://github.com/adafruit/Adafruit_Jaywalk.git",
+        "dependencies": [
+            "Adafruit DAP library",
+            "Adafruit TinyUSB Library",
+            "Adafruit NeoPixel"
+        ]
+    },
+    {
+        "name": "KeyReader",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "EITAKU-2026",
+        "maintainer": "EITAKU-2026",
+        "website": "https://github.com/EITAKU-2026/KeyReader.git",
+        "category": "Signal Input/Output",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/EITAKU-2026/KeyReader.git",
         "dependencies": [
             ""
         ]
