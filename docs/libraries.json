@@ -1765,8 +1765,8 @@
     },
     {
         "name": "Adafruit NeoPixel",
-        "version": "1.15.6",
-        "versions": "1.15.6, 1.15.5, 1.15.4, 1.15.3, 1.15.2, 1.15.1, 1.15.0, 1.14.0, 1.13.0, 1.12.5, 1.12.4, 1.12.3, 1.12.2, 1.12.1, 1.12.0, 1.11.0, 1.10.7, 1.10.6, 1.10.5, 1.10.4, 1.10.3, 1.10.2, 1.10.1, 1.10.0, 1.9.0, 1.8.7, 1.8.6, 1.8.5, 1.8.4, 1.8.3, 1.8.2, 1.8.1, 1.8.0, 1.7.0, 1.6.1, 1.6.0, 1.5.0, 1.4.0, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.16.0",
+        "versions": "1.16.0, 1.15.6, 1.15.5, 1.15.4, 1.15.3, 1.15.2, 1.15.1, 1.15.0, 1.14.0, 1.13.0, 1.12.5, 1.12.4, 1.12.3, 1.12.2, 1.12.1, 1.12.0, 1.11.0, 1.10.7, 1.10.6, 1.10.5, 1.10.4, 1.10.3, 1.10.2, 1.10.1, 1.10.0, 1.9.0, 1.8.7, 1.8.6, 1.8.5, 1.8.4, 1.8.3, 1.8.2, 1.8.1, 1.8.0, 1.7.0, 1.6.1, 1.6.0, 1.5.0, 1.4.0, 1.3.5, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_NeoPixel",
@@ -2555,8 +2555,8 @@
     },
     {
         "name": "Adafruit Unified Sensor",
-        "version": "1.1.15",
-        "versions": "1.1.15, 1.1.14, 1.1.12, 1.1.11, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.15, 1.1.14, 1.1.12, 1.1.11, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Adafruit <info@adafruit.com>",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_Sensor",
@@ -2620,8 +2620,8 @@
     },
     {
         "name": "Adafruit GFX Library",
-        "version": "2.0.0",
-        "versions": "2.0.0, 1.13.0, 1.12.6, 1.12.5, 1.12.4, 1.12.3, 1.12.2, 1.12.1, 1.12.0, 1.11.11, 1.11.10, 1.11.9, 1.11.8, 1.11.7, 1.11.5, 1.11.4, 1.11.3, 1.11.2, 1.11.1, 1.11.0, 1.10.14, 1.10.13, 1.10.12, 1.10.11, 1.10.10, 1.10.9, 1.10.8, 1.10.7, 1.10.6, 1.10.5, 1.10.4, 1.10.3, 1.10.2, 1.10.1, 1.10.0, 1.9.0, 1.8.5, 1.8.4, 1.8.3, 1.8.2, 1.8.1, 1.8.0, 1.7.5, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.1, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.14, 1.4.13, 1.4.12, 1.4.11, 1.4.10, 1.4.9, 1.4.8, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.6, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
+        "version": "2.0.1",
+        "versions": "2.0.1, 2.0.0, 1.13.0, 1.12.6, 1.12.5, 1.12.4, 1.12.3, 1.12.2, 1.12.1, 1.12.0, 1.11.11, 1.11.10, 1.11.9, 1.11.8, 1.11.7, 1.11.5, 1.11.4, 1.11.3, 1.11.2, 1.11.1, 1.11.0, 1.10.14, 1.10.13, 1.10.12, 1.10.11, 1.10.10, 1.10.9, 1.10.8, 1.10.7, 1.10.6, 1.10.5, 1.10.4, 1.10.3, 1.10.2, 1.10.1, 1.10.0, 1.9.0, 1.8.5, 1.8.4, 1.8.3, 1.8.2, 1.8.1, 1.8.0, 1.7.5, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.1, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.14, 1.4.13, 1.4.12, 1.4.11, 1.4.10, 1.4.9, 1.4.8, 1.4.7, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.6, 1.3.4, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.2.9, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit-GFX-Library",
@@ -4536,8 +4536,8 @@
     },
     {
         "name": "DallasTemperature",
-        "version": "4.0.6",
-        "versions": "4.0.6, 4.0.5, 4.0.4, 4.0.3, 4.0.2, 4.0.1, 3.9.0, 3.8.0, 3.7.9, 3.7.6, 3.7.5, 3.7.2",
+        "version": "4.1.0",
+        "versions": "4.1.0, 4.0.6, 4.0.5, 4.0.4, 4.0.3, 4.0.2, 4.0.1, 3.9.0, 3.8.0, 3.7.9, 3.7.6, 3.7.5, 3.7.2",
         "author": "Miles Burton <mail@milesburton.com>, Tim Newsome <nuisance@casualhacker.net>, Guil Barros <gfbarros@bappos.com>, Rob Tillaart <rob.tillaart@gmail.com>",
         "maintainer": "Miles Burton <mail@milesburton.com>",
         "website": "https://github.com/milesburton/Arduino-Temperature-Control-Library",
@@ -14262,8 +14262,8 @@
     },
     {
         "name": "Adafruit SPIFlash",
-        "version": "5.1.3",
-        "versions": "5.1.3, 5.1.1, 5.1.0, 5.0.1, 5.0.0, 4.3.4, 4.3.3, 4.3.2, 4.3.1, 4.3.0, 4.2.1, 4.2.0, 4.1.3, 4.1.1, 4.0.0, 3.11.0, 3.10.0, 3.9.2, 3.9.1, 3.9.0, 3.8.0, 3.7.1, 3.7.0, 3.6.1, 3.6.0, 3.5.2, 3.5.1, 3.5.0, 3.4.3, 3.4.2, 3.4.1, 3.4.0, 3.3.6, 3.3.5, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.2, 3.2.1, 3.2.0, 3.1.6, 3.1.5, 3.1.4, 3.1.3, 3.1.1, 3.1.0, 3.0.1, 3.0.0, 2.0.2, 2.0.1, 2.0.0, 1.2.0, 1.1.0, 1.0.8, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.1, 1.0.0",
+        "version": "5.1.4",
+        "versions": "5.1.4, 5.1.3, 5.1.1, 5.1.0, 5.0.1, 5.0.0, 4.3.4, 4.3.3, 4.3.2, 4.3.1, 4.3.0, 4.2.1, 4.2.0, 4.1.3, 4.1.1, 4.0.0, 3.11.0, 3.10.0, 3.9.2, 3.9.1, 3.9.0, 3.8.0, 3.7.1, 3.7.0, 3.6.1, 3.6.0, 3.5.2, 3.5.1, 3.5.0, 3.4.3, 3.4.2, 3.4.1, 3.4.0, 3.3.6, 3.3.5, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.2, 3.2.1, 3.2.0, 3.1.6, 3.1.5, 3.1.4, 3.1.3, 3.1.1, 3.1.0, 3.0.1, 3.0.0, 2.0.2, 2.0.1, 2.0.0, 1.2.0, 1.1.0, 1.0.8, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_SPIFlash",
@@ -16836,8 +16836,8 @@
     },
     {
         "name": "Adafruit seesaw Library",
-        "version": "1.7.10",
-        "versions": "1.7.10, 1.7.9, 1.7.8, 1.7.7, 1.7.6, 1.7.5, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.3, 1.6.2, 1.6.1, 1.6.0, 1.5.10, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.0, 1.1.12, 1.1.11, 1.1.10, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.0.1, 1.0.0",
+        "version": "1.8.0",
+        "versions": "1.8.0, 1.7.10, 1.7.9, 1.7.8, 1.7.7, 1.7.6, 1.7.5, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.3, 1.6.2, 1.6.1, 1.6.0, 1.5.10, 1.5.9, 1.5.8, 1.5.7, 1.5.6, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.5.0, 1.4.6, 1.4.5, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.0, 1.1.12, 1.1.11, 1.1.10, 1.1.9, 1.1.8, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_Seesaw",
@@ -19119,8 +19119,8 @@
     },
     {
         "name": "Adafruit DAP library",
-        "version": "1.9.0",
-        "versions": "1.9.0, 1.8.5, 1.8.4, 1.8.3, 1.8.2, 1.8.1, 1.8.0, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.0, 1.5.0, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.2, 1.2.1, 1.2.0, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.10.0",
+        "versions": "1.10.0, 1.9.0, 1.8.5, 1.8.4, 1.8.3, 1.8.2, 1.8.1, 1.8.0, 1.7.4, 1.7.3, 1.7.2, 1.7.1, 1.7.0, 1.6.0, 1.5.0, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.2, 1.2.1, 1.2.0, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_DAP",
@@ -24394,8 +24394,8 @@
     },
     {
         "name": "Adafruit EPD",
-        "version": "4.6.16",
-        "versions": "4.6.16, 4.6.15, 4.6.14, 4.6.13, 4.6.11, 4.6.10, 4.6.9, 4.6.8, 4.6.7, 4.6.6, 4.6.5, 4.6.4, 4.6.3, 4.6.2, 4.6.1, 4.6.0, 4.5.6, 4.5.5, 4.5.4, 4.5.3, 4.5.2, 4.5.1, 4.5.0, 4.4.5, 4.4.4, 4.4.3, 4.4.2, 4.4.1, 4.4.0, 4.3.3, 4.3.2, 4.3.1, 4.3.0, 4.2.0, 4.1.0, 4.0.5, 4.0.4, 4.0.3, 4.0.2, 4.0.1, 4.0.0, 3.0.0, 2.5.3, 2.5.2, 2.5.1, 2.4.3, 2.4.2, 2.4.1, 2.3.0, 2.2.0, 2.1.1, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "4.6.17",
+        "versions": "4.6.17, 4.6.16, 4.6.15, 4.6.14, 4.6.13, 4.6.11, 4.6.10, 4.6.9, 4.6.8, 4.6.7, 4.6.6, 4.6.5, 4.6.4, 4.6.3, 4.6.2, 4.6.1, 4.6.0, 4.5.6, 4.5.5, 4.5.4, 4.5.3, 4.5.2, 4.5.1, 4.5.0, 4.4.5, 4.4.4, 4.4.3, 4.4.2, 4.4.1, 4.4.0, 4.3.3, 4.3.2, 4.3.1, 4.3.0, 4.2.0, 4.1.0, 4.0.5, 4.0.4, 4.0.3, 4.0.2, 4.0.1, 4.0.0, 3.0.0, 2.5.3, 2.5.2, 2.5.1, 2.4.3, 2.4.2, 2.4.1, 2.3.0, 2.2.0, 2.1.1, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_EPD",
@@ -33477,8 +33477,8 @@
     },
     {
         "name": "Adafruit TinyUSB Library",
-        "version": "3.8.2",
-        "versions": "3.8.2, 3.8.1, 3.7.7, 3.7.6, 3.7.5, 3.7.4, 3.7.3, 3.7.2, 3.7.1, 3.7.0, 3.6.1, 3.6.0, 3.5.0, 3.4.5, 3.4.4, 3.4.3, 3.4.2, 3.4.1, 3.4.0, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.0, 3.1.5, 3.1.4, 3.1.3, 3.1.1, 3.1.0, 3.0.0, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.8, 2.2.7, 2.2.6, 2.2.5, 2.2.4, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.0, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.18.4, 1.18.3, 1.18.1, 1.18.0, 1.17.1, 1.17.0, 1.16.0, 1.14.4, 1.14.3, 1.14.2, 1.14.1, 1.14.0, 1.13.3, 1.13.2, 1.13.1, 1.12.0, 1.11.0, 1.10.3, 1.10.2, 1.10.1, 1.10.0, 1.9.4, 1.9.3, 1.9.2, 1.9.1, 1.9.0, 1.8.0, 1.7.1, 1.7.0, 1.6.0, 1.5.0, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.1.0, 1.0.3, 1.0.1, 1.0.0, 0.10.5, 0.10.4, 0.10.2, 0.10.1, 0.10.0, 0.9.1, 0.9.0, 0.8.2, 0.8.1, 0.8.0, 0.7.1, 0.7.0, 0.6.0, 0.5.0, 0.0.1",
+        "version": "3.8.3",
+        "versions": "3.8.3, 3.8.2, 3.8.1, 3.7.7, 3.7.6, 3.7.5, 3.7.4, 3.7.3, 3.7.2, 3.7.1, 3.7.0, 3.6.1, 3.6.0, 3.5.0, 3.4.5, 3.4.4, 3.4.3, 3.4.2, 3.4.1, 3.4.0, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.0, 3.1.5, 3.1.4, 3.1.3, 3.1.1, 3.1.0, 3.0.0, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.8, 2.2.7, 2.2.6, 2.2.5, 2.2.4, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.0, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.18.4, 1.18.3, 1.18.1, 1.18.0, 1.17.1, 1.17.0, 1.16.0, 1.14.4, 1.14.3, 1.14.2, 1.14.1, 1.14.0, 1.13.3, 1.13.2, 1.13.1, 1.12.0, 1.11.0, 1.10.3, 1.10.2, 1.10.1, 1.10.0, 1.9.4, 1.9.3, 1.9.2, 1.9.1, 1.9.0, 1.8.0, 1.7.1, 1.7.0, 1.6.0, 1.5.0, 1.4.4, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.3, 1.3.2, 1.3.1, 1.3.0, 1.1.0, 1.0.3, 1.0.1, 1.0.0, 0.10.5, 0.10.4, 0.10.2, 0.10.1, 0.10.0, 0.9.1, 0.9.0, 0.8.2, 0.8.1, 0.8.0, 0.7.1, 0.7.0, 0.6.0, 0.5.0, 0.0.1",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_TinyUSB_Arduino",
@@ -46139,8 +46139,8 @@
     },
     {
         "name": "DABShield",
-        "version": "2.1.5",
-        "versions": "2.1.5, 2.1.4, 2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.4.0, 1.3.0, 1.2.0, 1.1.3, 1.1.2",
+        "version": "2.1.6",
+        "versions": "2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.8, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3, 2.0.2, 2.0.1, 1.5.5, 1.5.4, 1.5.3, 1.5.2, 1.5.1, 1.4.0, 1.3.0, 1.2.0, 1.1.3, 1.1.2",
         "author": "Adrian Verity <adrian@dabshield.com>",
         "maintainer": "Adrian Verity <adrian@dabshield.com>",
         "website": "http://dabshield.com/",
@@ -62135,8 +62135,8 @@
     },
     {
         "name": "AT42QT",
-        "version": "0.7.2",
-        "versions": "0.7.2, 0.7.1, 0.7.0, 0.6.0, 0.5.0, 0.4.0, 0.3.0, 0.2.0, 0.1.0",
+        "version": "0.8.0",
+        "versions": "0.8.0, 0.7.3, 0.7.2, 0.7.1, 0.7.0, 0.6.0, 0.5.0, 0.4.0, 0.3.0, 0.2.0, 0.1.0",
         "author": "Peter Polidoro <peter@polidoro.io>",
         "maintainer": "Peter Polidoro <peter@polidoro.io>",
         "website": "https://github.com/janelia-arduino/AT42QT",
@@ -72435,8 +72435,8 @@
     },
     {
         "name": "ESP32-USB-Soft-Host",
-        "version": "0.2.1",
-        "versions": "0.2.1, 0.2.0, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1",
+        "version": "1.0.0",
+        "versions": "1.0.0, 0.2.1, 0.2.0, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1",
         "author": "tobozo <tobozo@noreply.github.com>",
         "maintainer": "tobozo <tobozo@noreply.github.com>",
         "website": "https://github.com/tobozo/ESP32-USB-Soft-Host",
@@ -93569,8 +93569,8 @@
     },
     {
         "name": "GFX4dESP32",
-        "version": "1.3.0",
-        "versions": "1.3.0, 1.2.1, 1.2.0, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.4.0",
+        "versions": "1.4.0, 1.3.0, 1.2.1, 1.2.0, 1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "4D Systems Pty Ltd",
         "maintainer": "4D Systems Pty Ltd <engineering@4dsystems.com.au>",
         "website": "https://github.com/4dsystems/GFX4dESP32",
@@ -111134,8 +111134,8 @@
     },
     {
         "name": "PenguinBotLib",
-        "version": "1.0.4",
-        "versions": "1.0.4, 1.0.1, 1.0.0",
+        "version": "1.0.6",
+        "versions": "1.0.6, 1.0.4, 1.0.1, 1.0.0",
         "author": "Giulio Pons",
         "maintainer": "Giulio Pons <giulio@barattalo.it>",
         "website": "https://github.com/giuliopons/PenguinBotLib",
@@ -129984,8 +129984,8 @@
     },
     {
         "name": "QuarkX",
-        "version": "1.2.0",
-        "versions": "1.2.0, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.3.0",
+        "versions": "1.3.0, 1.2.0, 1.1.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "Pierluigi Budel",
         "maintainer": "Pierluigi Budel",
         "website": "https://github.com/pbudel/QuarkX",
@@ -143371,8 +143371,8 @@
     },
     {
         "name": "DashlyClient",
-        "version": "2.5.0",
-        "versions": "2.5.0, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
+        "version": "2.5.3",
+        "versions": "2.5.3, 2.5.2, 2.5.1, 2.5.0, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.2.0, 2.1.2, 2.1.0, 1.0.1, 1.0.0",
         "author": "Arsen Vardanyan (DashlyIoT)",
         "maintainer": "DashlyIoT <info@dashlyiot.com>",
         "website": "https://github.com/Unical-A/DashlyClient",
@@ -150589,8 +150589,8 @@
     },
     {
         "name": "Bellows",
-        "version": "0.1.2",
-        "versions": "0.1.2, 0.1.1, 0.1.0",
+        "version": "0.2.1",
+        "versions": "0.2.1, 0.2.0, 0.1.2, 0.1.1, 0.1.0",
         "author": "Moheeb Zara",
         "maintainer": "Moheeb Zara",
         "website": "https://github.com/virgilvox/bellowsjs",
@@ -151827,7 +151827,7 @@
         "category": "Communication",
         "architectures": "esp32, esp8266",
         "types": "Contributed",
-        "repository": "https://github.com/flova-platform/flova-firmware.git",
+        "repository": "https://github.com/flova-platform/flova-sdk.git",
         "dependencies": [
             "ArduinoJson"
         ]
@@ -153109,8 +153109,8 @@
     },
     {
         "name": "Adafruit Monster Eyes",
-        "version": "2.3.0",
-        "versions": "2.3.0, 2.2.0, 2.1.0, 2.0.0",
+        "version": "2.3.1",
+        "versions": "2.3.1, 2.3.0, 2.2.0, 2.1.0, 2.0.0",
         "author": "Adafruit Industries",
         "maintainer": "Adafruit Industries",
         "website": "https://github.com/adafruit/Adafruit_Monster_Eyes",
@@ -154460,8 +154460,8 @@
     },
     {
         "name": "DevLab_DPad",
-        "version": "1.0.1",
-        "versions": "1.0.1, 1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.1, 1.0.0",
         "author": "UNIT Electronics MX",
         "maintainer": "Adrian Rabadan, Cesar Bautista, Jonathan Mejorado, Fernando Flores",
         "website": "https://github.com/UNIT-Electronics-MX/unit_devlab_dpad_library",
@@ -158822,8 +158822,8 @@
     },
     {
         "name": "BoopFace Embedded",
-        "version": "0.2.2",
-        "versions": "0.2.2, 0.2.1, 0.1.0",
+        "version": "0.2.3",
+        "versions": "0.2.3, 0.2.2, 0.2.1, 0.1.0",
         "author": "CX ArtLab",
         "maintainer": "CX ArtLab",
         "website": "https://github.com/CX-ArtLab/boopface",
@@ -159172,10 +159172,10 @@
     },
     {
         "name": "TCAN4x5x",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.2.1",
+        "versions": "1.2.1, 1.2.0, 1.0.0",
         "author": "George Papamichail",
-        "maintainer": "George Papamichail <gi0rg0spapamichailgit@gmail.com> <georgepapamichail11@gmail.com>",
+        "maintainer": "George Papamichail <georgepapamichail11@gmail.com>",
         "website": "https://github.com/Hyperion-Robotics/TCAN4x5x",
         "category": "Communication",
         "architectures": "*",
@@ -160190,15 +160190,15 @@
     },
     {
         "name": "I2C_microSD_Expansion",
-        "version": "0.1.52",
-        "versions": "0.1.52, 0.1.50, 0.1.49, 0.1.45, 0.1.44, 0.1.43, 0.1.42, 0.1.31",
-        "author": "I2C microSD Expansion contributors",
-        "maintainer": "I2C microSD Expansion contributors",
-        "website": "https://github.com/syntax1269/I2C-microSD-Expansion",
+        "version": "0.1.58",
+        "versions": "0.1.58, 0.1.56, 0.1.52, 0.1.50, 0.1.49, 0.1.45, 0.1.44, 0.1.43, 0.1.42, 0.1.31",
+        "author": "syntax1269",
+        "maintainer": "syntax1269",
+        "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
         "category": "Data Storage",
         "architectures": "*",
         "types": "Contributed",
-        "repository": "https://github.com/syntax1269/I2C-microSD-Expansion.git",
+        "repository": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino.git",
         "dependencies": [
             ""
         ]
@@ -160610,22 +160610,6 @@
         "repository": "https://github.com/alpochete/AJoystick.git",
         "dependencies": [
             ""
-        ]
-    },
-    {
-        "name": "ESP3C28P",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.1, 1.0.0",
-        "author": "Charles Vaillancourt",
-        "maintainer": "Charles Vaillancourt",
-        "website": "https://github.com/placidanomaly/esp32s3_28",
-        "category": "Uncategorized",
-        "architectures": "*",
-        "types": "Contributed",
-        "repository": "https://github.com/placidanomaly/ES3C28P.git",
-        "dependencies": [
-            "lvgl",
-            "bodmer/TFT_eSPI"
         ]
     },
     {
@@ -161715,21 +161699,6 @@
         ]
     },
     {
-        "name": "RD_mazesolver",
-        "version": "1.0.0",
-        "versions": "1.0.0",
-        "author": "robiduck",
-        "maintainer": "robiduck",
-        "website": "https://github.com/robiduck/RD_mazesolver",
-        "category": "Device Control",
-        "architectures": "avr",
-        "types": "Contributed",
-        "repository": "https://github.com/robiduck/RD_mazesolver.git",
-        "dependencies": [
-            ""
-        ]
-    },
-    {
         "name": "Quack_v1",
         "version": "1.0.0",
         "versions": "1.0.0",
@@ -162012,15 +161981,15 @@
         "category": "Sensors",
         "architectures": "esp32",
         "types": "Contributed",
-        "repository": "https://github.com/nulllab-arduino/nulllab_ab_encoder_arduino_lib.git",
+        "repository": "https://github.com/nulllab-arduino/ab_encoder_arduino_lib.git",
         "dependencies": [
             "cyfney-cpp"
         ]
     },
     {
         "name": "NextreeIoT",
-        "version": "0.5.2",
-        "versions": "0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.0, 0.2.1",
+        "version": "0.5.3",
+        "versions": "0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.0, 0.2.1",
         "author": "Nextree",
         "maintainer": "Nextree <support@nextree.id>",
         "website": "https://github.com/nextreeid/nextree-iot-firmware",
@@ -162680,8 +162649,8 @@
     },
     {
         "name": "AgentRuntimeEdge",
-        "version": "0.1.1",
-        "versions": "0.1.1, 0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.1, 0.1.0",
         "author": "AgentRuntime Labs",
         "maintainer": "AgentRuntime Labs",
         "website": "https://github.com/agentruntime-io/edge-arduino",
@@ -162692,6 +162661,67 @@
         "dependencies": [
             "ArduinoJson",
             "WebSockets"
+        ]
+    },
+    {
+        "name": "ES3C28P",
+        "version": "2.0.0",
+        "versions": "2.0.0, 1.2.0",
+        "author": "Charles Vaillancourt",
+        "maintainer": "Charles Vaillancourt",
+        "website": "https://github.com/placidanomaly/ES3C28P",
+        "category": "Uncategorized",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/placidanomaly/ES3C28P.git",
+        "dependencies": [
+            "lvgl",
+            "TFT_eSPI"
+        ]
+    },
+    {
+        "name": "ESP32 BleKey",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
+        "author": "TheReider",
+        "maintainer": "TheReider",
+        "website": "https://github.com/TheReider/BleKey",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/TheReider/BleKey.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "ThingsLink_ESP_SDK",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "ThingsLink",
+        "maintainer": "ThingsLink",
+        "website": "https://github.com/chenbaiju/thingslink-esp-sdk",
+        "category": "Communication",
+        "architectures": "esp32, esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/chenbaiju/thingslink-esp-sdk.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "SenseCAPPHECLib",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Jesús Bejarano Q. <jbejarano@preciseiot.com>",
+        "maintainer": "Jesús Bejarano Q. <jbejarano@preciseiot.com>",
+        "website": "https://github.com/Precise-IoT-Labs/SenseCAPPHECLib",
+        "category": "Sensors",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/Precise-IoT-Labs/SenseCAPPHECLib.git",
+        "dependencies": [
+            ""
         ]
     }
 ]
