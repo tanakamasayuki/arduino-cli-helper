@@ -123732,8 +123732,8 @@
     },
     {
         "name": "UM SeriesD Helper",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "3.0.0",
+        "versions": "3.0.0, 1.0.0",
         "author": "UnexpectedMaker",
         "maintainer": "UnexpectedMaker",
         "website": "https://github.com/UnexpectedMaker/seriesd_arduino_helper",
@@ -160235,8 +160235,8 @@
     },
     {
         "name": "BoxIO",
-        "version": "1.3.0",
-        "versions": "1.3.0, 1.2.4, 1.2.3",
+        "version": "1.4.0",
+        "versions": "1.4.0, 1.3.0, 1.2.4, 1.2.3",
         "author": "Box IO",
         "maintainer": "Box IO <kasey@krmsproducts.net>",
         "website": "https://www.box-io.com",
@@ -160753,8 +160753,8 @@
     },
     {
         "name": "WiFiClientSecureUdp",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0",
         "author": "Andre Lorbach",
         "maintainer": "Andre Lorbach <1675286+alorbach@users.noreply.github.com>",
         "website": "https://github.com/alorbach/wificlientsecureudp",
@@ -162188,8 +162188,8 @@
     },
     {
         "name": "NextIoTCore",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-core",
@@ -162203,8 +162203,8 @@
     },
     {
         "name": "NextIoT",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino",
@@ -162218,8 +162218,8 @@
     },
     {
         "name": "NextIoTControl",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-control",
@@ -162233,8 +162233,8 @@
     },
     {
         "name": "NextIoTMqtt",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-mqtt",
@@ -162249,8 +162249,8 @@
     },
     {
         "name": "NextIoTOta",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-ota",
@@ -162265,8 +162265,8 @@
     },
     {
         "name": "NextIoTRadio",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-radio",
@@ -162280,8 +162280,8 @@
     },
     {
         "name": "NextIoTSetup",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-setup",
@@ -162667,8 +162667,8 @@
     },
     {
         "name": "ES3C28P",
-        "version": "2.1.1",
-        "versions": "2.1.1, 2.1.0, 2.0.0, 1.2.0",
+        "version": "2.2.0",
+        "versions": "2.2.0, 2.1.1, 2.1.0, 2.0.0, 1.2.0",
         "author": "Charles Vaillancourt",
         "maintainer": "Charles Vaillancourt",
         "website": "https://github.com/placidanomaly/ES3C28P",
@@ -162728,8 +162728,8 @@
     },
     {
         "name": "RPINOW",
-        "version": "1.0.0",
-        "versions": "1.0.0, 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0, 0.0.6, 0.0.5, 0.0.4, 0.0.3, 0.0.2",
         "author": "chrmlinux",
         "maintainer": "chrmlinux",
         "website": "https://github.com/chrmlinux",
@@ -163216,8 +163216,8 @@
     },
     {
         "name": "boxrig",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "Kouji Matsui",
         "maintainer": "Kouji Matsui <k@kekyo.net>",
         "website": "https://github.com/kekyo/boxrig",
@@ -163257,6 +163257,36 @@
         "repository": "https://github.com/ngandimoun/chrysty-arduino.git",
         "dependencies": [
             "ArduinoJson"
+        ]
+    },
+    {
+        "name": "MinShell",
+        "version": "0.9.0",
+        "versions": "0.9.0",
+        "author": "Serkan KAYGIN",
+        "maintainer": "Serkan KAYGIN",
+        "website": "https://github.com/skaygin/min-shell",
+        "category": "Communication",
+        "architectures": "avr, esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/skaygin/min-shell.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "DESFire_AC",
+        "version": "1.0.1",
+        "versions": "1.0.1",
+        "author": "AndroidCrypto androidcrypto@gmx.de",
+        "maintainer": "AndroidCrypto",
+        "website": "https://github.com/AndroidCrypto/DESFire_AC",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/AndroidCrypto/DESFire_AC.git",
+        "dependencies": [
+            "Adafruit PN532"
         ]
     }
 ]
