@@ -31501,8 +31501,8 @@
     },
     {
         "name": "ServoEasing",
-        "version": "3.6.0",
-        "versions": "3.6.0, 3.5.0, 3.4.0, 3.3.0, 3.2.1, 3.2.0, 3.1.0, 3.0.0, 2.4.1, 2.4.0, 2.3.4, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.0, 2.1.1, 2.1.0, 2.0.0, 1.6.1, 1.6.0, 1.5.2, 1.5.1, 1.5.0, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.0, 1.1.0, 1.0.0",
+        "version": "4.0.0",
+        "versions": "4.0.0, 3.6.0, 3.5.0, 3.4.0, 3.3.0, 3.2.1, 3.2.0, 3.1.0, 3.0.0, 2.4.1, 2.4.0, 2.3.4, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.0, 2.1.1, 2.1.0, 2.0.0, 1.6.1, 1.6.0, 1.5.2, 1.5.1, 1.5.0, 1.4.3, 1.4.2, 1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.0, 1.1.0, 1.0.0",
         "author": "Armin Joachimsmeyer",
         "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
         "website": "https://github.com/ArminJo/ServoEasing",
@@ -31531,8 +31531,8 @@
     },
     {
         "name": "PlayRtttl",
-        "version": "2.2.0",
-        "versions": "2.2.0, 2.1.0, 2.0.1, 2.0.0, 1.4.2, 1.4.1, 1.4.0, 1.3.0, 1.2.2, 1.2.1, 1.2.0, 1.1.0, 1.0.0",
+        "version": "2.3.0",
+        "versions": "2.3.0, 2.2.0, 2.1.0, 2.0.1, 2.0.0, 1.4.2, 1.4.1, 1.4.0, 1.3.0, 1.2.2, 1.2.1, 1.2.0, 1.1.0, 1.0.0",
         "author": "Armin Joachimsmeyer",
         "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
         "website": "https://github.com/ArminJo/PlayRtttl",
@@ -79389,8 +79389,8 @@
     },
     {
         "name": "LCDBigNumbers",
-        "version": "1.2.3",
-        "versions": "1.2.3, 1.2.2, 1.2.1, 1.1.1, 1.1.0, 1.0.0",
+        "version": "1.3.0",
+        "versions": "1.3.0, 1.2.3, 1.2.2, 1.2.1, 1.1.1, 1.1.0, 1.0.0",
         "author": "Armin Joachimsmeyer",
         "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
         "website": "https://github.com/ArminJo/LCDBigNumbers",
@@ -83376,8 +83376,8 @@
     },
     {
         "name": "uStepperS32",
-        "version": "1.3.1",
-        "versions": "1.3.1, 1.3.0, 1.2.0, 1.1.0, 1.0.0",
+        "version": "1.4.1",
+        "versions": "1.4.1, 1.4.0, 1.3.1, 1.3.0, 1.2.0, 1.1.0, 1.0.0",
         "author": "uStepper ApS",
         "maintainer": "Thomas Olsen (thomas@ustepper.com)",
         "website": "https://github.com/uStepper/uStepperS32/tree/master/",
@@ -120663,8 +120663,8 @@
     },
     {
         "name": "RockBLOCK-9704",
-        "version": "1.1.4",
-        "versions": "1.1.4, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0, 0.1.31, 0.1.30, 0.1.29, 0.1.28, 0.1.27, 0.1.26, 0.1.25, 0.1.24, 0.1.23, 0.1.22, 0.1.21, 0.1.20, 0.1.19, 0.1.18",
+        "version": "1.1.5",
+        "versions": "1.1.5, 1.1.4, 1.1.2, 1.1.1, 1.1.0, 1.0.2, 1.0.1, 1.0.0, 0.1.31, 0.1.30, 0.1.29, 0.1.28, 0.1.27, 0.1.26, 0.1.25, 0.1.24, 0.1.23, 0.1.22, 0.1.21, 0.1.20, 0.1.19, 0.1.18",
         "author": "Ground Control",
         "maintainer": "help@groundcontrol.com",
         "website": "https://github.com/rock7/RockBLOCK-9704",
@@ -162667,8 +162667,8 @@
     },
     {
         "name": "ES3C28P",
-        "version": "2.2.0",
-        "versions": "2.2.0, 2.1.1, 2.1.0, 2.0.0, 1.2.0",
+        "version": "2.2.2",
+        "versions": "2.2.2, 2.2.0, 2.1.1, 2.1.0, 2.0.0, 1.2.0",
         "author": "Charles Vaillancourt",
         "maintainer": "Charles Vaillancourt",
         "website": "https://github.com/placidanomaly/ES3C28P",
@@ -163231,8 +163231,8 @@
     },
     {
         "name": "DeltaMotion",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
         "author": "DeltaMotion contributors",
         "maintainer": "DeltaMotion contributors",
         "website": "https://github.com/2ruslan/DeltaMotion",
@@ -163393,6 +163393,51 @@
         "dependencies": [
             "WebSockets",
             "ArduinoJson"
+        ]
+    },
+    {
+        "name": "CBKeypad8574",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "C.B.Electronics",
+        "maintainer": "C.B.Electronics <info@cb-electronics.com>",
+        "website": "https://github.com/jumainrink/CBKeypad8574",
+        "category": "Signal Input/Output",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/jumainrink/CBKeypad8574.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MakersLLN PicoSonic",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "MakersLLN",
+        "maintainer": "MakersLLN <contact@makerslln.be>",
+        "website": "https://github.com/licheez/makers-lln-picosonic",
+        "category": "Sensors",
+        "architectures": "avr",
+        "types": "Contributed",
+        "repository": "https://github.com/licheez/makers-lln-picosonic.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "LinkBridge",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "Electrominds Engineering",
+        "maintainer": "Electrominds Engineering",
+        "website": "https://em-link-test.electrominds.workers.dev/",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/mireabdirashidmire-cloud/LinkBridge.git",
+        "dependencies": [
+            ""
         ]
     }
 ]
