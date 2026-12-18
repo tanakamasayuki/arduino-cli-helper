@@ -16478,7 +16478,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H415": {
     "name": "Generic CH32H415",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -17180,6 +17180,25 @@
             ]
         },
         {
+            "option": "v5ferratum",
+            "option_label": "V5F Branch Erratum",
+            "values": [
+                {
+                    "value": "noc",
+                    "value_label": "No compressed code (default)",
+                    "selected": true
+                },
+                {
+                    "value": "nlpoff",
+                    "value_label": "Compressed code, next-line prediction off"
+                },
+                {
+                    "value": "none",
+                    "value_label": "Compressed code, prediction on (unsafe)"
+                }
+            ]
+        },
+        {
             "option": "vio18",
             "option_label": "VIO18 Supply",
             "values": [
@@ -17203,6 +17222,29 @@
                 {
                     "value": "1v2",
                     "value_label": "1.2 V"
+                }
+            ]
+        },
+        {
+            "option": "appstart",
+            "option_label": "App Start",
+            "values": [
+                {
+                    "value": "flash",
+                    "value_label": "0x08000000 (default)",
+                    "selected": true
+                },
+                {
+                    "value": "slot0",
+                    "value_label": "0x08006000 (304 KB)"
+                },
+                {
+                    "value": "slot1",
+                    "value_label": "0x08052000 (304 KB)"
+                },
+                {
+                    "value": "slot2",
+                    "value_label": "0x0809E000 (304 KB)"
                 }
             ]
         },
@@ -17345,7 +17387,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H416": {
     "name": "Generic CH32H416",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -17888,6 +17930,25 @@
             ]
         },
         {
+            "option": "v5ferratum",
+            "option_label": "V5F Branch Erratum",
+            "values": [
+                {
+                    "value": "noc",
+                    "value_label": "No compressed code (default)",
+                    "selected": true
+                },
+                {
+                    "value": "nlpoff",
+                    "value_label": "Compressed code, next-line prediction off"
+                },
+                {
+                    "value": "none",
+                    "value_label": "Compressed code, prediction on (unsafe)"
+                }
+            ]
+        },
+        {
             "option": "vio18",
             "option_label": "VIO18 Supply",
             "values": [
@@ -17911,6 +17972,21 @@
                 {
                     "value": "1v2",
                     "value_label": "1.2 V"
+                }
+            ]
+        },
+        {
+            "option": "appstart",
+            "option_label": "App Start",
+            "values": [
+                {
+                    "value": "flash",
+                    "value_label": "0x08000000 (default)",
+                    "selected": true
+                },
+                {
+                    "value": "slot0",
+                    "value_label": "0x08006000 (304 KB)"
                 }
             ]
         },
@@ -18053,7 +18129,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H417": {
     "name": "Generic CH32H417",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -18943,6 +19019,25 @@
             ]
         },
         {
+            "option": "v5ferratum",
+            "option_label": "V5F Branch Erratum",
+            "values": [
+                {
+                    "value": "noc",
+                    "value_label": "No compressed code (default)",
+                    "selected": true
+                },
+                {
+                    "value": "nlpoff",
+                    "value_label": "Compressed code, next-line prediction off"
+                },
+                {
+                    "value": "none",
+                    "value_label": "Compressed code, prediction on (unsafe)"
+                }
+            ]
+        },
+        {
             "option": "vio18",
             "option_label": "VIO18 Supply",
             "values": [
@@ -18966,6 +19061,29 @@
                 {
                     "value": "1v2",
                     "value_label": "1.2 V"
+                }
+            ]
+        },
+        {
+            "option": "appstart",
+            "option_label": "App Start",
+            "values": [
+                {
+                    "value": "flash",
+                    "value_label": "0x08000000 (default)",
+                    "selected": true
+                },
+                {
+                    "value": "slot0",
+                    "value_label": "0x08006000 (304 KB)"
+                },
+                {
+                    "value": "slot1",
+                    "value_label": "0x08052000 (304 KB)"
+                },
+                {
+                    "value": "slot2",
+                    "value_label": "0x0809E000 (304 KB)"
                 }
             ]
         },
@@ -19108,7 +19226,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32L103": {
     "name": "Generic CH32L103",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -19634,7 +19752,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M007": {
     "name": "Generic CH32M007",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -20052,7 +20170,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M030": {
     "name": "Generic CH32M030",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -20448,7 +20566,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M103": {
     "name": "Generic CH32M103",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -20911,7 +21029,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V002": {
     "name": "Generic CH32V002",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -21306,7 +21424,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V003": {
     "name": "Generic CH32V003",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -21685,7 +21803,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V004": {
     "name": "Generic CH32V004",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -22064,7 +22182,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V005": {
     "name": "Generic CH32V005",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -22514,7 +22632,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V006": {
     "name": "Generic CH32V006",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -23012,7 +23130,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V007": {
     "name": "Generic CH32V007",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -23490,7 +23608,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V103": {
     "name": "Generic CH32V103",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -23831,6 +23949,25 @@
             ]
         },
         {
+            "option": "wdtautostart",
+            "option_label": "Watchdog Auto Start",
+            "values": [
+                {
+                    "value": "keep",
+                    "value_label": "Keep chip setting (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off: starts at wdtEnable() (factory)"
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: runs from power-on"
+                }
+            ]
+        },
+        {
             "option": "erase",
             "option_label": "Erase All Flash Before Sketch Upload",
             "values": [
@@ -23930,7 +24067,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V203": {
     "name": "Generic CH32V203",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -24460,7 +24597,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V205": {
     "name": "Generic CH32V205",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -25310,7 +25447,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V208": {
     "name": "Generic CH32V208",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -25820,7 +25957,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V303": {
     "name": "Generic CH32V303",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -26508,7 +26645,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V305": {
     "name": "Generic CH32V305",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -27137,7 +27274,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V307": {
     "name": "Generic CH32V307",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -27821,7 +27958,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V317": {
     "name": "Generic CH32V317",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -28481,7 +28618,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V407": {
     "name": "Generic CH32V407",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -29188,7 +29325,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V467": {
     "name": "Generic CH32V467",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -29891,7 +30028,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X033": {
     "name": "Generic CH32X033",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -30324,7 +30461,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X035": {
     "name": "Generic CH32X035",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -30833,7 +30970,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X305": {
     "name": "Generic CH32X305",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -31778,7 +31915,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X315": {
     "name": "Generic CH32X315",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -32975,7 +33112,7 @@
 },
   "ch32-riscv-ug:ch32rv:UIAPDUINO_V003_V14": {
     "name": "UIAPduino Pro Micro CH32V003 V1.4",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -33336,9 +33473,766 @@
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
+  "ch32-riscv-ug:ch32rv:WEACT_LA_V2": {
+    "name": "WeAct Logic Analyzer V2",
+    "version": "0.36.0",
+    "config_options": [
+        {
+            "option": "part",
+            "option_label": "Part Number",
+            "values": [
+                {
+                    "value": "ANY",
+                    "value_label": "CH32H417WEU6 (fixed on the WeAct Logic Analyzer V2)",
+                    "selected": true
+                }
+            ]
+        },
+        {
+            "option": "clock",
+            "option_label": "CPU Clock",
+            "values": [
+                {
+                    "value": "400",
+                    "value_label": "V5F 400 MHz, V3F 100 MHz (default)",
+                    "selected": true
+                }
+            ]
+        },
+        {
+            "option": "clocksrc",
+            "option_label": "Clock Source",
+            "values": [
+                {
+                    "value": "crystal",
+                    "value_label": "HSE 25 MHz crystal (default)",
+                    "selected": true
+                },
+                {
+                    "value": "internal",
+                    "value_label": "HSI internal"
+                }
+            ]
+        },
+        {
+            "option": "rtcclock",
+            "option_label": "RTC Clock",
+            "values": [
+                {
+                    "value": "internal",
+                    "value_label": "LSI internal (default)",
+                    "selected": true
+                },
+                {
+                    "value": "crystal",
+                    "value_label": "LSE 32.768 kHz crystal"
+                }
+            ]
+        },
+        {
+            "option": "opt",
+            "option_label": "Optimize",
+            "values": [
+                {
+                    "value": "oz",
+                    "value_label": "-Oz LTO: small (default)",
+                    "selected": true
+                },
+                {
+                    "value": "oz_saverestore",
+                    "value_label": "-Oz LTO save-restore: smallest, slower"
+                },
+                {
+                    "value": "os",
+                    "value_label": "-Os LTO: faster"
+                },
+                {
+                    "value": "o2",
+                    "value_label": "-O2 LTO: fast"
+                },
+                {
+                    "value": "o3",
+                    "value_label": "-O3 LTO: fastest"
+                },
+                {
+                    "value": "oz_nolto",
+                    "value_label": "-Oz no LTO"
+                }
+            ]
+        },
+        {
+            "option": "float",
+            "option_label": "Floating Point",
+            "values": [
+                {
+                    "value": "float_printf",
+                    "value_label": "Float, printf %f (default)",
+                    "selected": true
+                },
+                {
+                    "value": "float",
+                    "value_label": "Float"
+                },
+                {
+                    "value": "double",
+                    "value_label": "Double"
+                },
+                {
+                    "value": "double_printf",
+                    "value_label": "Double, printf %f"
+                },
+                {
+                    "value": "double_libc_printf",
+                    "value_label": "Double, libc printf %f %e %g (+6 KB)"
+                },
+                {
+                    "value": "double_libc_scanf",
+                    "value_label": "Double, libc scanf %f (+5 KB)"
+                },
+                {
+                    "value": "double_printf_scanf",
+                    "value_label": "Double, printf %f, libc scanf %f (+9 KB)"
+                },
+                {
+                    "value": "float_printf_scanf",
+                    "value_label": "Float, printf %f, libc scanf %f (+6 KB)"
+                },
+                {
+                    "value": "double_libc_printf_scanf",
+                    "value_label": "Double, libc printf/scanf %f %e %g (+9 KB)"
+                }
+            ]
+        },
+        {
+            "option": "parsefloat",
+            "option_label": "parseFloat",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto: as Floating Point (default)",
+                    "selected": true
+                },
+                {
+                    "value": "int",
+                    "value_label": "Integers only"
+                },
+                {
+                    "value": "float",
+                    "value_label": "Float"
+                },
+                {
+                    "value": "double",
+                    "value_label": "Double"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart1",
+            "option_label": "USART1",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pd13_pd12",
+                    "value_label": "TX:PD13, RX:PD12"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart2",
+            "option_label": "USART2",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pd5_pd6",
+                    "value_label": "TX:PD5, RX:PD6"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart3",
+            "option_label": "USART3",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pa13_pa14",
+                    "value_label": "TX:PA13, RX:PA14"
+                },
+                {
+                    "value": "pc10_pc11",
+                    "value_label": "TX:PC10, RX:PC11"
+                },
+                {
+                    "value": "pb10_pb11",
+                    "value_label": "TX:PB10, RX:PB11"
+                },
+                {
+                    "value": "pb10_pc11",
+                    "value_label": "TX:PB10, RX:PC11"
+                },
+                {
+                    "value": "pc10_pb11",
+                    "value_label": "TX:PC10, RX:PB11"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart4",
+            "option_label": "USART4",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pf4_pf3",
+                    "value_label": "TX:PF4, RX:PF3"
+                },
+                {
+                    "value": "pc6_pc7",
+                    "value_label": "TX:PC6, RX:PC7"
+                },
+                {
+                    "value": "pc6_pf3",
+                    "value_label": "TX:PC6, RX:PF3"
+                },
+                {
+                    "value": "pf4_pc7",
+                    "value_label": "TX:PF4, RX:PC7"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart5",
+            "option_label": "USART5",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pe0_pf5",
+                    "value_label": "TX:PE0, RX:PF5"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart6",
+            "option_label": "USART6",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pd1_pd0",
+                    "value_label": "TX:PD1, RX:PD0"
+                },
+                {
+                    "value": "pb9_pb8",
+                    "value_label": "TX:PB9, RX:PB8 [debug/strap pin]"
+                },
+                {
+                    "value": "pb9_pc11",
+                    "value_label": "TX:PB9, RX:PC11 [debug/strap pin]"
+                },
+                {
+                    "value": "pb9_pd0",
+                    "value_label": "TX:PB9, RX:PD0 [debug/strap pin]"
+                },
+                {
+                    "value": "pc10_pb8",
+                    "value_label": "TX:PC10, RX:PB8 [debug/strap pin]"
+                },
+                {
+                    "value": "pc10_pc11",
+                    "value_label": "TX:PC10, RX:PC11"
+                },
+                {
+                    "value": "pc10_pd0",
+                    "value_label": "TX:PC10, RX:PD0"
+                },
+                {
+                    "value": "pd1_pb8",
+                    "value_label": "TX:PD1, RX:PB8 [debug/strap pin]"
+                },
+                {
+                    "value": "pd1_pc11",
+                    "value_label": "TX:PD1, RX:PC11"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart7",
+            "option_label": "USART7",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pc12_pd2",
+                    "value_label": "TX:PC12, RX:PD2"
+                },
+                {
+                    "value": "pb13_pb12",
+                    "value_label": "TX:PB13, RX:PB12"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart8",
+            "option_label": "USART8",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pa15_pb3",
+                    "value_label": "TX:PA15, RX:PB3"
+                }
+            ]
+        },
+        {
+            "option": "pin_i2c1",
+            "option_label": "I2C1",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pb8_pb9",
+                    "value_label": "SCL:PB8, SDA:PB9 [debug/strap pin]"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "pin_i2c2",
+            "option_label": "I2C2",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pb10_pb11",
+                    "value_label": "SCL:PB10, SDA:PB11"
+                },
+                {
+                    "value": "pc0_pc1",
+                    "value_label": "SCL:PC0, SDA:PC1"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "pin_spi1",
+            "option_label": "SPI1",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pf5_pf3_pd7",
+                    "value_label": "SCK:PF5, MISO:PF3, MOSI:PD7"
+                },
+                {
+                    "value": "pa5_pf3_pd7",
+                    "value_label": "SCK:PA5, MISO:PF3, MOSI:PD7"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "pin_spi2",
+            "option_label": "SPI2",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pd3_pc2_pc3",
+                    "value_label": "SCK:PD3, MISO:PC2, MOSI:PC3"
+                },
+                {
+                    "value": "pb10_pb14_pc1",
+                    "value_label": "SCK:PB10, MISO:PB14, MOSI:PC1"
+                },
+                {
+                    "value": "pb10_pb14_pc3",
+                    "value_label": "SCK:PB10, MISO:PB14, MOSI:PC3"
+                },
+                {
+                    "value": "pb10_pc2_pc1",
+                    "value_label": "SCK:PB10, MISO:PC2, MOSI:PC1"
+                },
+                {
+                    "value": "pb10_pc2_pc3",
+                    "value_label": "SCK:PB10, MISO:PC2, MOSI:PC3"
+                },
+                {
+                    "value": "pb13_pb14_pc1",
+                    "value_label": "SCK:PB13, MISO:PB14, MOSI:PC1"
+                },
+                {
+                    "value": "pb13_pb14_pc3",
+                    "value_label": "SCK:PB13, MISO:PB14, MOSI:PC3"
+                },
+                {
+                    "value": "pb13_pc2_pc1",
+                    "value_label": "SCK:PB13, MISO:PC2, MOSI:PC1"
+                },
+                {
+                    "value": "pb13_pc2_pc3",
+                    "value_label": "SCK:PB13, MISO:PC2, MOSI:PC3"
+                },
+                {
+                    "value": "pd3_pb14_pc1",
+                    "value_label": "SCK:PD3, MISO:PB14, MOSI:PC1"
+                },
+                {
+                    "value": "pd3_pb14_pc3",
+                    "value_label": "SCK:PD3, MISO:PB14, MOSI:PC3"
+                },
+                {
+                    "value": "pd3_pc2_pc1",
+                    "value_label": "SCK:PD3, MISO:PC2, MOSI:PC1"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "pin_spi3",
+            "option_label": "SPI3",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pc10_pc11_pc12",
+                    "value_label": "SCK:PC10, MISO:PC11, MOSI:PC12"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "core",
+            "option_label": "CPU Core",
+            "values": [
+                {
+                    "value": "v5f",
+                    "value_label": "V5F (default)",
+                    "selected": true
+                },
+                {
+                    "value": "v3f",
+                    "value_label": "V3F"
+                }
+            ]
+        },
+        {
+            "option": "v5ferratum",
+            "option_label": "V5F Branch Erratum",
+            "values": [
+                {
+                    "value": "noc",
+                    "value_label": "No compressed code (default)",
+                    "selected": true
+                },
+                {
+                    "value": "nlpoff",
+                    "value_label": "Compressed code, next-line prediction off"
+                },
+                {
+                    "value": "none",
+                    "value_label": "Compressed code, prediction on (unsafe)"
+                }
+            ]
+        },
+        {
+            "option": "vio18",
+            "option_label": "VIO18 Supply",
+            "values": [
+                {
+                    "value": "3v3",
+                    "value_label": "3.3 V (PA5 sets the board's regulator) (default)",
+                    "selected": true
+                },
+                {
+                    "value": "strap",
+                    "value_label": "As WeAct's IAP leaves it (chip LDO on, PA5 not driven)"
+                },
+                {
+                    "value": "2v5",
+                    "value_label": "2.5 V (PA5 sets the board's regulator)"
+                },
+                {
+                    "value": "1v8",
+                    "value_label": "1.8 V (PA5 sets the board's regulator)"
+                },
+                {
+                    "value": "1v2",
+                    "value_label": "1.2 V (PA5 sets the board's regulator)"
+                }
+            ]
+        },
+        {
+            "option": "appstart",
+            "option_label": "App Start",
+            "values": [
+                {
+                    "value": "slot2",
+                    "value_label": "Slot 2 (0x0809E000, the user's slot) (default)",
+                    "selected": true
+                },
+                {
+                    "value": "flash",
+                    "value_label": "0x08000000: over WeAct's IAP (not for this board)"
+                },
+                {
+                    "value": "slot0",
+                    "value_label": "Slot 0 (0x08006000, over the logic analyzer)"
+                },
+                {
+                    "value": "slot1",
+                    "value_label": "Slot 1 (0x08052000, over the USB-serial + DAP)"
+                }
+            ]
+        },
+        {
+            "option": "wdtautostart",
+            "option_label": "Watchdog Auto Start",
+            "values": [
+                {
+                    "value": "keep",
+                    "value_label": "Keep chip setting (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off: starts at wdtEnable() (factory)"
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: runs from power-on"
+                }
+            ]
+        },
+        {
+            "option": "erase",
+            "option_label": "Erase All Flash Before Sketch Upload",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "Disabled (default)",
+                    "selected": true
+                },
+                {
+                    "value": "all",
+                    "value_label": "Enabled"
+                }
+            ]
+        },
+        {
+            "option": "unprotect",
+            "option_label": "Remove Read Protection Before Sketch Upload",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "Disabled (default)",
+                    "selected": true
+                },
+                {
+                    "value": "remove",
+                    "value_label": "Enabled (erases all flash)"
+                }
+            ]
+        },
+        {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
+            "option": "stack",
+            "option_label": "Stack Size",
+            "values": [
+                {
+                    "value": "16k",
+                    "value_label": "16 KB (default)",
+                    "selected": true
+                },
+                {
+                    "value": "512b",
+                    "value_label": "512 B"
+                },
+                {
+                    "value": "1k",
+                    "value_label": "1 KB"
+                },
+                {
+                    "value": "2k",
+                    "value_label": "2 KB"
+                },
+                {
+                    "value": "4k",
+                    "value_label": "4 KB"
+                },
+                {
+                    "value": "8k",
+                    "value_label": "8 KB"
+                },
+                {
+                    "value": "32k",
+                    "value_label": "32 KB"
+                },
+                {
+                    "value": "64k",
+                    "value_label": "64 KB"
+                }
+            ]
+        },
+        {
+            "option": "stackcheck",
+            "option_label": "Stack Check",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "Reset on overflow"
+                }
+            ]
+        }
+    ],
+    "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
+},
   "ch32-riscv-ug:ch32rv:WEACT_V003F4U6": {
     "name": "WeAct CH32V003F4U6 CoreBoard",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
@@ -33701,7 +34595,7 @@
 },
   "ch32-riscv-ug:ch32rv:WEACT_V006F8U6": {
     "name": "WeAct CH32V006F8U6 CoreBoard",
-    "version": "0.35.0",
+    "version": "0.36.0",
     "config_options": [
         {
             "option": "part",
