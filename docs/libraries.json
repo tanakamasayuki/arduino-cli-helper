@@ -31516,8 +31516,8 @@
     },
     {
         "name": "NeoPatterns",
-        "version": "3.5.0",
-        "versions": "3.5.0, 3.4.0, 3.3.1, 3.3.0, 3.2.0, 3.1.1, 3.1.0, 3.0.0, 2.3.1, 2.3.0, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.0, 2.0.0, 1.1.0, 1.0.1, 1.0.0",
+        "version": "4.0.0",
+        "versions": "4.0.0, 3.5.0, 3.4.0, 3.3.1, 3.3.0, 3.2.0, 3.1.1, 3.1.0, 3.0.0, 2.3.1, 2.3.0, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.0, 2.0.0, 1.1.0, 1.0.1, 1.0.0",
         "author": "Armin Joachimsmeyer",
         "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
         "website": "https://github.com/ArminJo/NeoPatterns",
@@ -31546,8 +31546,8 @@
     },
     {
         "name": "EasyButtonAtInt01",
-        "version": "3.4.1",
-        "versions": "3.4.1, 3.4.0, 3.3.1, 3.3.0, 3.2.0, 3.1.0, 3.0.0, 2.1.0, 2.0.0, 1.0.0",
+        "version": "4.0.0",
+        "versions": "4.0.0, 3.4.1, 3.4.0, 3.3.1, 3.3.0, 3.2.0, 3.1.0, 3.0.0, 2.1.0, 2.0.0, 1.0.0",
         "author": "Armin Joachimsmeyer",
         "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
         "website": "https://github.com/ArminJo/EasyButtonAtInt01",
@@ -45596,8 +45596,8 @@
     },
     {
         "name": "LcdMenu",
-        "version": "5.13.1",
-        "versions": "5.13.1, 5.13.0, 5.12.2, 5.12.1, 5.12.0, 5.11.3, 5.11.2, 5.11.1, 5.11.0, 5.10.0, 5.9.0, 5.8.0, 5.7.0, 5.6.0, 5.5.1, 5.5.0, 5.4.1, 5.4.0, 5.3.1, 5.3.0, 5.2.0, 5.1.0, 5.0.0, 4.2.0, 4.1.0, 4.0.0, 3.5.6, 3.5.5, 3.5.4, 3.5.3, 3.5.2, 3.5.1, 3.5.0, 3.4.0, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.0, 3.1.1, 3.1.0, 3.0.1, 3.0.0, 2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.0, 2.0.0-beta.2, 2.0.0-beta.1, 1.2.0, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "5.14.0",
+        "versions": "5.14.0, 5.13.1, 5.13.0, 5.12.2, 5.12.1, 5.12.0, 5.11.3, 5.11.2, 5.11.1, 5.11.0, 5.10.0, 5.9.0, 5.8.0, 5.7.0, 5.6.0, 5.5.1, 5.5.0, 5.4.1, 5.4.0, 5.3.1, 5.3.0, 5.2.0, 5.1.0, 5.0.0, 4.2.0, 4.1.0, 4.0.0, 3.5.6, 3.5.5, 3.5.4, 3.5.3, 3.5.2, 3.5.1, 3.5.0, 3.4.0, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.2.0, 3.1.1, 3.1.0, 3.0.1, 3.0.0, 2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.0, 2.0.0-beta.2, 2.0.0-beta.1, 1.2.0, 1.1.1, 1.1.0, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Forntoh Thomas <thomasforntoh@gmail.com>",
         "maintainer": "Forntoh Thomas <thomasforntoh@gmail.com>",
         "website": "https://lcdmenu.forntoh.dev",
@@ -103869,8 +103869,8 @@
     },
     {
         "name": "SparkFun IM19 IMU Arduino Library",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.1.0, 1.0.2, 1.0.1",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.1, 1.1.0, 1.0.2, 1.0.1",
         "author": "SparkFun Electronics",
         "maintainer": "SparkFun Electronics <sparkfun.com>",
         "website": "https://github.com/sparkfun/SparkFun_IM19_IMU_Arduino_Library",
@@ -148030,8 +148030,8 @@
     },
     {
         "name": "NetworkProfile",
-        "version": "0.13.0",
-        "versions": "0.13.0, 0.12.0, 0.11.3, 0.11.2, 0.11.1, 0.11.0, 0.10.1, 0.10.0, 0.9.0, 0.8.0, 0.7.0, 0.6.0, 0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.0",
+        "version": "0.14.0",
+        "versions": "0.14.0, 0.13.0, 0.12.0, 0.11.3, 0.11.2, 0.11.1, 0.11.0, 0.10.1, 0.10.0, 0.9.0, 0.8.0, 0.7.0, 0.6.0, 0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.0",
         "author": "Péter Soós",
         "maintainer": "Péter Soós",
         "website": "https://github.com/soosp/NetworkProfile",
@@ -148047,8 +148047,8 @@
     },
     {
         "name": "NetworkManager",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.1, 0.6.0, 0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.8, 0.1.7, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
+        "version": "0.7.1",
+        "versions": "0.7.1, 0.7.0, 0.6.1, 0.6.0, 0.5.3, 0.5.2, 0.5.1, 0.5.0, 0.4.1, 0.4.0, 0.3.0, 0.2.0, 0.1.8, 0.1.7, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
         "author": "Péter Soós <https://github.com/soosp>",
         "maintainer": "Péter Soós <https://github.com/soosp>",
         "website": "https://github.com/soosp/NetworkManager",
@@ -154322,8 +154322,8 @@
     },
     {
         "name": "ESP32-ICND2153-Panel",
-        "version": "0.2.0",
-        "versions": "0.2.0, 0.1.0",
+        "version": "0.3.0",
+        "versions": "0.3.0, 0.2.0, 0.1.0",
         "author": "n0cturnality",
         "maintainer": "n0cturnality",
         "website": "https://github.com/n0cturnality/ESP32-ICND2153-Panel",
@@ -163438,6 +163438,57 @@
         "repository": "https://github.com/mireabdirashidmire-cloud/LinkBridge.git",
         "dependencies": [
             ""
+        ]
+    },
+    {
+        "name": "OceanRemote",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "OceanRemote <admin@oceanremote.net>",
+        "maintainer": "OceanRemote <admin@oceanremote.net>",
+        "website": "https://oceanremote.net",
+        "category": "Communication",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/AdminOceanremote/OceanRemote.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "LumiHOME",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "lumistem-education <lumistem.education@gmail.com>",
+        "maintainer": "LumiSTEM Việt Nam <lumistem.education@gmail.com>",
+        "website": "https://github.com/lumistem-education/lumistem-lumihome",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/lumistem-education/lumistem-lumihome.git",
+        "dependencies": [
+            "Adafruit MCP23017 Arduino Library",
+            "Adafruit PWM Servo Driver Library",
+            "Adafruit ADS1X15",
+            "Adafruit BusIO"
+        ]
+    },
+    {
+        "name": "LumiBOT",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.0",
+        "author": "lumistem-education <lumistem.education@gmail.com>",
+        "maintainer": "LumiSTEM Việt Nam <lumistem.education@gmail.com>",
+        "website": "https://github.com/lumistem-education/lumistem-lumibot",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/lumistem-education/lumistem-lumibot.git",
+        "dependencies": [
+            "Adafruit MCP23017 Arduino Library",
+            "Adafruit PWM Servo Driver Library",
+            "Adafruit ADS1X15",
+            "Adafruit BusIO"
         ]
     }
 ]
