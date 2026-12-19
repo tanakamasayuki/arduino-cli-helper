@@ -118269,8 +118269,8 @@
     },
     {
         "name": "SensorHub",
-        "version": "1.0.2",
-        "versions": "1.0.2, 1.0.1, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "Saurav Sajeev",
         "maintainer": "Saurav Sajeev",
         "website": "https://github.com/styropyr0/SensorHub",
@@ -159412,8 +159412,8 @@
     },
     {
         "name": "ESPectre",
-        "version": "3.2.2",
-        "versions": "3.2.2, 3.2.1, 3.2.0",
+        "version": "3.2.3",
+        "versions": "3.2.3, 3.2.2, 3.2.1, 3.2.0",
         "author": "Francesco Pace <francesco.pace@espectre.dev>",
         "maintainer": "Francesco Pace <francesco.pace@espectre.dev>",
         "website": "https://espectre.dev/",
@@ -160341,8 +160341,8 @@
     },
     {
         "name": "SesEpaper",
-        "version": "2.2.0",
-        "versions": "2.2.0, 2.1.1, 2.1.0, 2.0.0",
+        "version": "2.4.0",
+        "versions": "2.4.0, 2.2.0, 2.1.1, 2.1.0, 2.0.0",
         "author": "DocBigs-Lab",
         "maintainer": "DocBigs-Lab",
         "website": "https://github.com/DocBigs-Lab/ses-imagotag-bwr-epaper",
@@ -161473,8 +161473,8 @@
     },
     {
         "name": "ESS_Motion2350Pro",
-        "version": "0.1.1",
-        "versions": "0.1.1, 0.1.0",
+        "version": "0.1.3",
+        "versions": "0.1.3, 0.1.2, 0.1.1, 0.1.0",
         "author": "ESS_Motion2350Pro contributors",
         "maintainer": "naruttre-hub",
         "website": "https://github.com/naruttre-hub/ESS_Motion2350Pro",
@@ -163366,13 +163366,13 @@
     },
     {
         "name": "Pinstream",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.0.500",
+        "versions": "1.0.500, 1.0.0",
         "author": "kururin-ittyan",
         "maintainer": "kururin-ittyan",
         "website": "https://github.com/kururin-ittyan/Pinstream",
         "category": "Device Control",
-        "architectures": "avr, esp32, rp2040",
+        "architectures": "avr, esp32, rp2040, renesas_uno",
         "types": "Contributed",
         "repository": "https://github.com/kururin-ittyan/Pinstream.git",
         "dependencies": [
@@ -163381,8 +163381,8 @@
     },
     {
         "name": "DU_UI",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.0, 1.0.0",
         "author": "dkworks108 <dkworks108@gmail.com>",
         "maintainer": "dkworks108 <dkworks108@gmail.com>",
         "website": "https://github.com/dkworks108/DU-UI",
@@ -163517,6 +163517,36 @@
         "architectures": "esp32",
         "types": "Contributed",
         "repository": "https://github.com/Erqos/EQSP32_Lite.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "UniRate",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "UniRate API <rob@unirateapi.com>",
+        "maintainer": "UniRate API <rob@unirateapi.com>",
+        "website": "https://unirateapi.com",
+        "category": "Communication",
+        "architectures": "esp32, esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/UniRate-API/unirate-arduino.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "KY040RotaryEncoder",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "Mahir29Flame",
+        "maintainer": "NJ. Mahir (nj29programs29@gmail.com)",
+        "website": "https://github.com/Mahir29Flame/KY040RotaryEncoder",
+        "category": "Device Control",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/Mahir29Flame/KY040RotaryEncoder.git",
         "dependencies": [
             ""
         ]
