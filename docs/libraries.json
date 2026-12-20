@@ -120028,8 +120028,8 @@
     },
     {
         "name": "MiniIot",
-        "version": "2.4.1",
-        "versions": "2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.2.1, 2.1.0, 2.0.2, 2.0.1, 1.1.0, 1.0.5, 1.0.4",
+        "version": "3.0.0",
+        "versions": "3.0.0, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.2.1, 2.1.0, 2.0.2, 2.0.1, 1.1.0, 1.0.5, 1.0.4",
         "author": "天才小坑Bee",
         "maintainer": "admin@dgwht.com",
         "website": "https://github.com/miniiot/miniiot-arduino.git",
@@ -120038,9 +120038,9 @@
         "types": "Contributed",
         "repository": "https://github.com/miniiot/miniiot-arduino.git",
         "dependencies": [
-            "PubSubClient",
             "ArduinoJson",
-            "Arduino_JSON",
+            "PubSubClient",
+            "Ethernet",
             "EthernetWebServer",
             "STM32duino FreeRTOS"
         ]
@@ -120411,8 +120411,8 @@
     },
     {
         "name": "ieee-802_15_4",
-        "version": "1.0.8",
-        "versions": "1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.3, 0.5.2",
+        "version": "1.0.9",
+        "versions": "1.0.9, 1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0, 0.5.8, 0.5.7, 0.5.6, 0.5.5, 0.5.4, 0.5.3, 0.5.2",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4",
@@ -120426,8 +120426,8 @@
     },
     {
         "name": "ieee-802_15_4-network-shared",
-        "version": "0.6.7",
-        "versions": "0.6.7, 0.6.6, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0",
+        "version": "0.7.0",
+        "versions": "0.7.0, 0.6.7, 0.6.6, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4-network-shared",
@@ -121556,8 +121556,8 @@
     },
     {
         "name": "ieee-802_15_4-network-host",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
+        "version": "1.1.2",
+        "versions": "1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4-network-host",
@@ -121573,8 +121573,8 @@
     },
     {
         "name": "ieee-802_15_4-network-node",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.2.2, 0.2.1, 0.1.2, 0.1.1, 0.1.0",
+        "version": "1.1.2",
+        "versions": "1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.2.2, 0.2.1, 0.1.2, 0.1.1, 0.1.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4-network-node",
@@ -163638,6 +163638,36 @@
         "dependencies": [
             "MQTT",
             "ArduinoJson"
+        ]
+    },
+    {
+        "name": "Tiny EEPROM Counter",
+        "version": "0.1.2",
+        "versions": "0.1.2",
+        "author": "Kandul504 <wiktor.kandulski@gmail.com>",
+        "maintainer": "Kandul504 <wiktor.kandulski@gmail.com>",
+        "website": "https://github.com/Kandul504/TinyEepromCounter",
+        "category": "Data Storage",
+        "architectures": "avr",
+        "types": "Contributed",
+        "repository": "https://github.com/Kandul504/TinyEepromCounter.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "parserDSMR",
+        "version": "1.0.1",
+        "versions": "1.0.1",
+        "author": "Willem Aandewiel",
+        "maintainer": "Willem Aandewiel",
+        "website": "https://github.com/mrWheel/parserDSMR",
+        "category": "Communication",
+        "architectures": "esp32, esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/mrWheel/parserDSMR.git",
+        "dependencies": [
+            ""
         ]
     }
 ]
