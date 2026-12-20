@@ -108512,8 +108512,8 @@
     },
     {
         "name": "ConnectionHelper",
-        "version": "3.0.18",
-        "versions": "3.0.18, 3.0.17, 3.0.16, 3.0.15, 3.0.14, 3.0.13, 3.0.12, 3.0.11, 3.0.10, 3.0.9, 3.0.8, 3.0.7, 3.0.6, 3.0.5, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 1.1.0, 1.0.8, 1.0.4, 1.0.2, 1.0.1, 1.0.0",
+        "version": "3.1.0",
+        "versions": "3.1.0, 3.0.18, 3.0.17, 3.0.16, 3.0.15, 3.0.14, 3.0.13, 3.0.12, 3.0.11, 3.0.10, 3.0.9, 3.0.8, 3.0.7, 3.0.6, 3.0.5, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 1.1.0, 1.0.8, 1.0.4, 1.0.2, 1.0.1, 1.0.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ConnectionHelper",
@@ -120426,8 +120426,8 @@
     },
     {
         "name": "ieee-802_15_4-network-shared",
-        "version": "0.7.0",
-        "versions": "0.7.0, 0.6.7, 0.6.6, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0",
+        "version": "0.8.0",
+        "versions": "0.8.0, 0.7.0, 0.6.7, 0.6.6, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4-network-shared",
@@ -150224,8 +150224,8 @@
     },
     {
         "name": "Hyperwisor-IOT",
-        "version": "3.4.0",
-        "versions": "3.4.0, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.0.0, 1.0.0",
+        "version": "3.5.0",
+        "versions": "3.5.0, 3.4.0, 3.3.4, 3.3.3, 3.3.2, 3.3.1, 3.3.0, 3.0.0, 1.0.0",
         "author": "NIKOLAINDUSTRY",
         "maintainer": "NIKOLAINDUSTRY <support@nikolaindustry.com>",
         "website": "https://github.com/nikolaindustry/hyperwisor-iot-arduino-library",
@@ -163666,6 +163666,36 @@
         "architectures": "esp32, esp8266",
         "types": "Contributed",
         "repository": "https://github.com/mrWheel/parserDSMR.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "TinyParts",
+        "version": "0.1.1",
+        "versions": "0.1.1",
+        "author": "Mimi",
+        "maintainer": "Mimi",
+        "website": "https://github.com/mimi-muse-kun/tinyparts",
+        "category": "Signal Input/Output",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/mimi-muse-kun/tinyparts.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "DS1302_NTP_Sync",
+        "version": "2.1.3",
+        "versions": "2.1.3, 2.1.2, 2.1.1, 2.1.0, 2.0.0",
+        "author": "omerfatihozdemir3866-cyber",
+        "maintainer": "omerfatihozdemir3866-cyber",
+        "website": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync",
+        "category": "Timing",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git",
         "dependencies": [
             ""
         ]
