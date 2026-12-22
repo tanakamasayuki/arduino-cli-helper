@@ -72435,8 +72435,8 @@
     },
     {
         "name": "ESP32-USB-Soft-Host",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.0, 0.2.1, 0.2.0, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1",
+        "version": "1.1.1",
+        "versions": "1.1.1, 1.1.0, 1.0.0, 0.2.1, 0.2.0, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1",
         "author": "tobozo <tobozo@noreply.github.com>",
         "maintainer": "tobozo <tobozo@noreply.github.com>",
         "website": "https://github.com/tobozo/ESP32-USB-Soft-Host",
@@ -98532,13 +98532,13 @@
     },
     {
         "name": "ghostl",
-        "version": "1.0.1",
-        "versions": "1.0.1, 1.0.0",
-        "author": "Dirk Kaar",
+        "version": "2.0.0",
+        "versions": "2.0.0, 1.0.1, 1.0.0",
+        "author": "Dirk Kaar <dok@dok-net.net>",
         "maintainer": "Dirk Kaar <dok@dok-net.net>",
-        "website": "https://github.com/dok-net/ghostl.git",
+        "website": "https://github.com",
         "category": "Data Processing",
-        "architectures": "esp8266, esp32",
+        "architectures": "esp32",
         "types": "Contributed",
         "repository": "https://github.com/dok-net/ghostl.git",
         "dependencies": [
@@ -115045,8 +115045,8 @@
     },
     {
         "name": "MCP23008-I2C",
-        "version": "1.2.1",
-        "versions": "1.2.1, 1.2.0, 1.1.0, 1.0.0",
+        "version": "1.2.2",
+        "versions": "1.2.2, 1.2.1, 1.2.0, 1.1.0, 1.0.0",
         "author": "Frank Häfele <mail@frankhaefele.de>",
         "maintainer": "Frank Häfele <mail@frankhaefele.de>",
         "website": "https://github.com/hasenradball/MCP23008-I2C",
@@ -117558,8 +117558,8 @@
     },
     {
         "name": "KepecsWheel",
-        "version": "1.0.8",
-        "versions": "1.0.8, 1.0.7, 1.0.6, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "1.0.9",
+        "versions": "1.0.9, 1.0.8, 1.0.7, 1.0.6, 1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Matt Gaidica <gaidica@wustl.edu>",
         "maintainer": "Matt Gaidica <gaidica@wustl.edu>",
         "website": "https://github.com/Neurotech-Hub/KepecsWheel",
@@ -140994,8 +140994,8 @@
     },
     {
         "name": "ESPNowProtocol",
-        "version": "1.3.0",
-        "versions": "1.3.0, 1.2.1, 1.1.0",
+        "version": "1.5.0",
+        "versions": "1.5.0, 1.4.0, 1.3.0, 1.2.1, 1.1.0",
         "author": "Fabio Souza",
         "maintainer": "Fabio Souza",
         "website": "https://github.com/FBSeletronica/ESPNowProtocol",
@@ -143540,8 +143540,8 @@
     },
     {
         "name": "AutoconnectoSDK",
-        "version": "1.8.13",
-        "versions": "1.8.13, 1.8.12, 1.8.11, 1.8.10, 1.8.9, 1.7.101, 1.7.100, 1.7.99, 1.7.98, 1.7.97, 1.7.96, 1.7.95, 1.7.84, 1.7.79, 1.7.78, 1.7.77, 1.7.76, 1.7.74, 1.7.73, 1.7.72, 1.7.68, 1.7.67, 1.7.66, 1.7.65, 1.7.64, 1.7.63, 1.7.62, 1.7.61, 1.7.59, 1.7.58, 1.7.57, 1.7.56, 1.7.54, 1.7.32, 1.7.31, 1.6.2, 1.6.1, 1.6.0, 1.5.0, 1.4.0, 1.3.7, 1.3.6, 1.3.5, 1.3.3, 1.3.2, 1.3.0, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.1.0, 1.0.5, 1.0.3, 1.0.0",
+        "version": "1.8.14",
+        "versions": "1.8.14, 1.8.13, 1.8.12, 1.8.11, 1.8.10, 1.8.9, 1.7.101, 1.7.100, 1.7.99, 1.7.98, 1.7.97, 1.7.96, 1.7.95, 1.7.84, 1.7.79, 1.7.78, 1.7.77, 1.7.76, 1.7.74, 1.7.73, 1.7.72, 1.7.68, 1.7.67, 1.7.66, 1.7.65, 1.7.64, 1.7.63, 1.7.62, 1.7.61, 1.7.59, 1.7.58, 1.7.57, 1.7.56, 1.7.54, 1.7.32, 1.7.31, 1.6.2, 1.6.1, 1.6.0, 1.5.0, 1.4.0, 1.3.7, 1.3.6, 1.3.5, 1.3.3, 1.3.2, 1.3.0, 1.2.8, 1.2.7, 1.2.6, 1.2.5, 1.2.4, 1.1.0, 1.0.5, 1.0.3, 1.0.0",
         "author": "Autoconnecto",
         "maintainer": "Autoconnecto <https://github.com/autoconnecto/autoconnecto-sdk/issues>",
         "website": "https://github.com/autoconnecto/autoconnecto-sdk",
@@ -154343,8 +154343,8 @@
     },
     {
         "name": "ESP32-ICND2153-Panel",
-        "version": "0.3.1",
-        "versions": "0.3.1, 0.3.0, 0.2.0, 0.1.0",
+        "version": "0.3.2",
+        "versions": "0.3.2, 0.3.1, 0.3.0, 0.2.0, 0.1.0",
         "author": "n0cturnality",
         "maintainer": "n0cturnality",
         "website": "https://github.com/n0cturnality/ESP32-ICND2153-Panel",
@@ -162423,8 +162423,8 @@
     },
     {
         "name": "BespLib",
-        "version": "1.0.2",
-        "versions": "1.0.2, 1.0.1, 1.0.0",
+        "version": "2.1.0",
+        "versions": "2.1.0, 2.0.0, 1.0.2, 1.0.1, 1.0.0",
         "author": "Beszuuu",
         "maintainer": "Beszuuu <jakub.besz@gmail.com>",
         "website": "https://github.com/Beszuuu/BespLib",
@@ -162796,8 +162796,8 @@
     },
     {
         "name": "KeyReader",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "EITAKU-2026",
         "maintainer": "EITAKU-2026",
         "website": "https://github.com/EITAKU-2026/KeyReader.git",
@@ -163935,8 +163935,8 @@
     },
     {
         "name": "IMUstream",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
         "author": "kururin-ittyan",
         "maintainer": "kururin-ittyan",
         "website": "https://github.com/kururin-ittyan/IMUstream",
@@ -163959,6 +163959,96 @@
         "architectures": "esp32, esp8266, samd, sam, rp2040, mbed_rp2040, mbed_nano, mbed_portenta, mbed_giga, renesas_uno, renesas_portenta, stm32, nrf52",
         "types": "Contributed",
         "repository": "https://github.com/ColdBore-RD/mgrs-arduino.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "STM32duino VL53L9CX",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "STMicroelectronics",
+        "maintainer": "stm32duino",
+        "website": "https://github.com/stm32duino/VL53L9CX",
+        "category": "Device Control",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/stm32duino/VL53L9CX.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "STM32duino X-NUCLEO-53L9A1",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "STMicroelectronics",
+        "maintainer": "stm32duino",
+        "website": "https://github.com/stm32duino/X-NUCLEO-53L9A1",
+        "category": "Device Control",
+        "architectures": "stm32",
+        "types": "Contributed",
+        "repository": "https://github.com/stm32duino/X-NUCLEO-53L9A1.git",
+        "dependencies": [
+            "STM32duino VL53L9CX"
+        ]
+    },
+    {
+        "name": "EmberSync",
+        "version": "0.3.1",
+        "versions": "0.3.1, 0.3.0, 0.2.1, 0.2.0",
+        "author": "Murtaza",
+        "maintainer": "Murtaza",
+        "website": "https://github.com/embersync/embersync-arduino",
+        "category": "Communication",
+        "architectures": "esp32, esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/embersync/embersync-arduino.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "107-Arduino-MCP2518FD",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Alexander Entinger <consulting@lxrobotics.com>",
+        "maintainer": "Alexander Entinger <consulting@lxrobotics.com>",
+        "website": "https://github.com/107-systems/107-Arduino-MCP2518FD",
+        "category": "Communication",
+        "architectures": "samd, rp2040, renesas_portenta, renesas_uno",
+        "types": "Contributed",
+        "repository": "https://github.com/107-systems/107-Arduino-MCP2518FD.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "PethostStatus",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Pethost",
+        "maintainer": "Pethost <support@pethost.dev>",
+        "website": "https://pethost.dev/docs/arduino/",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/pethost-dev/arduino-pethost-status.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "SmartPixel",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "Saurav Sajeev",
+        "maintainer": "Saurav Sajeev",
+        "website": "https://github.com/styropyr0/SmartPixel",
+        "category": "Display",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/styropyr0/SmartPixel.git",
         "dependencies": [
             ""
         ]
