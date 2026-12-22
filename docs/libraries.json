@@ -84557,8 +84557,8 @@
     },
     {
         "name": "Simple-SolarTracker-Arduino",
-        "version": "0.7.2",
-        "versions": "0.7.2, 0.7.1, 0.6.0",
+        "version": "0.7.3",
+        "versions": "0.7.3, 0.7.2, 0.7.1, 0.6.0",
         "author": "NachtRaveVL <nachtravevl@gmail.com>",
         "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
         "website": "https://github.com/NachtRaveVL/Simple-SolarTracker-Arduino",
@@ -84602,8 +84602,8 @@
     },
     {
         "name": "Simple-Hydroponics-Arduino",
-        "version": "0.7.2",
-        "versions": "0.7.2, 0.7.1, 0.6.0, 0.5.0, 0.4.0, 0.3.0, 0.2.0",
+        "version": "0.7.3",
+        "versions": "0.7.3, 0.7.2, 0.7.1, 0.6.0, 0.5.0, 0.4.0, 0.3.0, 0.2.0",
         "author": "NachtRaveVL <nachtravevl@gmail.com>",
         "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
         "website": "https://github.com/NachtRaveVL/Simple-Hydroponics-Arduino",
@@ -120029,8 +120029,8 @@
     },
     {
         "name": "MiniIot",
-        "version": "3.0.0",
-        "versions": "3.0.0, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.2.1, 2.1.0, 2.0.2, 2.0.1, 1.1.0, 1.0.5, 1.0.4",
+        "version": "3.0.1",
+        "versions": "3.0.1, 3.0.0, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.2.1, 2.1.0, 2.0.2, 2.0.1, 1.1.0, 1.0.5, 1.0.4",
         "author": "天才小坑Bee",
         "maintainer": "admin@dgwht.com",
         "website": "https://github.com/miniiot/miniiot-arduino.git",
@@ -140994,8 +140994,8 @@
     },
     {
         "name": "ESPNowProtocol",
-        "version": "1.2.1",
-        "versions": "1.2.1, 1.1.0",
+        "version": "1.3.0",
+        "versions": "1.3.0, 1.2.1, 1.1.0",
         "author": "Fabio Souza",
         "maintainer": "Fabio Souza",
         "website": "https://github.com/FBSeletronica/ESPNowProtocol",
@@ -150710,8 +150710,8 @@
     },
     {
         "name": "Simple-AstroTracker-Arduino",
-        "version": "0.7.1",
-        "versions": "0.7.1",
+        "version": "0.7.4",
+        "versions": "0.7.4, 0.7.3, 0.7.1",
         "author": "NachtRaveVL <nachtravevl@gmail.com>",
         "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
         "website": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino",
@@ -150720,21 +150720,43 @@
         "types": "Contributed",
         "repository": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino.git",
         "dependencies": [
+            "Adafruit BusIO",
+            "Adafruit FT6206 Library",
+            "Adafruit GFX Library",
+            "Adafruit GPS Library",
+            "Adafruit ILI9341",
+            "Adafruit ST7735 and ST7789 Library",
+            "Adafruit TouchScreen",
+            "Adafruit Unified Sensor",
             "ArduinoJson",
             "ArxContainer",
             "ArxSmartPtr",
+            "DHT sensor library",
             "I2C_EEPROM",
             "IoAbstraction",
+            "LiquidCrystalIO",
+            "MQTT",
+            "OneWire",
             "RTClib",
+            "SimpleCollections",
+            "SD",
+            "SolarCalculator",
             "TaskManagerIO",
+            "tcUnicodeHelper",
             "tcMenu",
-            "Time"
+            "TFT_eSPI",
+            "Time",
+            "U8g2",
+            "WiFiEspAT",
+            "WiFiNINA_Generic",
+            "WiFi101",
+            "XPT2046_Touchscreen"
         ]
     },
     {
         "name": "Simple-Homestead-Arduino",
-        "version": "0.7.2",
-        "versions": "0.7.2, 0.7.1",
+        "version": "0.7.4",
+        "versions": "0.7.4, 0.7.3, 0.7.2, 0.7.1",
         "author": "NachtRaveVL <nachtravevl@gmail.com>",
         "maintainer": "NachtRaveVL <nachtravevl@gmail.com>",
         "website": "https://github.com/NachtRaveVL/Simple-Homestead-Arduino",
@@ -160234,8 +160256,8 @@
     },
     {
         "name": "BoxIO",
-        "version": "1.4.0",
-        "versions": "1.4.0, 1.3.0, 1.2.4, 1.2.3",
+        "version": "1.4.1",
+        "versions": "1.4.1, 1.4.0, 1.3.0, 1.2.4, 1.2.3",
         "author": "Box IO",
         "maintainer": "Box IO <kasey@krmsproducts.net>",
         "website": "https://www.box-io.com",
@@ -163365,8 +163387,8 @@
     },
     {
         "name": "Pinstream",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.0.705, 1.0.500, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.1, 1.0.705, 1.0.500, 1.0.0",
         "author": "kururin-ittyan",
         "maintainer": "kururin-ittyan",
         "website": "https://github.com/kururin-ittyan/Pinstream",
@@ -163862,6 +163884,36 @@
         "architectures": "avr",
         "types": "Contributed",
         "repository": "https://github.com/profrobertoinfo/RoboKit.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MMJ_Modbus",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "MMJ Smart Electronics <proyectos.smartelec@gmail.com>",
+        "maintainer": "MMJ Smart Electronics <proyectos.smartelec@gmail.com>",
+        "website": "https://github.com/MMJSmartElectronics/MMJ_Modbus",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/MMJSmartElectronics/MMJ_Modbus.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "MMJ_DAC161S997",
+        "version": "0.1.0",
+        "versions": "0.1.0",
+        "author": "MMJ Smart Electronics <proyectos.smartelec@gmail.com>",
+        "maintainer": "MMJ Smart Electronics <proyectos.smartelec@gmail.com>",
+        "website": "https://github.com/MMJSmartElectronics/MMJ_DAC161S997",
+        "category": "Signal Input/Output",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/MMJSmartElectronics/MMJ_DAC161S997.git",
         "dependencies": [
             ""
         ]
