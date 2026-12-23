@@ -104094,8 +104094,8 @@
     },
     {
         "name": "LiquidCrystal I2C Multilingual",
-        "version": "2.1.0",
-        "versions": "2.1.0, 2.0.2, 2.0.1",
+        "version": "3.0.0",
+        "versions": "3.0.0, 2.1.0, 2.0.2, 2.0.1",
         "author": "Loc P. Le",
         "maintainer": "Loc P. Le <phuocloc@gmail.com>",
         "website": "https://github.com/locple/LCDI2C_Multilingual",
@@ -160243,8 +160243,8 @@
     },
     {
         "name": "I2C_microSD_Expansion",
-        "version": "0.1.76",
-        "versions": "0.1.76, 0.1.75, 0.1.74, 0.1.73, 0.1.69, 0.1.64, 0.1.62, 0.1.60, 0.1.59, 0.1.58, 0.1.56, 0.1.52, 0.1.50, 0.1.49, 0.1.45, 0.1.44, 0.1.43, 0.1.42, 0.1.31",
+        "version": "0.1.77",
+        "versions": "0.1.77, 0.1.76, 0.1.75, 0.1.74, 0.1.73, 0.1.69, 0.1.64, 0.1.62, 0.1.60, 0.1.59, 0.1.58, 0.1.56, 0.1.52, 0.1.50, 0.1.49, 0.1.45, 0.1.44, 0.1.43, 0.1.42, 0.1.31",
         "author": "syntax1269",
         "maintainer": "syntax1269",
         "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
@@ -162072,8 +162072,8 @@
     },
     {
         "name": "ESP32WebDisplay",
-        "version": "1.1.0",
-        "versions": "1.1.0",
+        "version": "1.3.0",
+        "versions": "1.3.0, 1.1.0",
         "author": "Jon Lotz",
         "maintainer": "Jon Lotz",
         "website": "https://github.com/jon-arduino/ESP32WebDisplay",
@@ -164113,6 +164113,53 @@
         "repository": "https://github.com/kururin-ittyan/Camerastream.git",
         "dependencies": [
             ""
+        ]
+    },
+    {
+        "name": "BlockuinoPixelArcade",
+        "version": "0.5.3",
+        "versions": "0.5.3",
+        "author": "Joachim Haagen Skeie",
+        "maintainer": "Joachim Haagen Skeie <joachim@skaperiet.no>",
+        "website": "https://github.com/joachimhs/BlockuinoPixelArcade",
+        "category": "Display",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/joachimhs/BlockuinoPixelArcade.git",
+        "dependencies": [
+            "Adafruit NeoPixel"
+        ]
+    },
+    {
+        "name": "BlockuinoSensors",
+        "version": "0.5.1",
+        "versions": "0.5.1, 0.5.0",
+        "author": "Joachim Haagen Skeie",
+        "maintainer": "Joachim Haagen Skeie <joachim@skaperiet.no>",
+        "website": "https://github.com/joachimhs/BlockuinoSensors",
+        "category": "Sensors",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/joachimhs/BlockuinoSensors.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "Trincabot",
+        "version": "1.1.0",
+        "versions": "1.1.0",
+        "author": "Trincabot",
+        "maintainer": "Trincabot",
+        "website": "https://trincabot.com",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/trincabot/Trincabot.git",
+        "dependencies": [
+            "NimBLE-Arduino",
+            "PS4Controller",
+            "PS3 Controller Host"
         ]
     }
 ]
