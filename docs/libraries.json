@@ -16247,8 +16247,8 @@
     },
     {
         "name": "Ramp",
-        "version": "0.8.0",
-        "versions": "0.8.0, 0.7.0, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.0, 0.4.3, 0.4.2, 0.4.1, 0.4.0, 0.3.0",
+        "version": "0.9.0",
+        "versions": "0.9.0, 0.8.0, 0.7.0, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.0, 0.4.3, 0.4.2, 0.4.1, 0.4.0, 0.3.0",
         "author": "Sylvain Garnavault <garnav@wanadoo.fr>",
         "maintainer": "Sylvain Garnavault <garnav@wanadoo.fr>",
         "website": "https://github.com/siteswapjuggler/RAMP",
@@ -107551,8 +107551,8 @@
     },
     {
         "name": "ESP32_IDF5_HTTPS_Server",
-        "version": "1.2.0",
-        "versions": "1.2.0, 1.1.1, 1.1.0",
+        "version": "1.2.1",
+        "versions": "1.2.1, 1.2.0, 1.1.1, 1.1.0",
         "author": "Frank Hessel <frank@fhessel.de>",
         "maintainer": "Jack Jansen <Jack.Jansen@cwi.nl>",
         "website": "https://github.com/jackjansen/esp32_idf5_https_server",
@@ -161281,8 +161281,8 @@
     },
     {
         "name": "BleKbdHost",
-        "version": "0.5.2",
-        "versions": "0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.0, 0.2.0, 0.1.1",
+        "version": "0.6.0",
+        "versions": "0.6.0, 0.5.2, 0.5.1, 0.5.0, 0.4.0, 0.3.0, 0.2.0, 0.1.1",
         "author": "TinyAlg",
         "maintainer": "TinyAlg",
         "website": "https://blekbdhost.tinyalg.com",
