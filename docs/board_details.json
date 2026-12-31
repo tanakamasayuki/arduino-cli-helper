@@ -16478,7 +16478,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32H415": {
     "name": "Generic CH32H415",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -17226,29 +17226,6 @@
             ]
         },
         {
-            "option": "appstart",
-            "option_label": "App Start",
-            "values": [
-                {
-                    "value": "flash",
-                    "value_label": "0x08000000 (default)",
-                    "selected": true
-                },
-                {
-                    "value": "slot0",
-                    "value_label": "0x08006000 (304 KB)"
-                },
-                {
-                    "value": "slot1",
-                    "value_label": "0x08052000 (304 KB)"
-                },
-                {
-                    "value": "slot2",
-                    "value_label": "0x0809E000 (304 KB)"
-                }
-            ]
-        },
-        {
             "option": "wdtautostart",
             "option_label": "Watchdog Auto Start",
             "values": [
@@ -17381,13 +17358,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 304 KB, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32H416": {
     "name": "Generic CH32H416",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -17976,21 +17968,6 @@
             ]
         },
         {
-            "option": "appstart",
-            "option_label": "App Start",
-            "values": [
-                {
-                    "value": "flash",
-                    "value_label": "0x08000000 (default)",
-                    "selected": true
-                },
-                {
-                    "value": "slot0",
-                    "value_label": "0x08006000 (304 KB)"
-                }
-            ]
-        },
-        {
             "option": "wdtautostart",
             "option_label": "Watchdog Auto Start",
             "values": [
@@ -18123,13 +18100,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 152 KB, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32H417": {
     "name": "Generic CH32H417",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -19065,29 +19057,6 @@
             ]
         },
         {
-            "option": "appstart",
-            "option_label": "App Start",
-            "values": [
-                {
-                    "value": "flash",
-                    "value_label": "0x08000000 (default)",
-                    "selected": true
-                },
-                {
-                    "value": "slot0",
-                    "value_label": "0x08006000 (304 KB)"
-                },
-                {
-                    "value": "slot1",
-                    "value_label": "0x08052000 (304 KB)"
-                },
-                {
-                    "value": "slot2",
-                    "value_label": "0x0809E000 (304 KB)"
-                }
-            ]
-        },
-        {
             "option": "wdtautostart",
             "option_label": "Watchdog Auto Start",
             "values": [
@@ -19220,13 +19189,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 304 KB, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32L103": {
     "name": "Generic CH32L103",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -19269,16 +19253,16 @@
             "values": [
                 {
                     "value": "96",
-                    "value_label": "96 MHz (USB untested) (default)",
+                    "value_label": "96 MHz (USB) (default)",
                     "selected": true
                 },
                 {
                     "value": "72",
-                    "value_label": "72 MHz (USB untested)"
+                    "value_label": "72 MHz (USB)"
                 },
                 {
                     "value": "48",
-                    "value_label": "48 MHz (USB untested)"
+                    "value_label": "48 MHz (USB)"
                 },
                 {
                     "value": "8",
@@ -19752,7 +19736,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M007": {
     "name": "Generic CH32M007",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -20170,7 +20154,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M030": {
     "name": "Generic CH32M030",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -20566,7 +20550,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32M103": {
     "name": "Generic CH32M103",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -20589,16 +20573,16 @@
             "values": [
                 {
                     "value": "96",
-                    "value_label": "96 MHz (USB untested) (default)",
+                    "value_label": "96 MHz (USB) (default)",
                     "selected": true
                 },
                 {
                     "value": "72",
-                    "value_label": "72 MHz (USB untested)"
+                    "value_label": "72 MHz (USB)"
                 },
                 {
                     "value": "48",
-                    "value_label": "48 MHz (USB untested)"
+                    "value_label": "48 MHz (USB)"
                 },
                 {
                     "value": "8",
@@ -21029,7 +21013,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V002": {
     "name": "Generic CH32V002",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -21424,7 +21408,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V003": {
     "name": "Generic CH32V003",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -21803,7 +21787,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V004": {
     "name": "Generic CH32V004",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -22182,7 +22166,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V005": {
     "name": "Generic CH32V005",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -22632,7 +22616,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V006": {
     "name": "Generic CH32V006",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -23130,7 +23114,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V007": {
     "name": "Generic CH32V007",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -23608,7 +23592,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V103": {
     "name": "Generic CH32V103",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -24067,7 +24051,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V203": {
     "name": "Generic CH32V203",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -24610,13 +24594,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 28-156 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V205": {
     "name": "Generic CH32V205",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -25466,7 +25465,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32V208": {
     "name": "Generic CH32V208",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -25989,13 +25988,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 41-51 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V303": {
     "name": "Generic CH32V303",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -26677,13 +26691,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 41-158 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V305": {
     "name": "Generic CH32V305",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -27306,13 +27335,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 41-83 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V307": {
     "name": "Generic CH32V307",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -27990,13 +28034,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 124-158 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V317": {
     "name": "Generic CH32V317",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -28650,13 +28709,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 124-158 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V407": {
     "name": "Generic CH32V407",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -29357,13 +29431,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 152-324 KB by part, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32V467": {
     "name": "Generic CH32V467",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -30060,13 +30149,28 @@
                     "value_label": "Reset on overflow"
                 }
             ]
+        },
+        {
+            "option": "update",
+            "option_label": "Remote Update",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off: the sketch has the whole flash, an update replaces it (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: loader + sketch up to 324 KB, the previous sketch kept"
+                }
+            ]
         }
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
   "ch32-riscv-ug:ch32rv:CH32X033": {
     "name": "Generic CH32X033",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -30094,15 +30198,15 @@
                 },
                 {
                     "value": "24",
-                    "value_label": "24 MHz (USB untested)"
+                    "value_label": "24 MHz (USB)"
                 },
                 {
                     "value": "12",
-                    "value_label": "12 MHz (USB untested)"
+                    "value_label": "12 MHz (USB)"
                 },
                 {
                     "value": "8",
-                    "value_label": "8 MHz (lowest power, no ADC, USB untested)"
+                    "value_label": "8 MHz (USB, lowest power, no ADC)"
                 }
             ]
         },
@@ -30499,7 +30603,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X035": {
     "name": "Generic CH32X035",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -30551,15 +30655,15 @@
                 },
                 {
                     "value": "24",
-                    "value_label": "24 MHz (USB untested)"
+                    "value_label": "24 MHz (USB)"
                 },
                 {
                     "value": "12",
-                    "value_label": "12 MHz (USB untested)"
+                    "value_label": "12 MHz (USB)"
                 },
                 {
                     "value": "8",
-                    "value_label": "8 MHz (lowest power, no ADC, USB untested)"
+                    "value_label": "8 MHz (USB, lowest power, no ADC)"
                 }
             ]
         },
@@ -31008,7 +31112,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X305": {
     "name": "Generic CH32X305",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -31953,7 +32057,7 @@
 },
   "ch32-riscv-ug:ch32rv:CH32X315": {
     "name": "Generic CH32X315",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -33148,9 +33252,411 @@
     ],
     "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
 },
+  "ch32-riscv-ug:ch32rv:SEEED_XIAO_X035": {
+    "name": "Seeed Studio XIAO CH32X035",
+    "version": "1.0.0",
+    "config_options": [
+        {
+            "option": "part",
+            "option_label": "Part Number",
+            "values": [
+                {
+                    "value": "ANY",
+                    "value_label": "CH32X035G8U6 (fixed on the XIAO CH32X035)",
+                    "selected": true
+                }
+            ]
+        },
+        {
+            "option": "clock",
+            "option_label": "CPU Clock",
+            "values": [
+                {
+                    "value": "48",
+                    "value_label": "48 MHz (USB) (default)",
+                    "selected": true
+                },
+                {
+                    "value": "24",
+                    "value_label": "24 MHz (USB)"
+                },
+                {
+                    "value": "12",
+                    "value_label": "12 MHz (USB)"
+                },
+                {
+                    "value": "8",
+                    "value_label": "8 MHz (USB, lowest power, no ADC)"
+                }
+            ]
+        },
+        {
+            "option": "opt",
+            "option_label": "Optimize",
+            "values": [
+                {
+                    "value": "oz",
+                    "value_label": "-Oz LTO: small (default)",
+                    "selected": true
+                },
+                {
+                    "value": "oz_saverestore",
+                    "value_label": "-Oz LTO save-restore: smallest, slower"
+                },
+                {
+                    "value": "os",
+                    "value_label": "-Os LTO: faster"
+                },
+                {
+                    "value": "o2",
+                    "value_label": "-O2 LTO: fast"
+                },
+                {
+                    "value": "o3",
+                    "value_label": "-O3 LTO: fastest"
+                },
+                {
+                    "value": "oz_nolto",
+                    "value_label": "-Oz no LTO"
+                }
+            ]
+        },
+        {
+            "option": "float",
+            "option_label": "Floating Point",
+            "values": [
+                {
+                    "value": "float_printf",
+                    "value_label": "Float, printf %f (default)",
+                    "selected": true
+                },
+                {
+                    "value": "float",
+                    "value_label": "Float"
+                },
+                {
+                    "value": "double",
+                    "value_label": "Double"
+                },
+                {
+                    "value": "double_printf",
+                    "value_label": "Double, printf %f"
+                },
+                {
+                    "value": "double_libc_printf",
+                    "value_label": "Double, libc printf %f %e %g (+6 KB)"
+                },
+                {
+                    "value": "double_libc_scanf",
+                    "value_label": "Double, libc scanf %f (+5 KB)"
+                },
+                {
+                    "value": "double_printf_scanf",
+                    "value_label": "Double, printf %f, libc scanf %f (+9 KB)"
+                },
+                {
+                    "value": "float_printf_scanf",
+                    "value_label": "Float, printf %f, libc scanf %f (+6 KB)"
+                },
+                {
+                    "value": "double_libc_printf_scanf",
+                    "value_label": "Double, libc printf/scanf %f %e %g (+9 KB)"
+                }
+            ]
+        },
+        {
+            "option": "parsefloat",
+            "option_label": "parseFloat",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto: as Floating Point (default)",
+                    "selected": true
+                },
+                {
+                    "value": "int",
+                    "value_label": "Integers only"
+                },
+                {
+                    "value": "float",
+                    "value_label": "Float"
+                },
+                {
+                    "value": "double",
+                    "value_label": "Double"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart1",
+            "option_label": "USART1",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pb10_pb11",
+                    "value_label": "TX:PB10, RX:PB11"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart2",
+            "option_label": "USART2",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pa2_pa3",
+                    "value_label": "TX:PA2, RX:PA3"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart3",
+            "option_label": "USART3",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pb3_pb4",
+                    "value_label": "TX:PB3, RX:PB4"
+                },
+                {
+                    "value": "pc18_pc19",
+                    "value_label": "TX:PC18, RX:PC19 [debug/strap pin]"
+                }
+            ]
+        },
+        {
+            "option": "pin_usart4",
+            "option_label": "USART4",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pb0_pb1",
+                    "value_label": "TX:PB0, RX:PB1"
+                },
+                {
+                    "value": "pc16_pc17",
+                    "value_label": "TX:PC16, RX:PC17"
+                },
+                {
+                    "value": "pc17_pc16",
+                    "value_label": "TX:PC17, RX:PC16"
+                }
+            ]
+        },
+        {
+            "option": "pin_i2c1",
+            "option_label": "I2C1",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pc16_pc17",
+                    "value_label": "SCL:PC16, SDA:PC17"
+                },
+                {
+                    "value": "pc19_pc18",
+                    "value_label": "SCL:PC19, SDA:PC18 [debug/strap pin]"
+                },
+                {
+                    "value": "pc17_pc16",
+                    "value_label": "SCL:PC17, SDA:PC16"
+                },
+                {
+                    "value": "pc18_pc19",
+                    "value_label": "SCL:PC18, SDA:PC19 [debug/strap pin]"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "pin_spi1",
+            "option_label": "SPI1",
+            "values": [
+                {
+                    "value": "auto",
+                    "value_label": "Auto (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off"
+                },
+                {
+                    "value": "pa5_pa6_pa7",
+                    "value_label": "SCK:PA5, MISO:PA6, MOSI:PA7"
+                },
+                {
+                    "value": "software",
+                    "value_label": "Software"
+                }
+            ]
+        },
+        {
+            "option": "wdtautostart",
+            "option_label": "Watchdog Auto Start",
+            "values": [
+                {
+                    "value": "keep",
+                    "value_label": "Keep chip setting (default)",
+                    "selected": true
+                },
+                {
+                    "value": "off",
+                    "value_label": "Off: starts at wdtEnable() (factory)"
+                },
+                {
+                    "value": "on",
+                    "value_label": "On: runs from power-on"
+                }
+            ]
+        },
+        {
+            "option": "erase",
+            "option_label": "Erase All Flash Before Sketch Upload",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "Disabled (default)",
+                    "selected": true
+                },
+                {
+                    "value": "all",
+                    "value_label": "Enabled"
+                }
+            ]
+        },
+        {
+            "option": "unprotect",
+            "option_label": "Remove Read Protection Before Sketch Upload",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "Disabled (default)",
+                    "selected": true
+                },
+                {
+                    "value": "remove",
+                    "value_label": "Enabled (erases all flash)"
+                }
+            ]
+        },
+        {
+            "option": "debuglevel",
+            "option_label": "Core Debug Level",
+            "values": [
+                {
+                    "value": "none",
+                    "value_label": "None (default)",
+                    "selected": true
+                },
+                {
+                    "value": "error",
+                    "value_label": "Error"
+                },
+                {
+                    "value": "warn",
+                    "value_label": "Warn"
+                },
+                {
+                    "value": "info",
+                    "value_label": "Info"
+                },
+                {
+                    "value": "debug",
+                    "value_label": "Debug"
+                },
+                {
+                    "value": "verbose",
+                    "value_label": "Verbose"
+                }
+            ]
+        },
+        {
+            "option": "stack",
+            "option_label": "Stack Size",
+            "values": [
+                {
+                    "value": "1k",
+                    "value_label": "1 KB (default)",
+                    "selected": true
+                },
+                {
+                    "value": "512b",
+                    "value_label": "512 B"
+                },
+                {
+                    "value": "2k",
+                    "value_label": "2 KB"
+                },
+                {
+                    "value": "4k",
+                    "value_label": "4 KB"
+                }
+            ]
+        },
+        {
+            "option": "stackcheck",
+            "option_label": "Stack Check",
+            "values": [
+                {
+                    "value": "off",
+                    "value_label": "Off (default)",
+                    "selected": true
+                },
+                {
+                    "value": "on",
+                    "value_label": "Reset on overflow"
+                }
+            ]
+        }
+    ],
+    "package_url": "https://ch32-riscv-ug.github.io/ArduinoCore-CH32RV/package_ch32-riscv-ug_index.json"
+},
   "ch32-riscv-ug:ch32rv:UIAPDUINO_V003_V14": {
     "name": "UIAPduino Pro Micro CH32V003 V1.4",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -33513,7 +34019,7 @@
 },
   "ch32-riscv-ug:ch32rv:WEACT_LA_V2": {
     "name": "WeAct Logic Analyzer V2",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -34270,7 +34776,7 @@
 },
   "ch32-riscv-ug:ch32rv:WEACT_V003F4U6": {
     "name": "WeAct CH32V003F4U6 CoreBoard",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
@@ -34633,7 +35139,7 @@
 },
   "ch32-riscv-ug:ch32rv:WEACT_V006F8U6": {
     "name": "WeAct CH32V006F8U6 CoreBoard",
-    "version": "0.37.0",
+    "version": "1.0.0",
     "config_options": [
         {
             "option": "part",
