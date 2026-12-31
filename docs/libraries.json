@@ -115765,8 +115765,8 @@
     },
     {
         "name": "htcw_gfx",
-        "version": "3.1.1",
-        "versions": "3.1.1, 3.1.0, 3.0.0, 2.11.10, 2.11.9, 2.11.8, 2.11.7, 2.11.6, 2.11.5, 2.11.4, 2.11.3, 2.11.2, 2.11.1, 2.11.0, 2.10.2, 2.10.1, 2.10.0, 2.9.4, 2.9.3, 2.9.2, 2.9.1, 2.9.0, 2.8.2, 2.8.1, 2.8.0, 2.7.0, 2.6.4, 2.6.3, 2.6.2, 2.6.1, 2.6.0, 2.5.1, 2.5.0, 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.17, 2.2.16, 2.2.14, 2.2.13, 2.2.12, 2.2.11, 2.2.10, 2.2.9, 2.2.8, 2.2.7, 2.2.6, 2.2.5, 2.2.4, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.2, 2.1.1, 2.1.0, 2.0.10, 2.0.9, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3",
+        "version": "3.2.0",
+        "versions": "3.2.0, 3.1.1, 3.1.0, 3.0.0, 2.11.10, 2.11.9, 2.11.8, 2.11.7, 2.11.6, 2.11.5, 2.11.4, 2.11.3, 2.11.2, 2.11.1, 2.11.0, 2.10.2, 2.10.1, 2.10.0, 2.9.4, 2.9.3, 2.9.2, 2.9.1, 2.9.0, 2.8.2, 2.8.1, 2.8.0, 2.7.0, 2.6.4, 2.6.3, 2.6.2, 2.6.1, 2.6.0, 2.5.1, 2.5.0, 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4, 2.4.3, 2.4.2, 2.4.1, 2.4.0, 2.3.3, 2.3.2, 2.3.1, 2.3.0, 2.2.17, 2.2.16, 2.2.14, 2.2.13, 2.2.12, 2.2.11, 2.2.10, 2.2.9, 2.2.8, 2.2.7, 2.2.6, 2.2.5, 2.2.4, 2.2.3, 2.2.2, 2.2.1, 2.2.0, 2.1.2, 2.1.1, 2.1.0, 2.0.10, 2.0.9, 2.0.7, 2.0.6, 2.0.5, 2.0.4, 2.0.3",
         "author": "honey the codewitch",
         "maintainer": "honey the codewitch",
         "website": "https://github.com/codewitch-honey-crisis/gfx",
@@ -115780,8 +115780,8 @@
     },
     {
         "name": "htcw_uix",
-        "version": "2.0.0",
-        "versions": "2.0.0, 1.3.1, 1.3.0, 1.2.4, 1.2.2",
+        "version": "2.1.0",
+        "versions": "2.1.0, 2.0.0, 1.3.1, 1.3.0, 1.2.4, 1.2.2",
         "author": "honey the codewitch",
         "maintainer": "honey the codewitch",
         "website": "https://github.com/codewitch-honey-crisis/uix",
@@ -142218,8 +142218,8 @@
     },
     {
         "name": "M5StackChan",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.0.1, 1.0.0",
+        "version": "1.1.2",
+        "versions": "1.1.2, 1.1.1, 1.0.1, 1.0.0",
         "author": "M5Stack",
         "maintainer": "M5Stack",
         "website": "https://github.com/m5stack/StackChan-BSP",
@@ -161296,8 +161296,8 @@
     },
     {
         "name": "nulllab_aq01",
-        "version": "1.0.2",
-        "versions": "1.0.2, 1.0.0",
+        "version": "1.0.3",
+        "versions": "1.0.3, 1.0.2, 1.0.0",
         "author": "anka",
         "maintainer": "anka",
         "website": "https://github.com/nulllab-arduino/aq01_arduino_lib",
@@ -161492,8 +161492,8 @@
     },
     {
         "name": "Lonely Binary Display",
-        "version": "0.3.0",
-        "versions": "0.3.0, 0.2.0",
+        "version": "0.4.0",
+        "versions": "0.4.0, 0.3.0, 0.2.0",
         "author": "Lonely Binary <hello@lonelybinary.com>",
         "maintainer": "Lonely Binary <hello@lonelybinary.com>",
         "website": "https://github.com/Lonely-Binary/LonelyBinaryDisplay",
@@ -165176,8 +165176,8 @@
     },
     {
         "name": "ThingFace",
-        "version": "1.33.0",
-        "versions": "1.33.0, 1.32.3, 1.32.2",
+        "version": "1.34.0",
+        "versions": "1.34.0, 1.33.0, 1.32.3, 1.32.2",
         "author": "ThingFace",
         "maintainer": "ThingFace <support@thingface.com>",
         "website": "https://thingface.com",
@@ -165389,6 +165389,36 @@
             "ArduinoMqttClient",
             "ArduinoHttpClient",
             "StreamDebugger"
+        ]
+    },
+    {
+        "name": "VegaProtocol",
+        "version": "0.3.8",
+        "versions": "0.3.8, 0.3.7, 0.3.6, 0.3.5",
+        "author": "Alfan <alfanbinkhoirul@gmail.com>",
+        "maintainer": "Alfan <alfanbinkhoirul@gmail.com>",
+        "website": "https://github.com/Alfanmalcpc/VegaProtocol",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/Alfanmalcpc/VegaProtocol.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "SpandaProtocol",
+        "version": "0.0.3",
+        "versions": "0.0.3, 0.0.2, 0.0.1",
+        "author": "Alfan <alfanbinkhoirul@gmail.com>",
+        "maintainer": "Alfan <alfanbinkhoirul@gmail.com>",
+        "website": "https://github.com/Alfanmalcpc/SpandaProtocol",
+        "category": "Device Control",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/Alfanmalcpc/SpandaProtocol.git",
+        "dependencies": [
+            ""
         ]
     }
 ]
