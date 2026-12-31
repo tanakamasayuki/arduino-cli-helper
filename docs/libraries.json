@@ -24395,8 +24395,8 @@
     },
     {
         "name": "Adafruit EPD",
-        "version": "4.6.17",
-        "versions": "4.6.17, 4.6.16, 4.6.15, 4.6.14, 4.6.13, 4.6.11, 4.6.10, 4.6.9, 4.6.8, 4.6.7, 4.6.6, 4.6.5, 4.6.4, 4.6.3, 4.6.2, 4.6.1, 4.6.0, 4.5.6, 4.5.5, 4.5.4, 4.5.3, 4.5.2, 4.5.1, 4.5.0, 4.4.5, 4.4.4, 4.4.3, 4.4.2, 4.4.1, 4.4.0, 4.3.3, 4.3.2, 4.3.1, 4.3.0, 4.2.0, 4.1.0, 4.0.5, 4.0.4, 4.0.3, 4.0.2, 4.0.1, 4.0.0, 3.0.0, 2.5.3, 2.5.2, 2.5.1, 2.4.3, 2.4.2, 2.4.1, 2.3.0, 2.2.0, 2.1.1, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
+        "version": "4.6.18",
+        "versions": "4.6.18, 4.6.17, 4.6.16, 4.6.15, 4.6.14, 4.6.13, 4.6.11, 4.6.10, 4.6.9, 4.6.8, 4.6.7, 4.6.6, 4.6.5, 4.6.4, 4.6.3, 4.6.2, 4.6.1, 4.6.0, 4.5.6, 4.5.5, 4.5.4, 4.5.3, 4.5.2, 4.5.1, 4.5.0, 4.4.5, 4.4.4, 4.4.3, 4.4.2, 4.4.1, 4.4.0, 4.3.3, 4.3.2, 4.3.1, 4.3.0, 4.2.0, 4.1.0, 4.0.5, 4.0.4, 4.0.3, 4.0.2, 4.0.1, 4.0.0, 3.0.0, 2.5.3, 2.5.2, 2.5.1, 2.4.3, 2.4.2, 2.4.1, 2.3.0, 2.2.0, 2.1.1, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.0.3, 1.0.2, 1.0.1, 1.0.0",
         "author": "Adafruit",
         "maintainer": "Adafruit <info@adafruit.com>",
         "website": "https://github.com/adafruit/Adafruit_EPD",
@@ -31577,8 +31577,8 @@
     },
     {
         "name": "FrequencyDetector",
-        "version": "2.0.2",
-        "versions": "2.0.2, 2.0.1, 2.0.0, 1.1.1, 1.1.0, 1.0.0",
+        "version": "2.1.0",
+        "versions": "2.1.0, 2.0.2, 2.0.1, 2.0.0, 1.1.1, 1.1.0, 1.0.0",
         "author": "Armin Joachimsmeyer",
         "maintainer": "Armin Joachimsmeyer <armin.arduino@gmail.com>",
         "website": "https://github.com/ArminJo/Arduino-FrequencyDetector",
@@ -35996,8 +35996,8 @@
     },
     {
         "name": "SerialTransfer",
-        "version": "4.0.0",
-        "versions": "4.0.0, 3.1.5, 3.1.4, 3.1.3, 3.1.2, 3.1.1, 3.1.0, 3.0.8, 3.0.7, 3.0.6, 3.0.5, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.1.2, 2.1.1, 2.1.0, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.4.1, 1.4.0, 1.3.2, 1.3.1, 1.3.0, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.3, 1.1.2, 1.1.0, 1.0.3, 1.0.2, 1.0.1",
+        "version": "4.0.1",
+        "versions": "4.0.1, 4.0.0, 3.1.5, 3.1.4, 3.1.3, 3.1.2, 3.1.1, 3.1.0, 3.0.8, 3.0.7, 3.0.6, 3.0.5, 3.0.4, 3.0.3, 3.0.2, 3.0.1, 3.0.0, 2.1.2, 2.1.1, 2.1.0, 2.0.3, 2.0.2, 2.0.1, 2.0.0, 1.4.1, 1.4.0, 1.3.2, 1.3.1, 1.3.0, 1.2.3, 1.2.2, 1.2.1, 1.2.0, 1.1.3, 1.1.2, 1.1.0, 1.0.3, 1.0.2, 1.0.1",
         "author": "PowerBroker2 <gitstuff2@gmail.com>",
         "maintainer": "PowerBroker2 <gitstuff2@gmail.com>",
         "website": "https://github.com/PowerBroker2/SerialTransfer",
@@ -47884,8 +47884,8 @@
     },
     {
         "name": "LC_baseTools",
-        "version": "1.12.0",
-        "versions": "1.12.0, 1.11.0, 1.10.0, 1.9.0, 1.8.1, 1.7.0, 1.6.0, 1.5.0, 1.4.0, 1.3.1, 1.3.0, 1.2.4, 1.2.3, 1.2.0, 1.1.2, 1.1.1, 1.0.0",
+        "version": "1.13.0",
+        "versions": "1.13.0, 1.12.0, 1.11.0, 1.10.0, 1.9.0, 1.8.1, 1.7.0, 1.6.0, 1.5.0, 1.4.0, 1.3.1, 1.3.0, 1.2.4, 1.2.3, 1.2.0, 1.1.2, 1.1.1, 1.0.0",
         "author": "jim lee",
         "maintainer": "baseTools@leftcoast.biz",
         "website": "https://github.com/leftCoast/LC_baseTools",
@@ -89831,8 +89831,8 @@
     },
     {
         "name": "ESP8266SAM_ES",
-        "version": "1.1.6",
-        "versions": "1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.9, 1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3",
+        "version": "1.1.7",
+        "versions": "1.1.7, 1.1.6, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.1, 1.1.0, 1.0.9, 1.0.8, 1.0.7, 1.0.6, 1.0.5, 1.0.4, 1.0.3",
         "author": "Juan Pablo Marquez <pablo.marquez.dsc@gmail.com>",
         "maintainer": "Juan Pablo Marquez <pablo.marquez.dsc@gmail.com>",
         "website": "https://github.com/pablomarquez76/ESP8266SAM_ES",
@@ -115780,8 +115780,8 @@
     },
     {
         "name": "htcw_uix",
-        "version": "2.1.0",
-        "versions": "2.1.0, 2.0.0, 1.3.1, 1.3.0, 1.2.4, 1.2.2",
+        "version": "2.2.0",
+        "versions": "2.2.0, 2.1.0, 2.0.0, 1.3.1, 1.3.0, 1.2.4, 1.2.2",
         "author": "honey the codewitch",
         "maintainer": "honey the codewitch",
         "website": "https://github.com/codewitch-honey-crisis/uix",
@@ -121585,8 +121585,8 @@
     },
     {
         "name": "ieee-802_15_4-network-host",
-        "version": "2.1.1",
-        "versions": "2.1.1, 2.1.0, 2.0.0, 1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
+        "version": "2.1.2",
+        "versions": "2.1.2, 2.1.1, 2.1.0, 2.0.0, 1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.1.3, 0.1.2, 0.1.1, 0.1.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4-network-host",
@@ -121602,8 +121602,8 @@
     },
     {
         "name": "ieee-802_15_4-network-node",
-        "version": "2.1.1",
-        "versions": "2.1.1, 2.1.0, 2.0.1, 2.0.0, 1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.2.2, 0.2.1, 0.1.2, 0.1.1, 0.1.0",
+        "version": "2.1.2",
+        "versions": "2.1.2, 2.1.1, 2.1.0, 2.0.1, 2.0.0, 1.1.2, 1.1.1, 1.1.0, 1.0.7, 1.0.6, 1.0.3, 1.0.0, 0.2.2, 0.2.1, 0.1.2, 0.1.1, 0.1.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/ieee-802_15_4-network-node",
@@ -128332,11 +128332,11 @@
     },
     {
         "name": "Alteriom_EByte_LoRa_E220",
-        "version": "1.1.5",
-        "versions": "1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.0",
+        "version": "1.1.7",
+        "versions": "1.1.7, 1.1.5, 1.1.4, 1.1.3, 1.1.2, 1.1.0",
         "author": "Renzo Mischianti <renzo.mischianti@gmail.com>",
         "maintainer": "Alteriom <contact@alteriom.com>",
-        "website": "https://github.com/Alteriom/EByte_LoRa_E220_Series_Library",
+        "website": "https://github.com/Alteriom/alteriom-ebyte-lora-e220-library",
         "category": "Communication",
         "architectures": "*",
         "types": "Contributed",
@@ -151869,8 +151869,8 @@
     },
     {
         "name": "FlovaSDK",
-        "version": "3.0.1",
-        "versions": "3.0.1, 3.0.0, 2.0.0, 1.0.0, 0.8.0, 0.7.1, 0.7.0, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.4, 0.5.3, 0.5.2, 0.5.1, 0.3.12, 0.3.11, 0.3.10, 0.3.9, 0.3.7, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.2.0",
+        "version": "4.1.0",
+        "versions": "4.1.0, 3.0.1, 3.0.0, 2.0.0, 1.0.0, 0.8.0, 0.7.1, 0.7.0, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.4, 0.5.3, 0.5.2, 0.5.1, 0.3.12, 0.3.11, 0.3.10, 0.3.9, 0.3.7, 0.3.5, 0.3.4, 0.3.3, 0.3.2, 0.3.1, 0.2.0",
         "author": "Flova",
         "maintainer": "Flova",
         "website": "https://github.com/flova-platform/flova-sdk",
@@ -155986,8 +155986,8 @@
     },
     {
         "name": "SmoothUI",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.0",
+        "version": "1.1.1",
+        "versions": "1.1.1, 1.1.0, 1.0.0",
         "author": "Oshan Dissanayaka",
         "maintainer": "Oshan Dissanayaka",
         "website": "https://github.com/arduinoclassroom/SmoothUI",
@@ -165041,8 +165041,8 @@
     },
     {
         "name": "ChronoTimer",
-        "version": "1.1.1",
-        "versions": "1.1.1, 1.1.0, 1.0.1, 1.0.0",
+        "version": "1.2.1",
+        "versions": "1.2.1, 1.2.0, 1.1.1, 1.1.0, 1.0.1, 1.0.0",
         "author": "Majroo <majrooo@gmail.com>",
         "maintainer": "Majroo <majrooo@gmail.com>",
         "website": "https://github.com/Majrooo/ChronoTimer",
@@ -165176,8 +165176,8 @@
     },
     {
         "name": "ThingFace",
-        "version": "1.34.0",
-        "versions": "1.34.0, 1.33.0, 1.32.3, 1.32.2",
+        "version": "1.35.0",
+        "versions": "1.35.0, 1.34.0, 1.33.0, 1.32.3, 1.32.2",
         "author": "ThingFace",
         "maintainer": "ThingFace <support@thingface.com>",
         "website": "https://thingface.com",
@@ -165375,8 +165375,8 @@
     },
     {
         "name": "HydroServerClient",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0",
         "author": "Sabin Panta <sabinpanta11@gmail.com>",
         "maintainer": "Sabin Panta <sabinpanta11@gmail.com>",
         "website": "https://github.com/S-Panta/HydroServerClient",
@@ -165387,8 +165387,7 @@
         "dependencies": [
             "ArduinoJson",
             "ArduinoMqttClient",
-            "ArduinoHttpClient",
-            "StreamDebugger"
+            "ArduinoHttpClient"
         ]
     },
     {
@@ -165449,6 +165448,74 @@
         "repository": "https://github.com/veersingh671/ESP-NOW-Pro.git",
         "dependencies": [
             ""
+        ]
+    },
+    {
+        "name": "AiConnectMCP",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Syra Technology",
+        "maintainer": "Syra Technology <dev.nww@gmail.com>",
+        "website": "https://syraio.com/ai-connect/",
+        "category": "Communication",
+        "architectures": "*",
+        "types": "Contributed",
+        "repository": "https://github.com/syraio/Arduino_AiConnectMCP.git",
+        "dependencies": [
+            "ArduinoJson"
+        ]
+    },
+    {
+        "name": "ViraMedar Weather",
+        "version": "1.1.0",
+        "versions": "1.1.0",
+        "author": "Mostafa MirMousavi (ViraMedar)",
+        "maintainer": "ViraMedar",
+        "website": "https://github.com/admin3314",
+        "category": "Display",
+        "architectures": "esp8266",
+        "types": "Contributed",
+        "repository": "https://github.com/admin3314/ViraMedar_Weather.git",
+        "dependencies": [
+            "Vira WiFi Manager",
+            "U8g2",
+            "Adafruit SHT31 Library",
+            "ESP Async WebServer",
+            "ArduinoJson",
+            "Json Streaming Parser",
+            "ESP8266 Weather Station"
+        ]
+    },
+    {
+        "name": "SyraRemoteAccess",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Syra Technology",
+        "maintainer": "Syra Technology <dev.nww@gmail.com>",
+        "website": "https://syraio.com/",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/syraio/Arduino_RemoteAccess.git",
+        "dependencies": [
+            "ArduinoJson",
+            "WebSockets"
+        ]
+    },
+    {
+        "name": "AiConnectRemote",
+        "version": "1.0.0",
+        "versions": "1.0.0",
+        "author": "Syra Technology",
+        "maintainer": "Syra Technology <dev.nww@gmail.com>",
+        "website": "https://syraio.com/ai-connect/",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/syraio/Arduino_AiConnectRemote.git",
+        "dependencies": [
+            "AiConnectMCP",
+            "SyraRemoteAccess"
         ]
     }
 ]
