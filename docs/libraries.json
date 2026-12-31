@@ -85285,8 +85285,8 @@
     },
     {
         "name": "hsmcpp",
-        "version": "1.2.4",
-        "versions": "1.2.4, 1.2.3, 1.2.2, 1.0.6, 1.0.2, 1.0.1, 1.0.0, 0.37.0, 0.35.0, 0.33.0, 0.31.0",
+        "version": "1.2.5",
+        "versions": "1.2.5, 1.2.4, 1.2.3, 1.2.2, 1.0.6, 1.0.2, 1.0.1, 1.0.0, 0.37.0, 0.35.0, 0.33.0, 0.31.0",
         "author": "Ihor Krechetov <ihor.krechetov.public@gmail.com>",
         "maintainer": "Ihor Krechetov <ihor.krechetov.public@gmail.com>",
         "website": "https://hsmcpp.readthedocs.io",
@@ -88424,13 +88424,13 @@
     },
     {
         "name": "uClock",
-        "version": "2.3.0",
-        "versions": "2.3.0, 2.2.1, 2.1.0, 2.0.0, 1.5.1, 1.4.2, 1.4.1, 1.3.0, 1.2.0, 1.1.2, 1.1.0, 0.10.6, 0.10.5, 0.10.2, 0.10.0, 0.9.4, 0.9.2, 0.9.1, 0.9.0, 0.8.1",
+        "version": "2.4.0",
+        "versions": "2.4.0, 2.3.0, 2.2.1, 2.1.0, 2.0.0, 1.5.1, 1.4.2, 1.4.1, 1.3.0, 1.2.0, 1.1.2, 1.1.0, 0.10.6, 0.10.5, 0.10.2, 0.10.0, 0.9.4, 0.9.2, 0.9.1, 0.9.0, 0.8.1",
         "author": "Romulo Silva <contact@midilab.co>",
         "maintainer": "Romulo Silva <contact@midilab.co>",
         "website": "https://github.com/midilab/uClock",
         "category": "Timing",
-        "architectures": "avr, arm, samd, stm32, esp32, rp2040",
+        "architectures": "avr, arm, samd, stm32, esp32, rp2040, rp2350",
         "types": "Contributed",
         "repository": "https://github.com/midilab/uClock.git",
         "dependencies": [
@@ -120410,8 +120410,8 @@
     },
     {
         "name": "GCMEncryption",
-        "version": "1.0.0",
-        "versions": "1.0.0, 0.5.3, 0.5.2, 0.2.2, 0.2.1, 0.2.0",
+        "version": "1.0.1",
+        "versions": "1.0.1, 1.0.0, 0.5.3, 0.5.2, 0.2.2, 0.2.1, 0.2.0",
         "author": "Johan Böhlin <github@johboh.dev>",
         "maintainer": "Johan Böhlin <github@johboh.dev>",
         "website": "https://github.com/Johboh/GCMEncryption",
@@ -130373,8 +130373,8 @@
     },
     {
         "name": "Xeno Language",
-        "version": "1.0.0",
-        "versions": "1.0.0, 0.1.4, 0.1.3, 0.1.2, 0.1.1",
+        "version": "1.0.2",
+        "versions": "1.0.2, 1.0.1, 1.0.0, 0.1.4, 0.1.3, 0.1.2, 0.1.1",
         "author": "VL_PLAY Games",
         "maintainer": "VL_PLAY Games",
         "website": "https://github.com/VLPLAY-Games/Xeno-Language",
@@ -161296,8 +161296,8 @@
     },
     {
         "name": "nulllab_aq01",
-        "version": "1.0.3",
-        "versions": "1.0.3, 1.0.2, 1.0.0",
+        "version": "1.0.4",
+        "versions": "1.0.4, 1.0.3, 1.0.2, 1.0.0",
         "author": "anka",
         "maintainer": "anka",
         "website": "https://github.com/nulllab-arduino/aq01_arduino_lib",
@@ -162238,8 +162238,8 @@
     },
     {
         "name": "NextIoTCore",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-core",
@@ -162253,8 +162253,8 @@
     },
     {
         "name": "NextIoT",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino",
@@ -162268,8 +162268,8 @@
     },
     {
         "name": "NextIoTControl",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-control",
@@ -162283,8 +162283,8 @@
     },
     {
         "name": "NextIoTMqtt",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-mqtt",
@@ -162299,8 +162299,8 @@
     },
     {
         "name": "NextIoTOta",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-ota",
@@ -162315,8 +162315,8 @@
     },
     {
         "name": "NextIoTRadio",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-radio",
@@ -162330,8 +162330,8 @@
     },
     {
         "name": "NextIoTSetup",
-        "version": "0.7.1",
-        "versions": "0.7.1, 0.7.0, 0.6.1",
+        "version": "0.8.1",
+        "versions": "0.8.1, 0.7.1, 0.7.0, 0.6.1",
         "author": "NextLabs",
         "maintainer": "NextLabs",
         "website": "https://github.com/nextlabs-iot/nextiot-arduino-setup",
@@ -164554,8 +164554,8 @@
     },
     {
         "name": "BLEConfig",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "Carsten Koester",
         "maintainer": "Carsten Koester",
         "website": "https://github.com/carstenkoester/BLEConfig",
@@ -164600,8 +164600,8 @@
     },
     {
         "name": "DMXGadget",
-        "version": "2.0.0",
-        "versions": "2.0.0, 1.0.0",
+        "version": "2.1.0",
+        "versions": "2.1.0, 2.0.0, 1.0.0",
         "author": "Carsten Koester",
         "maintainer": "Carsten Koester",
         "website": "https://github.com/carstenkoester/DMXGadget",
@@ -165191,8 +165191,8 @@
     },
     {
         "name": "Halfpane",
-        "version": "0.1.0",
-        "versions": "0.1.0",
+        "version": "0.2.0",
+        "versions": "0.2.0, 0.1.0",
         "author": "Vincent Koc",
         "maintainer": "Vincent Koc <25068+vincentkoc@users.noreply.github.com>",
         "website": "https://github.com/vincentkoc/halfpane",
@@ -165417,6 +165417,36 @@
         "architectures": "esp32",
         "types": "Contributed",
         "repository": "https://github.com/Alfanmalcpc/SpandaProtocol.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "KantiTTS",
+        "version": "1.0.1",
+        "versions": "1.0.1",
+        "author": "Kanti AI",
+        "maintainer": "Kanti AI",
+        "website": "https://github.com/kantiai/KantiTTS",
+        "category": "Signal Input/Output",
+        "architectures": "esp32, rp2040, avr, stm32",
+        "types": "Contributed",
+        "repository": "https://github.com/kantiai/KantiTTS.git",
+        "dependencies": [
+            ""
+        ]
+    },
+    {
+        "name": "esp-now-pro",
+        "version": "2.1.0",
+        "versions": "2.1.0",
+        "author": "chiranjeev veer singh <chiranjeeevs799@gmail.com>",
+        "maintainer": "chiranjeev veer singh <chiranjeeevs799@gmail.com>",
+        "website": "https://github.com/veersingh671/ESP-NOW-Pro",
+        "category": "Communication",
+        "architectures": "esp32",
+        "types": "Contributed",
+        "repository": "https://github.com/veersingh671/ESP-NOW-Pro.git",
         "dependencies": [
             ""
         ]
