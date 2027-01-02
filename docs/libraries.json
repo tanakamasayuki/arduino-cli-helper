@@ -138471,8 +138471,8 @@
     },
     {
         "name": "MLLServoConfigurator",
-        "version": "1.3.1",
-        "versions": "1.3.1, 1.3.0, 1.2.0, 1.0.0, 0.2.0, 0.1.0",
+        "version": "1.4.0",
+        "versions": "1.4.0, 1.3.1, 1.3.0, 1.2.0, 1.0.0, 0.2.0, 0.1.0",
         "author": "Jueff",
         "maintainer": "Jueff <mobaledlib@gmx.at>",
         "website": "https://github.com/Jueff/MLLServoConfigurator",
@@ -138481,7 +138481,8 @@
         "types": "Contributed",
         "repository": "https://github.com/Jueff/MLLServoConfigurator.git",
         "dependencies": [
-            "PicoFlashStorage"
+            "PicoFlashStorage",
+            "RP2040_PWM"
         ]
     },
     {
@@ -160728,13 +160729,13 @@
     },
     {
         "name": "SMEAIoT",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "SME AIoT <schematicslab@gmail.com>",
         "maintainer": "SME AIoT <schematicslab@gmail.com>",
-        "website": "https://github.com/itsbhupendrasingh/SMEAIoT",
+        "website": "https://www.smedehradun.com",
         "category": "Communication",
-        "architectures": "esp8266, esp32",
+        "architectures": "esp8266, esp32, rp2040, mbed_nano",
         "types": "Contributed",
         "repository": "https://github.com/itsbhupendrasingh/SMEAIoT.git",
         "dependencies": [
@@ -160759,8 +160760,8 @@
     },
     {
         "name": "Danich_SSD130x_Fast",
-        "version": "2.1.0",
-        "versions": "2.1.0, 2.0.0",
+        "version": "2.1.1",
+        "versions": "2.1.1, 2.1.0, 2.0.0",
         "author": "Danich (D@nik)",
         "maintainer": "Danich (D@nik)",
         "website": "https://github.com/9456078-source/Danich_SSD130x_Fast",
@@ -160769,7 +160770,7 @@
         "types": "Contributed",
         "repository": "https://github.com/9456078-source/Danich_SSD130x_Fast.git",
         "dependencies": [
-            ""
+            "microWire"
         ]
     },
     {
@@ -161917,8 +161918,8 @@
     },
     {
         "name": "ESP32PhoneDisplay",
-        "version": "1.4.0",
-        "versions": "1.4.0, 1.3.0, 1.0.0, 0.1.0",
+        "version": "1.4.1",
+        "versions": "1.4.1, 1.4.0, 1.3.0, 1.0.0, 0.1.0",
         "author": "Jon Lotz",
         "maintainer": "Jon Lotz",
         "website": "https://github.com/jon-arduino/ESP32PhoneDisplay",
@@ -165328,8 +165329,8 @@
     },
     {
         "name": "PinBridge",
-        "version": "1.1.0",
-        "versions": "1.1.0, 1.0.0",
+        "version": "1.2.0",
+        "versions": "1.2.0, 1.1.0, 1.0.0",
         "author": "Geoffrey T. Falk",
         "maintainer": "Geoffrey T. Falk",
         "website": "https://github.com/topquark22/PinBridge",
@@ -165566,13 +165567,13 @@
     },
     {
         "name": "LinkBoardsSDK",
-        "version": "1.0.0",
-        "versions": "1.0.0",
+        "version": "1.1.0",
+        "versions": "1.1.0, 1.0.0",
         "author": "LinkBoards",
         "maintainer": "LinkBoards <https://github.com/autoconnecto/linkboards-sdk/issues>",
         "website": "https://github.com/autoconnecto/linkboards-sdk",
         "category": "Communication",
-        "architectures": "esp32",
+        "architectures": "*",
         "types": "Contributed",
         "repository": "https://github.com/autoconnecto/linkboards-sdk.git",
         "dependencies": [
